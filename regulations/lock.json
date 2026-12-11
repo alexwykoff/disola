@@ -36,8 +36,8 @@
   },
   "ch-finma-06-2024": {
     "status": "index-only",
-    "checked_at": "2026-12-11T19:41:04+00:00",
-    "reason": "link only: Reuse terms not verified. Link only until checked."
+    "checked_at": "2026-12-11T20:28:26+00:00",
+    "reason": "link only: FINMA terms and conditions: 'Any reproduction requires the prior written consent of the copyright holder' (checked 2026-12-11). Link only."
   },
   "ch-sr946_231": {
     "status": "fetched",
@@ -71,6 +71,41 @@
         "content_type": "application/xml",
         "bytes": 24169,
         "sha256": "5e9c7988050f414d1b563b744911cddeab93ee80d8fbdecd4e8e6512187a17a7"
+      }
+    ]
+  },
+  "ch-sr950_1": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T20:28:19+00:00",
+    "version": {
+      "consolidation_date": "2026-10-01",
+      "languages": [
+        "DEU",
+        "ENG",
+        "FRA"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/ch/ch-sr950_1.eng.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20261001/en/xml/fedlex-data-admin-ch-eli-cc-2019-758-20261001-en-xml-2.xml",
+        "content_type": "application/xml",
+        "bytes": 157731,
+        "sha256": "e5cdd58ba5f5f07bf18a2981191dab84a73adfd9268a06010da8f1bf28c52fc5"
+      },
+      {
+        "path": "regulations/ch/ch-sr950_1.deu.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2019-758-20261001-de-xml-3.xml",
+        "content_type": "application/xml",
+        "bytes": 162513,
+        "sha256": "e08ad6c2df3fbf460bfb4063c8d03ffd9e9a11417a296800dfa14ec0ca69b8e2"
+      },
+      {
+        "path": "regulations/ch/ch-sr950_1.fra.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2019/758/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-2019-758-20261001-fr-xml-3.xml",
+        "content_type": "application/xml",
+        "bytes": 168424,
+        "sha256": "fa1ed9a8212376011fdd81494bb9e4508fb75475a7063785ffbbe9ef954f8b7c"
       }
     ]
   },
@@ -160,6 +195,33 @@
         "content_type": "application/xml",
         "bytes": 108372,
         "sha256": "43f9139788c8148ef8cb5843d62d6020ae230d4ef0909e9a3db4dabd88589be9"
+      }
+    ]
+  },
+  "ch-sr955_033_0": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T20:28:14+00:00",
+    "version": {
+      "consolidation_date": "2023-01-01",
+      "languages": [
+        "DEU",
+        "FRA"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/ch/ch-sr955_033_0.deu.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/390/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2015-390-20230101-de-xml-11.xml",
+        "content_type": "application/xml",
+        "bytes": 192976,
+        "sha256": "050d0982b4e4feb283b01139b04705d6b4cb5761b001c1d36a4378a06f36d617"
+      },
+      {
+        "path": "regulations/ch/ch-sr955_033_0.fra.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/390/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-390-20230101-fr-xml-11.xml",
+        "content_type": "application/xml",
+        "bytes": 204685,
+        "sha256": "695c41a7fb2b19ef9824d28ff106a82bd6d0dec42ef1124c4ab69e51bdeab782"
       }
     ]
   },
@@ -582,8 +644,8 @@
   },
   "hk-hkma-guidance": {
     "status": "index-only",
-    "checked_at": "2026-12-11T19:40:45+00:00",
-    "reason": "link only: Reuse terms not verified. Link only until checked."
+    "checked_at": "2026-12-11T20:28:14+00:00",
+    "reason": "link only: HKMA Terms and Conditions of Use: reproduction only for non-commercial purposes, unmodified, with attribution (checked 2026-12-11). disola is commercial, so link only."
   },
   "intl-fatf-recs": {
     "status": "index-only",

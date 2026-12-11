@@ -10,7 +10,9 @@
     "gfxc-terms": "GFXC terms of use: material may be reproduced without modification, with acknowledgement of source and no implied endorsement (checked 2026-12-11).",
     "sg-sso-terms": "SSO Terms of Use cl. 13: reproduction permitted with the notice 'Singapore legislation is subject to copyright of the Singapore Government'; automated extraction only 05:00-07:00 Singapore time; permission revocable (cl. 14).",
     "copyrighted": "Copyright held by a private or self-regulatory body. Not copied into this public repository; link only.",
-    "unverified": "Reuse terms not verified. Link only until checked."
+    "unverified": "Reuse terms not verified. Link only until checked.",
+    "hkma-noncommercial": "HKMA Terms and Conditions of Use: reproduction only for non-commercial purposes, unmodified, with attribution (checked 2026-12-11). disola is commercial, so link only.",
+    "finma-consent": "FINMA terms and conditions: 'Any reproduction requires the prior written consent of the copyright holder' (checked 2026-12-11). Link only."
   },
   "items": [
     {
@@ -978,17 +980,17 @@
     {
       "id": "hk-hkma-guidance",
       "jurisdiction": "HK",
-      "title": "HKMA guidelines for licensed stablecoin issuers and SVF guidance",
-      "citation": "HKMA",
+      "title": "HKMA Guideline on Supervision of Licensed Stablecoin Issuers (July 2025)",
+      "citation": "HKMA, 2025-07-29",
       "topics": [
         "stablecoin",
         "aml"
       ],
       "status": "in force",
       "kind": "index",
-      "official_url": "https://www.hkma.gov.hk/",
-      "licence": "unverified",
-      "notes": "Not collected in this pass.",
+      "official_url": "https://www.hkma.gov.hk/media/eng/doc/key-functions/ifc/stablecoin-issuers/Guideline_on_supervision_of_licensed_stablecoin_issuers_eng.pdf",
+      "licence": "hkma-noncommercial",
+      "notes": "Also see the HKMA AML/CFT guideline for licensed stablecoin issuers. Link only under HKMA terms.",
       "redistribute": false
     },
     {
@@ -1198,6 +1200,44 @@
       "redistribute": true
     },
     {
+      "id": "ch-sr955_033_0",
+      "jurisdiction": "CH",
+      "title": "FINMA Anti-Money Laundering Ordinance (AMLO-FINMA)",
+      "citation": "SR 955.033.0",
+      "topics": [
+        "aml",
+        "travel-rule"
+      ],
+      "status": "latest consolidated version (see lock.json)",
+      "kind": "fedlex",
+      "params": {
+        "eli": "cc/2015/390"
+      },
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/2015/390/en",
+      "licence": "ch-copa-art5",
+      "notes": "A FINMA ordinance is an enactment published on Fedlex, so Art. 5 CopA applies, unlike FINMA guidance.",
+      "redistribute": true
+    },
+    {
+      "id": "ch-sr950_1",
+      "jurisdiction": "CH",
+      "title": "Financial Services Act (FinSA)",
+      "citation": "SR 950.1",
+      "topics": [
+        "licensing",
+        "supervision"
+      ],
+      "status": "latest consolidated version (see lock.json)",
+      "kind": "fedlex",
+      "params": {
+        "eli": "cc/2019/758"
+      },
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/2019/758/en",
+      "licence": "ch-copa-art5",
+      "notes": "",
+      "redistribute": true
+    },
+    {
       "id": "ch-finma-06-2024",
       "jurisdiction": "CH",
       "title": "FINMA Guidance 06/2024: stablecoins",
@@ -1209,7 +1249,7 @@
       "status": "published",
       "kind": "index",
       "official_url": "https://www.finma.ch/en/news/2024/07/20240726-m-am-06-24-stablecoins/",
-      "licence": "unverified",
+      "licence": "finma-consent",
       "redistribute": false
     },
     {
