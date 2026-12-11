@@ -1,5 +1,5 @@
 // Fails if solidity-coverage statement, branch, function or line coverage is under MIN_COVERAGE (default 70).
-const cov = require("../../coverage.json");
+const cov = require("../coverage.json");
 const min = Number(process.env.MIN_COVERAGE || 70);
 const pct = (hit, all) => (all ? (100 * hit) / all : 100);
 let s = [0, 0], b = [0, 0], f = [0, 0], l = [0, 0];

@@ -62,4 +62,4 @@ jobs:
       - name: Contract tests with coverage
         run: npx hardhat coverage
       - name: Coverage gate
-        run: node tests/contracts/check-coverage.js
+        run: node scripts/check-contract-coverage.js

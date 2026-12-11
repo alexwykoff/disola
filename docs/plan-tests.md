@@ -4,7 +4,7 @@
 
 | Area | Tool | Measure | Gate in CI |
 |---|---|---|---|
-| `contracts/MandateVault.sol` | Hardhat + solidity-coverage (solc-js 0.8.28) | statements, branches, functions, lines (Istanbul) | each >= 70% (`tests/contracts/check-coverage.js`) |
+| `contracts/MandateVault.sol` | Hardhat + solidity-coverage (solc-js 0.8.28) | statements, branches, functions, lines (Istanbul) | each >= 70% (`scripts/check-contract-coverage.js`) |
 | SQL functions in `supabase/migrations/` | `tests/sql/coverage.py` | outcome coverage (every rejection reason, raised exception, accepted path seen in test output) plus function coverage (`pg_stat_user_functions`) | combined >= 70% |
 | Page scripts in `web/*/index.html` | Playwright + Chromium V8 block coverage, RPCs answered by a local Postgres | non-whitespace characters of inline scripts executed | >= 70% |
 
