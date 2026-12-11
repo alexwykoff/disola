@@ -200,11 +200,13 @@
   },
   "eu-ai-act": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:37+00:00",
+    "retrieved_at": "2026-12-11T20:11:36+00:00",
     "version": {
       "celex": "32024R1689",
       "cellar_manifestation": "https://publications.europa.eu/resource/cellar/dc8116a1-3fe6-11ef-865a-01aa75ed71a1.0006.03/DOC_1",
-      "version": "original Official Journal text (amendments not applied)"
+      "version": "original Official Journal text (authentic)",
+      "consolidated_celex": "02024R1689-20260727",
+      "consolidated_as_of": "20260727"
     },
     "files": [
       {
@@ -213,16 +215,26 @@
         "content_type": "application/xhtml+xml",
         "bytes": 1262391,
         "sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a"
+      },
+      {
+        "path": "regulations/eu/eu-ai-act.consolidated.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/b1730fb2-8f1c-11f1-9262-01aa75ed71a1.0001.03/DOC_1",
+        "content_type": "application/xhtml+xml",
+        "bytes": 851286,
+        "sha256": "5e7719f77e8a606b257dc25958ee3222c4383300a5a34270a5b850a2ce8b8715"
       }
     ]
   },
   "eu-amlr": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:39+00:00",
+    "retrieved_at": "2026-12-11T20:13:34+00:00",
     "version": {
       "celex": "32024R1624",
       "cellar_manifestation": "https://publications.europa.eu/resource/cellar/868bf3cf-2dd4-11ef-a61b-01aa75ed71a1.0006.03/DOC_1",
-      "version": "original Official Journal text (amendments not applied)"
+      "version": "original Official Journal text (authentic)",
+      "consolidated_celex": "02024R1624-20240619",
+      "consolidated_as_of": "20240619",
+      "consolidated_error": "no English manifestation served by Cellar (Cellar gave no redirect for 02024R1624-20240619: HTTP/1.1 200 Connection Establi)"
     },
     "files": [
       {
@@ -236,11 +248,14 @@
   },
   "eu-dora": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:36+00:00",
+    "retrieved_at": "2026-12-11T20:13:25+00:00",
     "version": {
       "celex": "32022R2554",
       "cellar_manifestation": "https://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0006.03/DOC_1",
-      "version": "original Official Journal text (amendments not applied)"
+      "version": "original Official Journal text (authentic)",
+      "consolidated_celex": "02022R2554-20221227",
+      "consolidated_as_of": "20221227",
+      "consolidated_error": "no English manifestation served by Cellar (Cellar gave no redirect for 02022R2554-20221227: HTTP/1.1 200 Connection Establi)"
     },
     "files": [
       {
@@ -254,11 +269,14 @@
   },
   "eu-emd2": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:34+00:00",
+    "retrieved_at": "2026-12-11T20:13:03+00:00",
     "version": {
       "celex": "32009L0110",
       "cellar_manifestation": "https://publications.europa.eu/resource/cellar/bb562081-8f79-4ee2-9f0d-13a01ceb66b6.0006.03/DOC_1",
-      "version": "original Official Journal text (amendments not applied)"
+      "version": "original Official Journal text (authentic)",
+      "consolidated_celex": "02009L0110-20091010",
+      "consolidated_as_of": "20091010",
+      "consolidated_error": "no English manifestation served by Cellar (Cellar gave no redirect for 02009L0110-20091010: HTTP/1.1 200 Connection Establi)"
     },
     "files": [
       {
@@ -272,11 +290,13 @@
   },
   "eu-gdpr": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:43+00:00",
+    "retrieved_at": "2026-12-11T20:12:18+00:00",
     "version": {
       "celex": "32016R0679",
       "cellar_manifestation": "https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1",
-      "version": "original Official Journal text (amendments not applied)"
+      "version": "original Official Journal text (authentic)",
+      "consolidated_celex": "02016R0679-20160504",
+      "consolidated_as_of": "20160504"
     },
     "files": [
       {
@@ -285,16 +305,24 @@
         "content_type": "application/xhtml+xml",
         "bytes": 806864,
         "sha256": "962539af03738bf552319ff4ce42d69e5f95a576307c4dfed7bf87e81b646b9d"
+      },
+      {
+        "path": "regulations/eu/eu-gdpr.consolidated.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/5f2552c2-cc45-11e6-ad7c-01aa75ed71a1.0022.03/DOC_1",
+        "content_type": "application/xhtml+xml",
+        "bytes": 462324,
+        "sha256": "a681ff22f32f125749af6e96947224369efc132edb8a95b12637e357df1056de"
       }
     ]
   },
   "eu-ipr": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:35+00:00",
+    "retrieved_at": "2026-12-11T20:11:17+00:00",
     "version": {
       "celex": "32024R0886",
       "cellar_manifestation": "https://publications.europa.eu/resource/cellar/d395dbf7-e597-11ee-8b2b-01aa75ed71a1.0006.03/DOC_1",
-      "version": "original Official Journal text (amendments not applied)"
+      "version": "original Official Journal text (authentic)",
+      "consolidated_celex": null
     },
     "files": [
       {
@@ -308,11 +336,13 @@
   },
   "eu-mica": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:29+00:00",
+    "retrieved_at": "2026-12-11T20:10:05+00:00",
     "version": {
       "celex": "32023R1114",
       "cellar_manifestation": "https://publications.europa.eu/resource/cellar/01d55833-0660-11ee-b12e-01aa75ed71a1.0006.03/DOC_1",
-      "version": "original Official Journal text (amendments not applied)"
+      "version": "original Official Journal text (authentic)",
+      "consolidated_celex": "02023R1114-20240109",
+      "consolidated_as_of": "20240109"
     },
     "files": [
       {
@@ -321,16 +351,25 @@
         "content_type": "application/xhtml+xml",
         "bytes": 1681465,
         "sha256": "c694819af2efbd715735cacf4bb65eade4685f88b30787197658122ff04c26fb"
+      },
+      {
+        "path": "regulations/eu/eu-mica.consolidated.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/92d9c8a8-b47a-11ee-b164-01aa75ed71a1.0006.02/DOC_2",
+        "content_type": "application/xhtml+xml",
+        "bytes": 1188920,
+        "sha256": "078da6ed766fe117be60ff63536f25101ec21f2dec175394eef7bf82c02ffe19"
       }
     ]
   },
   "eu-mifid2": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:40+00:00",
+    "retrieved_at": "2026-12-11T20:11:53+00:00",
     "version": {
       "celex": "32014L0065",
       "cellar_manifestation": "https://publications.europa.eu/resource/cellar/056587cf-f1f8-11e3-8cd4-01aa75ed71a1.0006.03/DOC_1",
-      "version": "original Official Journal text (amendments not applied)"
+      "version": "original Official Journal text (authentic)",
+      "consolidated_celex": "02014L0065-20260606",
+      "consolidated_as_of": "20260606"
     },
     "files": [
       {
@@ -339,16 +378,25 @@
         "content_type": "application/xhtml+xml",
         "bytes": 1325420,
         "sha256": "ae6af58784ff69ac770bf032ef4b9f0e2927ec38a8e7244f315cbd45e69fa286"
+      },
+      {
+        "path": "regulations/eu/eu-mifid2.consolidated.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/bcfbf409-0d96-11f1-8870-01aa75ed71a1.0001.03/DOC_1",
+        "content_type": "application/xhtml+xml",
+        "bytes": 984263,
+        "sha256": "34dcb50027069dd9c63573a240afaf3cb863b79eb137f4cc65553925676bbf6e"
       }
     ]
   },
   "eu-psd2": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:32+00:00",
+    "retrieved_at": "2026-12-11T20:10:27+00:00",
     "version": {
       "celex": "32015L2366",
       "cellar_manifestation": "https://publications.europa.eu/resource/cellar/dd85ef2e-a953-11e5-b528-01aa75ed71a1.0006.03/DOC_1",
-      "version": "original Official Journal text (amendments not applied)"
+      "version": "original Official Journal text (authentic)",
+      "consolidated_celex": "02015L2366-20250117",
+      "consolidated_as_of": "20250117"
     },
     "files": [
       {
@@ -357,16 +405,24 @@
         "content_type": "application/xhtml+xml",
         "bytes": 859273,
         "sha256": "9ca1d7e9a83b9165c453d0731dd9b1405ba3629676b9f60660dbd7c69b37d767"
+      },
+      {
+        "path": "regulations/eu/eu-psd2.consolidated.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/7968d8a5-d7ed-11ef-be2a-01aa75ed71a1.0006.02/DOC_1",
+        "content_type": "application/xhtml+xml",
+        "bytes": 597885,
+        "sha256": "cd9882351bdedca5267cc18cd2619c1529f8d5cdd6a567438b46675593dc9de6"
       }
     ]
   },
   "eu-reuse-decision": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:44+00:00",
+    "retrieved_at": "2026-12-11T20:12:25+00:00",
     "version": {
       "celex": "32011D0833",
       "cellar_manifestation": "https://publications.europa.eu/resource/cellar/cb76d4a0-c886-40bd-99d7-8db018a723d0.0010.03/DOC_1",
-      "version": "original Official Journal text (amendments not applied)"
+      "version": "original Official Journal text (authentic)",
+      "consolidated_celex": null
     },
     "files": [
       {
@@ -380,11 +436,14 @@
   },
   "eu-rts6": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:42+00:00",
+    "retrieved_at": "2026-12-11T20:14:01+00:00",
     "version": {
       "celex": "32017R0589",
       "cellar_manifestation": "https://publications.europa.eu/resource/cellar/df076b02-15d2-11e7-808e-01aa75ed71a1.0006.03/DOC_1",
-      "version": "original Official Journal text (amendments not applied)"
+      "version": "original Official Journal text (authentic)",
+      "consolidated_celex": "02017R0589-20170331",
+      "consolidated_as_of": "20170331",
+      "consolidated_error": "no English manifestation served by Cellar (Cellar gave no redirect for 02017R0589-20170331: HTTP/1.1 200 Connection Establi)"
     },
     "files": [
       {
@@ -398,16 +457,18 @@
   },
   "eu-sanctions": {
     "status": "index-only",
-    "checked_at": "2026-12-11T19:40:45+00:00",
+    "checked_at": "2026-12-11T20:12:32+00:00",
     "reason": "link only: Reuse permitted under Commission Decision 2011/833/EU (stored in this corpus as eu-reuse-decision). Only the Official Journal text is authentic."
   },
   "eu-sca-rts": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:33+00:00",
+    "retrieved_at": "2026-12-11T20:10:44+00:00",
     "version": {
       "celex": "32018R0389",
       "cellar_manifestation": "https://publications.europa.eu/resource/cellar/28c2f705-268d-11e8-ac73-01aa75ed71a1.0006.03/DOC_1",
-      "version": "original Official Journal text (amendments not applied)"
+      "version": "original Official Journal text (authentic)",
+      "consolidated_celex": "02018R0389-20230912",
+      "consolidated_as_of": "20230912"
     },
     "files": [
       {
@@ -416,16 +477,26 @@
         "content_type": "application/xhtml+xml",
         "bytes": 187549,
         "sha256": "b90d806ea3f85de420e9d203d68012563c3f37eab7bfe8bb70ab6fb5b6bfa376"
+      },
+      {
+        "path": "regulations/eu/eu-sca-rts.consolidated.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/b4132ce8-5736-11ee-9220-01aa75ed71a1.0009.02/DOC_1",
+        "content_type": "application/xhtml+xml",
+        "bytes": 136051,
+        "sha256": "677a8c0df3a02d51665525bacfa17dd41a902230ca34b2391d29203fec31ef55"
       }
     ]
   },
   "eu-tfr": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:31+00:00",
+    "retrieved_at": "2026-12-11T20:12:42+00:00",
     "version": {
       "celex": "32023R1113",
       "cellar_manifestation": "https://publications.europa.eu/resource/cellar/48eca7a6-0660-11ee-b12e-01aa75ed71a1.0006.03/DOC_1",
-      "version": "original Official Journal text (amendments not applied)"
+      "version": "original Official Journal text (authentic)",
+      "consolidated_celex": "02023R1113-20230609",
+      "consolidated_as_of": "20230609",
+      "consolidated_error": "no English manifestation served by Cellar (Cellar gave no redirect for 02023R1113-20230609: HTTP/1.1 200 Connection Establi)"
     },
     "files": [
       {

@@ -121,10 +121,44 @@ def f_ukleg(it):
     return [save(it, it["id"] + ".xml", data, url, ctype)], ver
 
 
+CELLAR_SPARQL = "https://publications.europa.eu/webapi/rdf/sparql"
+
+def latest_consolidated(celex):
+    """Newest consolidated CELEX (0YYYY...-YYYYMMDD) dated on or before today, or None."""
+    base = "0" + celex[1:]
+    q = ("PREFIX cdm: <http://publications.europa.eu/ontology/cdm#> SELECT ?c WHERE { ?w cdm:resource_legal_id_celex ?c . "
+         f'FILTER(STRSTARTS(STR(?c), "{base}-")) }}')
+    _, _, data = get(CELLAR_SPARQL + "?query=" + quote(q), headers=["Accept: application/sparql-results+json"])
+    today = dt.date.today().strftime("%Y%m%d")
+    cs = sorted(b["c"]["value"] for b in json.loads(data)["results"]["bindings"])
+    cs = [c for c in cs if c.rsplit("-", 1)[-1] <= today]
+    return cs[-1] if cs else None
+
+
 def f_cellar(it):
-    celex = it["params"]["celex"]
+    files, ver = _cellar_one(it, it["params"]["celex"], it["id"])
+    cons = latest_consolidated(it["params"]["celex"])
+    if cons:
+        ver["consolidated_celex"] = cons
+        ver["consolidated_as_of"] = cons.rsplit("-", 1)[-1]
+        err = None
+        for accept in ("application/xhtml+xml", "text/html", "application/pdf"):
+            try:
+                cf, _ = _cellar_one(it, cons, it["id"] + ".consolidated", accept)
+                files += cf
+                break
+            except RuntimeError as e:
+                err = e
+        else:
+            ver["consolidated_error"] = f"no English manifestation served by Cellar ({str(err)[:80]})"
+    else:
+        ver["consolidated_celex"] = None
+    return files, ver
+
+
+def _cellar_one(it, celex, stem, accept="application/xhtml+xml"):
     url = f"https://publications.europa.eu/resource/celex/{celex}"
-    hdr = ["Accept: application/xhtml+xml", "Accept-Language: eng"]
+    hdr = ["Accept: " + accept, "Accept-Language: eng"]
     # Cellar answers with a 303 to an http:// URL; follow it by hand over https.
     r = subprocess.run(["curl", "-sS", "-m", "60", "-A", UA, "-o", "/dev/null", "-D", "-", "-H", hdr[0], "-H", hdr[1], url],
                        capture_output=True, text=True)
@@ -133,9 +167,9 @@ def f_cellar(it):
         raise RuntimeError(f"Cellar gave no redirect for {celex}: {r.stdout[:200]}")
     target = loc.group(1).replace("http://", "https://", 1)
     final, ctype, data = get(target, headers=hdr)
-    ext = "xhtml" if "xhtml" in ctype else "html"
-    return [save(it, f"{it['id']}.{ext}", data, target, ctype)], {"celex": celex, "cellar_manifestation": target,
-                                                                     "version": "original Official Journal text (amendments not applied)"}
+    ext = "xhtml" if "xhtml" in ctype else "pdf" if "pdf" in ctype else "html"
+    return [save(it, f"{stem}.{ext}", data, target, ctype)], {"celex": celex, "cellar_manifestation": target,
+                                                                "version": "original Official Journal text (authentic)"}
 
 
 def f_egov(it):
