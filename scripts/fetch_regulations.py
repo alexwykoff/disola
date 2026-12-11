@@ -57,7 +57,7 @@ def get(url, retries=3, **kw):
 
 
 def save(item, name, data, url, ctype):
-    d = os.path.join(REG, item["jurisdiction"].lower())
+    d = os.path.join(REG, item.get("dir", item["jurisdiction"].lower()))
     os.makedirs(d, exist_ok=True)
     p = os.path.join(d, name)
     with open(p, "wb") as f:
@@ -136,7 +136,22 @@ def latest_consolidated(celex):
 
 
 def f_cellar(it):
-    files, ver = _cellar_one(it, it["params"]["celex"], it["id"])
+    err = None
+    for lang in ("eng", "fra"):  # French is the CJEU's working language; recent judgments may lack English
+        for accept in ("application/xhtml+xml", "text/html", "application/pdf"):
+            try:
+                files, ver = _cellar_one(it, it["params"]["celex"], it["id"] + ("" if lang == "eng" else ".fra"), accept, lang)
+                ver["language"] = lang
+                break
+            except RuntimeError as e:
+                err = e
+        else:
+            continue
+        break
+    else:
+        raise err
+    if it["params"].get("no_consolidation"):
+        return files, ver
     cons = latest_consolidated(it["params"]["celex"])
     if cons:
         ver["consolidated_celex"] = cons
@@ -156,9 +171,9 @@ def f_cellar(it):
     return files, ver
 
 
-def _cellar_one(it, celex, stem, accept="application/xhtml+xml"):
+def _cellar_one(it, celex, stem, accept="application/xhtml+xml", lang="eng"):
     url = f"https://publications.europa.eu/resource/celex/{celex}"
-    hdr = ["Accept: " + accept, "Accept-Language: eng"]
+    hdr = ["Accept: " + accept, "Accept-Language: " + lang]
     # Cellar answers with a 303 to an http:// URL; follow it by hand over https.
     r = subprocess.run(["curl", "-sS", "-m", "60", "-A", UA, "-o", "/dev/null", "-D", "-", "-H", hdr[0], "-H", hdr[1], url],
                        capture_output=True, text=True)
@@ -261,36 +276,54 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--only")
     ap.add_argument("--jur")
+    ap.add_argument("--missing", action="store_true", help="only items not yet fetched or indexed")
+    ap.add_argument("--workers", type=int, default=4)
     a = ap.parse_args()
     man = json.load(open(os.path.join(REG, "manifest.json"), encoding="utf-8"))
     lock_p = os.path.join(REG, "lock.json")
     lock = json.load(open(lock_p, encoding="utf-8")) if os.path.exists(lock_p) else {}
     only = set(a.only.split(",")) if a.only else None
     jur = set(a.jur.upper().split(",")) if a.jur else None
-    ok = fail = 0
+    todo = []
     for it in man["items"]:
         if only and it["id"] not in only:
             continue
         if jur and it["jurisdiction"] not in jur:
             continue
+        if a.missing and lock.get(it["id"], {}).get("status") in ("fetched", "index-only"):
+            continue
+        todo.append(it)
+
+    def run(it):
         now = dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
         if it["kind"] == "index" or not it.get("redistribute"):
-            lock[it["id"]] = {"status": "index-only", "checked_at": now,
-                              "reason": "link only: " + man["licences"].get(it["licence"], it["licence"])}
-            continue
+            return it["id"], {"status": "index-only", "checked_at": now,
+                              "reason": "link only: " + man["licences"].get(it["licence"], it["licence"])}, None
         try:
             files, ver = FETCH[it["kind"]](it)
-            lock[it["id"]] = {"status": "fetched", "retrieved_at": now, "version": ver, "files": files}
-            ok += 1
-            print("ok  ", it["id"], ver, file=sys.stderr)
+            return it["id"], {"status": "fetched", "retrieved_at": now, "version": ver, "files": files}, None
         except Exception as e:  # record the failure honestly, keep any earlier good copy
             prev = lock.get(it["id"], {})
             entry = {"status": "failed", "attempted_at": now, "error": str(e)[:400]}
             if prev.get("status") == "fetched":
                 entry["last_good"] = {k: prev[k] for k in ("retrieved_at", "version", "files")}
-            lock[it["id"]] = entry
-            fail += 1
-            print("FAIL", it["id"], e, file=sys.stderr)
+            return it["id"], entry, e
+
+    from concurrent.futures import ThreadPoolExecutor
+    results = {}
+    ok = fail = 0
+    with ThreadPoolExecutor(max_workers=a.workers) as ex:
+        for iid, entry, err in ex.map(run, todo):
+            results[iid] = entry
+            if entry["status"] == "fetched":
+                ok += 1
+                print("ok  ", iid, file=sys.stderr)
+            elif err is not None:
+                fail += 1
+                print("FAIL", iid, err, file=sys.stderr)
+    # merge into the lock as it is on disk now, so parallel runs don't clobber each other
+    lock = json.load(open(lock_p, encoding="utf-8")) if os.path.exists(lock_p) else {}
+    lock.update(results)
     with open(lock_p, "w", encoding="utf-8") as f:
         json.dump(dict(sorted(lock.items())), f, ensure_ascii=False, indent=2)
         f.write("\n")

@@ -12,7 +12,8 @@
     "copyrighted": "Copyright held by a private or self-regulatory body. Not copied into this public repository; link only.",
     "unverified": "Reuse terms not verified. Link only until checked.",
     "hkma-noncommercial": "HKMA Terms and Conditions of Use: reproduction only for non-commercial purposes, unmodified, with attribution (checked 2026-12-11). disola is commercial, so link only.",
-    "finma-consent": "FINMA terms and conditions: 'Any reproduction requires the prior written consent of the copyright holder' (checked 2026-12-11). Link only."
+    "finma-consent": "FINMA terms and conditions: 'Any reproduction requires the prior written consent of the copyright holder' (checked 2026-12-11). Link only.",
+    "cjeu-reproduction": "CJEU copyright page: 'You may reproduce the judicial decisions found in the case-law database', noting they may contain third-party works (checked 2026-12-11). No statement on commercial use."
   },
   "items": [
     {
@@ -370,6 +371,137 @@
       "licence": "us-public-domain",
       "redistribute": true,
       "notes": "Federal Register type is Proposed Rule, but the title ends \"; Withdrawal\": this withdraws the 2020 proposal to lower the cross-border threshold to USD 250 and extend the rule to CVC. Verify before relying on it."
+    },
+    {
+      "id": "us-cfpb-1033",
+      "jurisdiction": "US",
+      "title": "Personal Financial Data Rights (CFPB open-banking rule)",
+      "citation": "12 CFR Part 1033",
+      "topics": [
+        "agent-access",
+        "authorisation"
+      ],
+      "status": "final rule 2024; under reconsideration since 2025-08-22 (see us-fr-2025-16139)",
+      "kind": "ecfr",
+      "params": {
+        "title": 12,
+        "part": "1033"
+      },
+      "official_url": "https://www.ecfr.gov/current/title-12/part-1033",
+      "licence": "us-public-domain",
+      "redistribute": true,
+      "notes": "Governs third-party (incl. agent) access to consumer account data via authorized third parties. Compliance dates and scope are being reconsidered."
+    },
+    {
+      "id": "us-fr-2024-25079",
+      "jurisdiction": "US",
+      "title": "CFPB final rule: Personal Financial Data Rights (adopting release for 12 CFR 1033)",
+      "citation": "Federal Register doc. 2024-25079",
+      "topics": [
+        "agent-access"
+      ],
+      "status": "see lock.json",
+      "kind": "fr",
+      "params": {
+        "document_number": "2024-25079"
+      },
+      "official_url": "https://www.federalregister.gov/d/2024-25079",
+      "licence": "us-public-domain",
+      "redistribute": true,
+      "notes": "Adopting releases carry the regulator's interpretation of the rule text; they are often cited as guidance."
+    },
+    {
+      "id": "us-fr-2025-16139",
+      "jurisdiction": "US",
+      "title": "CFPB advance notice: Personal Financial Data Rights Reconsideration",
+      "citation": "Federal Register doc. 2025-16139",
+      "topics": [
+        "agent-access"
+      ],
+      "status": "see lock.json",
+      "kind": "fr",
+      "params": {
+        "document_number": "2025-16139"
+      },
+      "official_url": "https://www.federalregister.gov/d/2025-16139",
+      "licence": "us-public-domain",
+      "redistribute": true,
+      "notes": "Adopting releases carry the regulator's interpretation of the rule text; they are often cited as guidance."
+    },
+    {
+      "id": "us-fr-2025-00565",
+      "jurisdiction": "US",
+      "title": "CFPB proposed interpretive rule: Reg E for accounts using emerging payment mechanisms (incl. stablecoins)",
+      "citation": "Federal Register doc. 2025-00565",
+      "topics": [
+        "payments-liability",
+        "stablecoin"
+      ],
+      "status": "see lock.json",
+      "kind": "fr",
+      "params": {
+        "document_number": "2025-00565"
+      },
+      "official_url": "https://www.federalregister.gov/d/2025-00565",
+      "licence": "us-public-domain",
+      "redistribute": true,
+      "notes": "Adopting releases carry the regulator's interpretation of the rule text; they are often cited as guidance."
+    },
+    {
+      "id": "us-fr-2025-08646",
+      "jurisdiction": "US",
+      "title": "CFPB: withdrawal of the proposed interpretive rule applying Reg E to emerging payment mechanisms (incl. stablecoins)",
+      "citation": "Federal Register doc. 2025-08646",
+      "topics": [
+        "payments-liability",
+        "stablecoin"
+      ],
+      "status": "see lock.json",
+      "kind": "fr",
+      "params": {
+        "document_number": "2025-08646"
+      },
+      "official_url": "https://www.federalregister.gov/d/2025-08646",
+      "licence": "us-public-domain",
+      "redistribute": true,
+      "notes": "Adopting releases carry the regulator's interpretation of the rule text; they are often cited as guidance."
+    },
+    {
+      "id": "us-fr-2022-22670",
+      "jurisdiction": "US",
+      "title": "SEC final rule: Electronic Recordkeeping Requirements for Broker-Dealers (17a-4 amendments, adopting release)",
+      "citation": "Federal Register doc. 2022-22670",
+      "topics": [
+        "recordkeeping",
+        "audit-log"
+      ],
+      "status": "see lock.json",
+      "kind": "fr",
+      "params": {
+        "document_number": "2022-22670"
+      },
+      "official_url": "https://www.federalregister.gov/d/2022-22670",
+      "licence": "us-public-domain",
+      "redistribute": true,
+      "notes": "Adopting releases carry the regulator's interpretation of the rule text; they are often cited as guidance."
+    },
+    {
+      "id": "us-fr-2010-28303",
+      "jurisdiction": "US",
+      "title": "SEC final rule: Risk Management Controls for Brokers or Dealers With Market Access (15c3-5 adopting release)",
+      "citation": "Federal Register doc. 2010-28303",
+      "topics": [
+        "automated-controls"
+      ],
+      "status": "see lock.json",
+      "kind": "fr",
+      "params": {
+        "document_number": "2010-28303"
+      },
+      "official_url": "https://www.federalregister.gov/d/2010-28303",
+      "licence": "us-public-domain",
+      "redistribute": true,
+      "notes": "Adopting releases carry the regulator's interpretation of the rule text; they are often cited as guidance."
     },
     {
       "id": "us-ucc-4a",
@@ -837,6 +969,2215 @@
       "notes": "Not collected: originals without dozens of amendments would mislead. Use consolidated versions when needed."
     },
     {
+      "id": "eu-l2-2024-1504",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: specifying the procedural rules for the exercise of the power to impose fines or periodic penalty payments by the European Banking Authority on issuers of significant asset-referenced tokens and issue",
+      "citation": "Commission Delegated Regulation (EU) 2024/1504 (CELEX 32024R1504)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-02-22",
+      "kind": "cellar",
+      "params": {
+        "celex": "32024R1504"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1504",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2024-1506",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: specifying certain criteria for classifying asset-referenced tokens and e-money tokens as significant",
+      "citation": "Commission Delegated Regulation (EU) 2024/1506 (CELEX 32024R1506)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-02-22",
+      "kind": "cellar",
+      "params": {
+        "celex": "32024R1506"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1506",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2024-1507",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: specifying the criteria and factors to be taken into account by the European Securities Markets Authority, the European Banking Authority and competent authorities in relation to their intervention po",
+      "citation": "Commission Delegated Regulation (EU) 2024/1507 (CELEX 32024R1507)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-02-22",
+      "kind": "cellar",
+      "params": {
+        "celex": "32024R1507"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1507",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2024-1503",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: specifying the fees charged by the European Banking Authority to issuers of significant asset-referenced tokens and issuers of significant e-money tokens",
+      "citation": "Commission Delegated Regulation (EU) 2024/1503 (CELEX 32024R1503)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-02-22",
+      "kind": "cellar",
+      "params": {
+        "celex": "32024R1503"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1503",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2024-2494",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to standard forms, templates and procedures for the cooperation and exchange of information between competent authorities and EBA and ESMA",
+      "citation": "Commission Implementing Regulation (EU) 2024/2494 (CELEX 32024R2494)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-09-24",
+      "kind": "cellar",
+      "params": {
+        "celex": "32024R2494"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2494",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2024-2545",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to standard forms, templates and procedures for the cooperation and exchange of information between competent authorities",
+      "citation": "Commission Implementing Regulation (EU) 2024/2545 (CELEX 32024R2545)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-09-24",
+      "kind": "cellar",
+      "params": {
+        "celex": "32024R2545"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2545",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-292",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards establishing a template document for cooperation arrangements between competent authorities and supervisory authorities of third countries",
+      "citation": "Commission Delegated Regulation (EU) 2025/292 (CELEX 32025R0292)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-09-26",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0292"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0292",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-293",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the requirements, templates and procedures for the handling of complaints relating to asset referenced tokens",
+      "citation": "Commission Delegated Regulation (EU) 2025/293 (CELEX 32025R0293)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-09-30",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0293"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0293",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-294",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the requirements, templates and procedures for the handling of complaints by the crypto-asset service providers",
+      "citation": "Commission Delegated Regulation (EU) 2025/294 (CELEX 32025R0294)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-10-01",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0294"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0294",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-300",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards on information to be exchanged between competent authorities",
+      "citation": "Commission Delegated Regulation (EU) 2025/300 (CELEX 32025R0300)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-10-10",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0300"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0300",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-304",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to standard forms, templates and procedures for the notification by certain financial entities of their intention to provide crypto-asset services",
+      "citation": "Commission Implementing Regulation (EU) 2025/304 (CELEX 32025R0304)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-10-31",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0304"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0304",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-303",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the information to be included by certain financial entities in the notification of their intention to provide crypto-asset services",
+      "citation": "Commission Delegated Regulation (EU) 2025/303 (CELEX 32025R0303)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-10-31",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0303"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0303",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-298",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the methodology to estimate the number and value of transactions associated to uses of asset-referenced tokens and of e-money tokens denominate",
+      "citation": "Commission Delegated Regulation (EU) 2025/298 (CELEX 32025R0298)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-10-31",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0298"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0298",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-306",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to standard forms, templates and procedures for the information to be included in the application for authorisation as a crypto-asset service provider",
+      "citation": "Commission Implementing Regulation (EU) 2025/306 (CELEX 32025R0306)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-10-31",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0306"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0306",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-297",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the conditions for the establishment and functioning of consultative supervisory colleges",
+      "citation": "Commission Delegated Regulation (EU) 2025/297 (CELEX 32025R0297)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-10-31",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0297"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0297",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-296",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the procedure for the approval of a crypto-asset white paper",
+      "citation": "Commission Delegated Regulation (EU) 2025/296 (CELEX 32025R0296)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-10-31",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0296"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0296",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-299",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: on markets in crypto-assets with regard to regulatory technical standards on continuity and regularity in the performance of crypto-asset services",
+      "citation": "Commission Delegated Regulation (EU) 2025/299 (CELEX 32025R0299)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-10-31",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0299"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0299",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-305",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the information to be included in an application for authorisation as a crypto-asset service provider",
+      "citation": "Commission Delegated Regulation (EU) 2025/305 (CELEX 32025R0305)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-10-31",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0305"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0305",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2024-2861",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to the technical means for the appropriate public disclosure of inside information and for delaying the public disclosure of that information",
+      "citation": "Commission Implementing Regulation (EU) 2024/2861 (CELEX 32024R2861)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-11-12",
+      "kind": "cellar",
+      "params": {
+        "celex": "32024R2861"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2861",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2024-2902",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to reporting related to asset-referenced tokens and to e-money tokens denominated in a currency that is not an official currency of a Member State",
+      "citation": "Commission Implementing Regulation (EU) 2024/2902 (CELEX 32024R2902)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-11-20",
+      "kind": "cellar",
+      "params": {
+        "celex": "32024R2902"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2902",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-417",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the manner in which crypto-asset service providers operating a trading platform for crypto-assets are to present transparency data",
+      "citation": "Commission Delegated Regulation (EU) 2025/417 (CELEX 32025R0417)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-11-28",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0417"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0417",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2024-2984",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to forms, formats and templates for the crypto-asset white papers",
+      "citation": "Commission Implementing Regulation (EU) 2024/2984 (CELEX 32024R2984)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-11-29",
+      "kind": "cellar",
+      "params": {
+        "celex": "32024R2984"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2984",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-416",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the content and format of order book records for crypto-asset service providers operating a trading platform for crypto-assets",
+      "citation": "Commission Delegated Regulation (EU) 2025/416 (CELEX 32025R0416)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-11-29",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0416"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0416",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-415",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying adjustment of own funds requirement and minimum features of stress testing programmes of issuers of asset-referenced tokens or of e-money token",
+      "citation": "Commission Delegated Regulation (EU) 2025/415 (CELEX 32025R0415)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-12-13",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0415"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0415",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-418",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the minimum content of the governance arrangements on the remuneration policy of issuers of significant asset-referenced or e-money tokens",
+      "citation": "Commission Delegated Regulation (EU) 2025/418 (CELEX 32025R0418)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-12-16",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0418"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0418",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-419",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the procedure and timeframe for an issuer of asset-referenced tokens or of e-money tokens to adjust the amount of its own funds",
+      "citation": "Commission Delegated Regulation (EU) 2025/419 (CELEX 32025R0419)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-12-16",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0419"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0419",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-421",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the data necessary for the classification of crypto-asset white papers and the practical arrangements to ensure that such data is machine-reada",
+      "citation": "Commission Delegated Regulation (EU) 2025/421 (CELEX 32025R0421)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-12-16",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0421"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0421",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-422",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the content, methodologies and presentation of information in respect of sustainability indicators in relation to adverse impacts on the climat",
+      "citation": "Commission Delegated Regulation (EU) 2025/422 (CELEX 32025R0422)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-12-17",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0422"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0422",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-413",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the detailed content of information necessary to carry out the assessment of a proposed acquisition of a qualifying holding in an issuer of an",
+      "citation": "Commission Delegated Regulation (EU) 2025/413 (CELEX 32025R0413)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-12-18",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0413"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0413",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-414",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the detailed content of information necessary to carry out the assessment of a proposed acquisition of a qualifying holding in a crypto-asset s",
+      "citation": "Commission Delegated Regulation (EU) 2025/414 (CELEX 32025R0414)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2024-12-18",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0414"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0414",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-1140",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying records to be kept of all crypto-asset services, activities, orders and transactions undertaken",
+      "citation": "Commission Delegated Regulation (EU) 2025/1140 (CELEX 32025R1140)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2025-02-27",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R1140"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1140",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-1142",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the requirements for policies and procedures on conflicts of interest for crypto-asset service providers and the details and methodology for th",
+      "citation": "Commission Delegated Regulation (EU) 2025/1142 (CELEX 32025R1142)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2025-02-27",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R1142"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1142",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-1141",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: as regards regulatory technical standards specifying the requirements for policies and procedures on conflicts of interest for issuers of asset-referenced tokens",
+      "citation": "Commission Delegated Regulation (EU) 2025/1141 (CELEX 32025R1141)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2025-02-27",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R1141"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1141",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-885",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the arrangements, systems and procedures to prevent, detect and report market abuse, the templates to be used for reporting suspected market ab",
+      "citation": "Commission Delegated Regulation (EU) 2025/885 (CELEX 32025R0885)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2025-04-29",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0885"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0885",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-1126",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to the establishment of standard forms, templates and procedures for the information to be included in the application for authorisation to offer asset-referenced tokens to the public and",
+      "citation": "Commission Implementing Regulation (EU) 2025/1126 (CELEX 32025R1126)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2025-06-05",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R1126"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1126",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-1125",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the information in an application for authorisation to offer asset-referenced tokens to the public or to seek their admission to trading",
+      "citation": "Commission Delegated Regulation (EU) 2025/1125 (CELEX 32025R1125)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2025-06-05",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R1125"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1125",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-1264",
+      "jurisdiction": "EU",
+      "title": "MiCA level 2: with regard to regulatory technical standards specifying the minimum contents of the liquidity management policy and procedures for certain issuers of asset-referenced tokens and e-money tokens",
+      "citation": "Commission Delegated Regulation (EU) 2025/1264 (CELEX 32025R1264)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "adopted 2025-06-27",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R1264"
+      },
+      "parent": "eu-mica",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1264",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2024-1502",
+      "jurisdiction": "EU",
+      "title": "DORA level 2: specifying the criteria for the designation of ICT third-party service providers as critical for financial entities",
+      "citation": "Commission Delegated Regulation (EU) 2024/1502 (CELEX 32024R1502)",
+      "topics": [
+        "vendor",
+        "operational-resilience"
+      ],
+      "status": "adopted 2024-02-22",
+      "kind": "cellar",
+      "params": {
+        "celex": "32024R1502"
+      },
+      "parent": "eu-dora",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1502",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2024-1505",
+      "jurisdiction": "EU",
+      "title": "DORA level 2: Commission Delegated Regulation (EU) 2024/1505 of 22 February 2024 supplementing Regulation (EU) 2022/2554 of the European Parliament and of the Council by determining the amount of the oversight fees",
+      "citation": "Commission Delegated Regulation (EU) 2024/1505 (CELEX 32024R1505)",
+      "topics": [
+        "vendor",
+        "operational-resilience"
+      ],
+      "status": "adopted 2024-02-22",
+      "kind": "cellar",
+      "params": {
+        "celex": "32024R1505"
+      },
+      "parent": "eu-dora",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1505",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2024-1772",
+      "jurisdiction": "EU",
+      "title": "DORA level 2: with regard to regulatory technical standards specifying the criteria for the classification of ICT-related incidents and cyber threats, setting out materiality thresholds and specifying the details o",
+      "citation": "Commission Delegated Regulation (EU) 2024/1772 (CELEX 32024R1772)",
+      "topics": [
+        "vendor",
+        "operational-resilience"
+      ],
+      "status": "adopted 2024-03-13",
+      "kind": "cellar",
+      "params": {
+        "celex": "32024R1772"
+      },
+      "parent": "eu-dora",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1772",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2024-1773",
+      "jurisdiction": "EU",
+      "title": "DORA level 2: with regard to regulatory technical standards specifying the detailed content of the policy regarding contractual arrangements on the use of ICT services supporting critical or important functions pro",
+      "citation": "Commission Delegated Regulation (EU) 2024/1773 (CELEX 32024R1773)",
+      "topics": [
+        "vendor",
+        "operational-resilience"
+      ],
+      "status": "adopted 2024-03-13",
+      "kind": "cellar",
+      "params": {
+        "celex": "32024R1773"
+      },
+      "parent": "eu-dora",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1773",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2024-1774",
+      "jurisdiction": "EU",
+      "title": "DORA level 2: with regard to regulatory technical standards specifying ICT risk management tools, methods, processes, and policies and the simplified ICT risk management framework",
+      "citation": "Commission Delegated Regulation (EU) 2024/1774 (CELEX 32024R1774)",
+      "topics": [
+        "vendor",
+        "operational-resilience"
+      ],
+      "status": "adopted 2024-03-13",
+      "kind": "cellar",
+      "params": {
+        "celex": "32024R1774"
+      },
+      "parent": "eu-dora",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1774",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-301",
+      "jurisdiction": "EU",
+      "title": "DORA level 2: with regard to regulatory technical standards specifying the content and time limits for the initial notification of, and intermediate and final report on, major ICT-related incidents, and the content",
+      "citation": "Commission Delegated Regulation (EU) 2025/301 (CELEX 32025R0301)",
+      "topics": [
+        "vendor",
+        "operational-resilience"
+      ],
+      "status": "adopted 2024-10-23",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0301"
+      },
+      "parent": "eu-dora",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0301",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-302",
+      "jurisdiction": "EU",
+      "title": "DORA level 2: with regard to the standard forms, templates, and procedures for financial entities to report a major ICT-related incident and to notify a significant cyber threat",
+      "citation": "Commission Implementing Regulation (EU) 2025/302 (CELEX 32025R0302)",
+      "topics": [
+        "vendor",
+        "operational-resilience"
+      ],
+      "status": "adopted 2024-10-23",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0302"
+      },
+      "parent": "eu-dora",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0302",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-295",
+      "jurisdiction": "EU",
+      "title": "DORA level 2: with regard to regulatory technical standards on harmonisation of conditions enabling the conduct of the oversight activities",
+      "citation": "Commission Delegated Regulation (EU) 2025/295 (CELEX 32025R0295)",
+      "topics": [
+        "vendor",
+        "operational-resilience"
+      ],
+      "status": "adopted 2024-10-24",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0295"
+      },
+      "parent": "eu-dora",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0295",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2024-2956",
+      "jurisdiction": "EU",
+      "title": "DORA level 2: with regard to standard templates for the register of information",
+      "citation": "Commission Implementing Regulation (EU) 2024/2956 (CELEX 32024R2956)",
+      "topics": [
+        "vendor",
+        "operational-resilience"
+      ],
+      "status": "adopted 2024-11-29",
+      "kind": "cellar",
+      "params": {
+        "celex": "32024R2956"
+      },
+      "parent": "eu-dora",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R2956",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-420",
+      "jurisdiction": "EU",
+      "title": "DORA level 2: with regard to regulatory technical standards to specify the criteria for determining the composition of the joint examination team ensuring a balanced participation of staff members from the ESAs and",
+      "citation": "Commission Delegated Regulation (EU) 2025/420 (CELEX 32025R0420)",
+      "topics": [
+        "vendor",
+        "operational-resilience"
+      ],
+      "status": "adopted 2024-12-16",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0420"
+      },
+      "parent": "eu-dora",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0420",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-1190",
+      "jurisdiction": "EU",
+      "title": "DORA level 2: with regard to regulatory technical standards specifying the criteria used for identifying financial entities required to perform threat-led penetration testing, the requirements and standards governi",
+      "citation": "Commission Delegated Regulation (EU) 2025/1190 (CELEX 32025R1190)",
+      "topics": [
+        "vendor",
+        "operational-resilience"
+      ],
+      "status": "adopted 2025-02-13",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R1190"
+      },
+      "parent": "eu-dora",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R1190",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-532",
+      "jurisdiction": "EU",
+      "title": "DORA level 2: with regard to regulatory technical standards specifying the elements that a financial entity has to determine and assess when subcontracting ICT services supporting critical or important functions",
+      "citation": "Commission Delegated Regulation (EU) 2025/532 (CELEX 32025R0532)",
+      "topics": [
+        "vendor",
+        "operational-resilience"
+      ],
+      "status": "adopted 2025-03-24",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0532"
+      },
+      "parent": "eu-dora",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0532",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-454",
+      "jurisdiction": "EU",
+      "title": "AI Act level 2: as regards the establishment of a scientific panel of independent experts in the field of artificial intelligence",
+      "citation": "Commission Implementing Regulation (EU) 2025/454 (CELEX 32025R0454)",
+      "topics": [
+        "ai"
+      ],
+      "status": "adopted 2025-03-07",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0454"
+      },
+      "parent": "eu-ai-act",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0454",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2026-1755",
+      "jurisdiction": "EU",
+      "title": "AI Act level 2: Commission Implementing Regulation (EU) 2026/1755 of 20 July 2026 on detailed arrangements for the conduct of certain proceedings by the Commission pursuant to Regulation (EU) 2024/1689 of the Europea",
+      "citation": "Commission Implementing Regulation (EU) 2026/1755 (CELEX 32026R1755)",
+      "topics": [
+        "ai"
+      ],
+      "status": "adopted 2026-07-20",
+      "kind": "cellar",
+      "params": {
+        "celex": "32026R1755"
+      },
+      "parent": "eu-ai-act",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R1755",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2026-2487",
+      "jurisdiction": "EU",
+      "title": "AI Act level 2: as regards the establishment, development, implementation, operation and supervision of AI regulatory sandboxes",
+      "citation": "Commission Implementing Regulation (EU) 2026/2487 (CELEX 32026R2487)",
+      "topics": [
+        "ai"
+      ],
+      "status": "adopted 2026-11-10",
+      "kind": "cellar",
+      "params": {
+        "celex": "32026R2487"
+      },
+      "parent": "eu-ai-act",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32026R2487",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2017-2055",
+      "jurisdiction": "EU",
+      "title": "PSD2 level 2: with regard to regulatory technical standards for the cooperation and exchange of information between competent authorities relating to the exercise of the right of establishment and the freedom to pr",
+      "citation": "Commission Delegated Regulation (EU) 2017/2055 (CELEX 32017R2055)",
+      "topics": [
+        "payments-liability",
+        "authentication"
+      ],
+      "status": "adopted 2017-06-23",
+      "kind": "cellar",
+      "params": {
+        "celex": "32017R2055"
+      },
+      "parent": "eu-psd2",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R2055",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2019-411",
+      "jurisdiction": "EU",
+      "title": "PSD2 level 2: with regard to regulatory technical standards setting technical requirements on development, operation and maintenance of the electronic central register within the field of payment services and on ac",
+      "citation": "Commission Delegated Regulation (EU) 2019/411 (CELEX 32019R0411)",
+      "topics": [
+        "payments-liability",
+        "authentication"
+      ],
+      "status": "adopted 2018-11-29",
+      "kind": "cellar",
+      "params": {
+        "celex": "32019R0411"
+      },
+      "parent": "eu-psd2",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0411",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2019-410",
+      "jurisdiction": "EU",
+      "title": "PSD2 level 2: Commission Implementing Regulation (EU) 2019/410 of 29 November 2018 laying down implementing technical standards with regard to the details and structure of the information to be notified, in the fie",
+      "citation": "Commission Implementing Regulation (EU) 2019/410 (CELEX 32019R0410)",
+      "topics": [
+        "payments-liability",
+        "authentication"
+      ],
+      "status": "adopted 2018-11-29",
+      "kind": "cellar",
+      "params": {
+        "celex": "32019R0410"
+      },
+      "parent": "eu-psd2",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019R0410",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2020-1423",
+      "jurisdiction": "EU",
+      "title": "PSD2 level 2: with regard to regulatory technical standards on the criteria for appointing central contact points within the field of payment services and on the functions of those central contact points (Text with",
+      "citation": "Commission Delegated Regulation (EU) 2020/1423 (CELEX 32020R1423)",
+      "topics": [
+        "payments-liability",
+        "authentication"
+      ],
+      "status": "adopted 2019-03-14",
+      "kind": "cellar",
+      "params": {
+        "celex": "32020R1423"
+      },
+      "parent": "eu-psd2",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32020R1423",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2021-1722",
+      "jurisdiction": "EU",
+      "title": "PSD2 level 2: with regard to regulatory technical standards specifying the framework for cooperation and the exchange of information between competent authorities of the home and the host Member States in the conte",
+      "citation": "Commission Delegated Regulation (EU) 2021/1722 (CELEX 32021R1722)",
+      "topics": [
+        "payments-liability",
+        "authentication"
+      ],
+      "status": "adopted 2021-06-18",
+      "kind": "cellar",
+      "params": {
+        "celex": "32021R1722"
+      },
+      "parent": "eu-psd2",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021R1722",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2022-2360",
+      "jurisdiction": "EU",
+      "title": "PSD2 level 2: on Delegated Regulation (EU) 2022/2360 of 3 August 2022 amending the regulatory technical standards laid down in Delegated Regulation (EU) 2018/389 as regards the 90-day exemption for account access (",
+      "citation": "Commission Delegated Regulation (EU) 2022/2360 (CELEX 32022R2360)",
+      "topics": [
+        "payments-liability",
+        "authentication"
+      ],
+      "status": "adopted 2022-08-03",
+      "kind": "cellar",
+      "params": {
+        "celex": "32022R2360"
+      },
+      "parent": "eu-psd2",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2360",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-l2-2025-212",
+      "jurisdiction": "EU",
+      "title": "PSD2 level 2: with regard to regulatory technical standards for the cooperation and exchange of information between competent authorities relating to the exercise of the right of establishment and the freedom to pr",
+      "citation": "Commission Delegated Regulation (EU) 2025/212 (CELEX 32025R0212)",
+      "topics": [
+        "payments-liability",
+        "authentication"
+      ],
+      "status": "adopted 2024-09-13",
+      "kind": "cellar",
+      "params": {
+        "celex": "32025R0212"
+      },
+      "parent": "eu-psd2",
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32025R0212",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Original OJ text plus consolidation where one exists. Found via cdm:resource_legal_based_on_resource_legal in Cellar.",
+      "dir": "eu/level2"
+    },
+    {
+      "id": "eu-amld4",
+      "jurisdiction": "EU",
+      "title": "Anti-Money Laundering Directive (AMLD4, as amended by AMLD5)",
+      "citation": "Directive (EU) 2015/849 (CELEX 32015L0849)",
+      "topics": [
+        "aml"
+      ],
+      "status": "in force until replaced by AMLR on 2027-07-10",
+      "kind": "cellar",
+      "params": {
+        "celex": "32015L0849"
+      },
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L0849",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Directive: binding text is national law; see regulations/eu/national/32015L0849.json."
+    },
+    {
+      "id": "eu-cj-2011-616",
+      "jurisdiction": "EU",
+      "title": "CJEU C-616/11 T-Mobile Austria GmbH v Verein für Konsumenteninformation.",
+      "citation": "Judgment of 2014-04-09, Case C-616/11 (CELEX 62011CJ0616)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62011CJ0616",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD1"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62011CJ0616",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD1. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2014-235",
+      "jurisdiction": "EU",
+      "title": "CJEU C-235/14 Safe Interenvios, SA v Liberbank, SA and Others.",
+      "citation": "Judgment of 2016-03-10, Case C-235/14 (CELEX 62014CJ0235)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62014CJ0235",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD1"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62014CJ0235",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD1. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2015-375",
+      "jurisdiction": "EU",
+      "title": "CJEU C-375/15 BAWAG PSK Bank für Arbeit und Wirtschaft und Österreichische Postsparkasse AG v Verein für Konsumenteninformation.",
+      "citation": "Judgment of 2017-01-25, Case C-375/15 (CELEX 62015CJ0375)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62015CJ0375",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD1"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62015CJ0375",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD1. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2016-643",
+      "jurisdiction": "EU",
+      "title": "CJEU C-643/16 American Express Co. v The Lords Commissioners of Her Majesty’s Treasury.",
+      "citation": "Judgment of 2018-02-07, Case C-643/16 (CELEX 62016CJ0643)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62016CJ0643",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD2",
+        "PSD1",
+        "EMD2"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62016CJ0643",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD2, PSD1, EMD2. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2016-304",
+      "jurisdiction": "EU",
+      "title": "CJEU C-304/16 American Express Co. v The Lords Commissioners of Her Majesty’s Treasury.",
+      "citation": "Judgment of 2018-02-07, Case C-304/16 (CELEX 62016CJ0304)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62016CJ0304",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD2"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62016CJ0304",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD2. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2016-568",
+      "jurisdiction": "EU",
+      "title": "CJEU C-568/16 Rasool Entertainment GmbH and Staatsanwaltschaft Stuttgart v Faiz Rasool.",
+      "citation": "Judgment of 2018-03-22, Case C-568/16 (CELEX 62016CJ0568)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62016CJ0568",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD1"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62016CJ0568",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD1. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2017-191",
+      "jurisdiction": "EU",
+      "title": "CJEU C-191/17 Bundeskammer für Arbeiter und Angestellte v ING-DiBa Direktbank Austria Niederlassung der ING-DiBa AG.",
+      "citation": "Judgment of 2018-10-04, Case C-191/17 (CELEX 62017CJ0191)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62017CJ0191",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD1"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62017CJ0191",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD1. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2017-389",
+      "jurisdiction": "EU",
+      "title": "CJEU C-389/17 Proceedings brought by „Paysera LT“ UAB.",
+      "citation": "Judgment of 2019-01-16, Case C-389/17 (CELEX 62017CJ0389)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62017CJ0389",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD1",
+        "EMD2"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62017CJ0389",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD1, EMD2. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2018-245",
+      "jurisdiction": "EU",
+      "title": "CJEU C-245/18 Tecnoservice Int. Srl, in liquidation v Poste Italiane SpA.",
+      "citation": "Judgment of 2019-03-21, Case C-245/18 (CELEX 62018CJ0245)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62018CJ0245",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD1"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0245",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD1. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2018-295",
+      "jurisdiction": "EU",
+      "title": "CJEU C-295/18 Mediterranean Shipping Company (Portugal) - Agentes de Navegação SA v Banco Comercial Português SA and Caixa Geral de Depósitos, SA.",
+      "citation": "Judgment of 2019-04-11, Case C-295/18 (CELEX 62018CJ0295)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62018CJ0295",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD1"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0295",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD1. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2018-390",
+      "jurisdiction": "EU",
+      "title": "CJEU C-390/18 Criminal proceedings against X.",
+      "citation": "Judgment of 2019-12-19, Case C-390/18 (CELEX 62018CJ0390)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62018CJ0390",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD1"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0390",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD1. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2018-384",
+      "jurisdiction": "EU",
+      "title": "CJEU C-384/18 European Commission v Kingdom of Belgium.",
+      "citation": "Judgment of 2020-02-27, Case C-384/18 (CELEX 62018CJ0384)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62018CJ0384",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0384",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2018-480",
+      "jurisdiction": "EU",
+      "title": "CJEU C-480/18 AS „PrivatBank” v Finanšu un kapitāla tirgus komisija.",
+      "citation": "Judgment of 2020-04-02, Case C-480/18 (CELEX 62018CJ0480)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62018CJ0480",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD2",
+        "PSD1"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0480",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD2, PSD1. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2018-549",
+      "jurisdiction": "EU",
+      "title": "CJEU C-549/18 European Commission v Romania.",
+      "citation": "Judgment of 2020-07-16, Case C-549/18 (CELEX 62018CJ0549)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62018CJ0549",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0549",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2018-550",
+      "jurisdiction": "EU",
+      "title": "CJEU C-550/18 European Commission v Ireland.",
+      "citation": "Judgment of 2020-07-16, Case C-550/18 (CELEX 62018CJ0550)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62018CJ0550",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0550",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2018-778",
+      "jurisdiction": "EU",
+      "title": "CJEU C-778/18 Association française des usagers de banques v Ministre de l'Économie et des Finances.",
+      "citation": "Judgment of 2020-10-15, Case C-778/18 (CELEX 62018CJ0778)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62018CJ0778",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD2",
+        "PSD1"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0778",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD2, PSD1. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2019-287",
+      "jurisdiction": "EU",
+      "title": "CJEU C-287/19 DenizBank AG v Verein für Konsumenteninformation.",
+      "citation": "Judgment of 2020-11-11, Case C-287/19 (CELEX 62019CJ0287)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62019CJ0287",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD2",
+        "PSD1"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0287",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD2, PSD1. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2019-911",
+      "jurisdiction": "EU",
+      "title": "CJEU C-911/19 Fédération bancaire française (FBF) v Autorité de contrôle prudentiel et de résolution (ACPR).",
+      "citation": "Judgment of 2021-07-15, Case C-911/19 (CELEX 62019CJ0911)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62019CJ0911",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD2",
+        "PSD1",
+        "EMD2"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0911",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD2, PSD1, EMD2. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2020-337",
+      "jurisdiction": "EU",
+      "title": "CJEU C-337/20 DM and LR v Caisse régionale de Crédit agricole mutuel (CRCAM) - Alpes-Provence.",
+      "citation": "Judgment of 2021-09-02, Case C-337/20 (CELEX 62020CJ0337)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62020CJ0337",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD2",
+        "PSD1"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62020CJ0337",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD2, PSD1. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2019-790",
+      "jurisdiction": "EU",
+      "title": "CJEU C-790/19 Parchetul de pe lângă Tribunalul Braşov v LG and MH.",
+      "citation": "Judgment of 2021-09-02, Case C-790/19 (CELEX 62019CJ0790)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62019CJ0790",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0790",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2019-544",
+      "jurisdiction": "EU",
+      "title": "CJEU C-544/19 „ЕCOTEX BULGARIA“ LTD v Teritorialna direktsia na Natsionalnata agentsia za prihodite.",
+      "citation": "Judgment of 2021-10-06, Case C-544/19 (CELEX 62019CJ0544)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62019CJ0544",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0544",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2020-484",
+      "jurisdiction": "EU",
+      "title": "CJEU C-484/20 Vodafone Kabel Deutschland GmbH v Bundesverband der Verbraucherzentralen und Verbraucherverbände - Verbraucherzentrale Bundesverband eV.",
+      "citation": "Judgment of 2021-12-02, Case C-484/20 (CELEX 62020CJ0484)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62020CJ0484",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD2"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62020CJ0484",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD2. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2019-357",
+      "jurisdiction": "EU",
+      "title": "CJEU C-357/19 Criminal proceedings against PM and Others.",
+      "citation": "Judgment of 2021-12-21, Case C-357/19 (CELEX 62019CJ0357)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62019CJ0357",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62019CJ0357",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2020-562",
+      "jurisdiction": "EU",
+      "title": "CJEU C-562/20 SIA 'Rodl & Partner' v Valsts ieņēmumu dienests.",
+      "citation": "Judgment of 2022-11-17, Case C-562/20 (CELEX 62020CJ0562)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62020CJ0562",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62020CJ0562",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2020-37",
+      "jurisdiction": "EU",
+      "title": "CJEU C-37/20 WM and Sovim SA v Luxembourg Business Registers.",
+      "citation": "Judgment of 2022-11-22, Case C-37/20 (CELEX 62020CJ0037)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62020CJ0037",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62020CJ0037",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2021-78",
+      "jurisdiction": "EU",
+      "title": "CJEU C-78/21 AS 'PrivatBank' and Others v Finanšu un kapitāla tirgus komisija.",
+      "citation": "Judgment of 2023-03-02, Case C-78/21 (CELEX 62021CJ0078)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62021CJ0078",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0078",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2021-351",
+      "jurisdiction": "EU",
+      "title": "CJEU C-351/21 ZG v Beobank SA.",
+      "citation": "Judgment of 2023-03-16, Case C-351/21 (CELEX 62021CJ0351)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62021CJ0351",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD1"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62021CJ0351",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD1. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2022-661",
+      "jurisdiction": "EU",
+      "title": "CJEU C-661/22 'ABC Projektai' UAB v Lietuvos bankas.",
+      "citation": "Judgment of 2024-02-22, Case C-661/22 (CELEX 62022CJ0661)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62022CJ0661",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD2",
+        "EMD2"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0661",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD2, EMD2. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2023-22",
+      "jurisdiction": "EU",
+      "title": "CJEU C-22/23 'Citadeles nekustamie īpašumi' SIA v Valsts ieņēmumu dienests.",
+      "citation": "Judgment of 2024-04-18, Case C-22/23 (CELEX 62023CJ0022)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62023CJ0022",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0022",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2022-409",
+      "jurisdiction": "EU",
+      "title": "CJEU C-409/22 UA v 'Eurobank Bulgaria' AD.",
+      "citation": "Judgment of 2024-07-11, Case C-409/22 (CELEX 62022CJ0409)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62022CJ0409",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD1"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0409",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD1. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2022-579",
+      "jurisdiction": "EU",
+      "title": "CJEU C-579/22 Anglo Austrian AAB AG v European Central Bank (ECB) and Belegging-Maatschappij 'Far-Est' BV.",
+      "citation": "Judgment of 2024-09-12, Case C-579/22 (CELEX 62022CJ0579)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62022CJ0579",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62022CJ0579",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2024-3",
+      "jurisdiction": "EU",
+      "title": "CJEU C-3/24 ‘MISTRAL TRANS’ SIA v Valsts ieņēmumu dienests.",
+      "citation": "Judgment of 2024-12-05, Case C-3/24 (CELEX 62024CJ0003)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62024CJ0003",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0003",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2023-671",
+      "jurisdiction": "EU",
+      "title": "CJEU C-671/23 M v Lietuvos bankas.",
+      "citation": "Judgment of 2025-06-19, Case C-671/23 (CELEX 62023CJ0671)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62023CJ0671",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0671",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2023-509",
+      "jurisdiction": "EU",
+      "title": "CJEU C-509/23 SIA „Laimz” v Izložu un azartspēļu uzraudzības inspekcija.",
+      "citation": "Judgment of 2025-06-19, Case C-509/23 (CELEX 62023CJ0509)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62023CJ0509",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0509",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2023-665",
+      "jurisdiction": "EU",
+      "title": "CJEU C-665/23 IL v Veracash SAS.",
+      "citation": "Judgment of 2025-08-01, Case C-665/23 (CELEX 62023CJ0665)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62023CJ0665",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "PSD2",
+        "PSD1"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0665",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: PSD2, PSD1. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2024-590",
+      "jurisdiction": "EU",
+      "title": "CJEU C-590/24 Criminal proceedings against AK Dlhopolec s.r.o. and Others.",
+      "citation": "Judgment of 2026-01-22, Case C-590/24 (CELEX 62024CJ0590)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62024CJ0590",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0590",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2024-291",
+      "jurisdiction": "EU",
+      "title": "CJEU C-291/24 Steiermärkische Bank und Sparkassen AG and Others v Österreichische Finanzmarktaufsichtsbehörde (FMA).",
+      "citation": "Judgment of 2026-01-29, Case C-291/24 (CELEX 62024CJ0291)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62024CJ0291",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0291",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2024-428",
+      "jurisdiction": "EU",
+      "title": "CJEU C-428/24 FZ AR SpA and SX Ltd v Ministero dell’Economia e delle Finanze, Dipartimento del Tesoro, Comitato di Sicurezza Finanziaria and Others.",
+      "citation": "Judgment of 2026-05-21, Case C-428/24 (CELEX 62024CJ0428)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62024CJ0428",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "TFR 2015",
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0428",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: TFR 2015, AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2023-483",
+      "jurisdiction": "EU",
+      "title": "CJEU C-483/23 D and Others v Ministero dell'Economia e delle Finanze and Others.",
+      "citation": "Judgment of 2026-05-21, Case C-483/23 (CELEX 62023CJ0483)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62023CJ0483",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62023CJ0483",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2024-684",
+      "jurisdiction": "EU",
+      "title": "CJEU C-684/24 Across Fiduciaria SpA and Others v Presidenza del Consiglio dei ministri and Others.",
+      "citation": "Judgment of 2026-05-21, Case C-684/24 (CELEX 62024CJ0684)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62024CJ0684",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0684",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
+      "id": "eu-cj-2025-65",
+      "jurisdiction": "EU",
+      "title": "CJEU C-65/25 IFIS NPL INVESTING SpA v JM and Others.",
+      "citation": "Judgment of 2026-06-11, Case C-65/25 (CELEX 62025CJ0065)",
+      "topics": [
+        "case-law"
+      ],
+      "status": "judgment",
+      "kind": "cellar",
+      "params": {
+        "celex": "62025CJ0065",
+        "no_consolidation": true
+      },
+      "interprets": [
+        "AMLD4"
+      ],
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025CJ0065",
+      "licence": "cjeu-reproduction",
+      "redistribute": true,
+      "notes": "Interprets: AMLD4. Found via Cellar links to the act. Case number derived from CELEX; verify.",
+      "dir": "eu/case-law"
+    },
+    {
       "id": "sg-psa-2019",
       "jurisdiction": "SG",
       "title": "Payment Services Act 2019",
@@ -1089,6 +3430,82 @@
       "redistribute": true
     },
     {
+      "id": "jp-505M60000002048",
+      "jurisdiction": "JP",
+      "title": "Cabinet Office Order on Electronic Payment Instruments Service Providers (電子決済手段等取引業者に関する内閣府令)",
+      "citation": "Cabinet Office Order No. 48 of 2023",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "current enforced version (see lock.json)",
+      "kind": "egov",
+      "params": {
+        "law_id": "505M60000002048"
+      },
+      "official_url": "https://laws.e-gov.go.jp/law/505M60000002048",
+      "licence": "jp-copyright-art13",
+      "redistribute": true,
+      "notes": "Japanese only; the official text."
+    },
+    {
+      "id": "jp-422M60000002004",
+      "jurisdiction": "JP",
+      "title": "Cabinet Office Order on Funds Transfer Service Providers (資金移動業者に関する内閣府令)",
+      "citation": "Cabinet Office Order No. 4 of 2010",
+      "topics": [
+        "e-money",
+        "licensing"
+      ],
+      "status": "current enforced version (see lock.json)",
+      "kind": "egov",
+      "params": {
+        "law_id": "422M60000002004"
+      },
+      "official_url": "https://laws.e-gov.go.jp/law/422M60000002004",
+      "licence": "jp-copyright-art13",
+      "redistribute": true,
+      "notes": "Japanese only; the official text."
+    },
+    {
+      "id": "jp-429M60000002007",
+      "jurisdiction": "JP",
+      "title": "Cabinet Office Order on Crypto-Asset Exchange Service Providers (暗号資産交換業者に関する内閣府令)",
+      "citation": "Cabinet Office Order No. 7 of 2017",
+      "topics": [
+        "licensing",
+        "aml"
+      ],
+      "status": "current enforced version (see lock.json)",
+      "kind": "egov",
+      "params": {
+        "law_id": "429M60000002007"
+      },
+      "official_url": "https://laws.e-gov.go.jp/law/429M60000002007",
+      "licence": "jp-copyright-art13",
+      "redistribute": true,
+      "notes": "Japanese only; the official text."
+    },
+    {
+      "id": "jp-356AC0000000059",
+      "jurisdiction": "JP",
+      "title": "Banking Act (銀行法), incl. electronic payment agency service rules",
+      "citation": "Act No. 59 of 1981",
+      "topics": [
+        "licensing",
+        "agent-access"
+      ],
+      "status": "current enforced version (see lock.json)",
+      "kind": "egov",
+      "params": {
+        "law_id": "356AC0000000059"
+      },
+      "official_url": "https://laws.e-gov.go.jp/law/356AC0000000059",
+      "licence": "jp-copyright-art13",
+      "redistribute": true,
+      "notes": "Japanese only; the official text."
+    },
+    {
       "id": "ch-sr955_0",
       "jurisdiction": "CH",
       "title": "Anti-Money Laundering Act (AMLA)",
@@ -1285,6 +3702,141 @@
       "licence": "unverified",
       "notes": "PDF download returned HTTP 403 on 2026-12-11. Reuse terms not checked.",
       "redistribute": false
+    },
+    {
+      "id": "us-fincen-cvc-2019",
+      "jurisdiction": "US",
+      "title": "FinCEN guidance: application of FinCEN's regulations to business models involving convertible virtual currencies",
+      "citation": "FIN-2019-G001 (2019-05-09)",
+      "topics": [
+        "aml",
+        "licensing"
+      ],
+      "status": "guidance",
+      "kind": "index",
+      "official_url": "https://www.fincen.gov/sites/default/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf",
+      "licence": "us-public-domain",
+      "redistribute": false,
+      "notes": "Public domain, but fincen.gov is not on the network allowlist. Key text on when wallet providers, DApps and agents are money transmitters.",
+      "layer": "guidance"
+    },
+    {
+      "id": "us-case-aqua-star",
+      "jurisdiction": "US",
+      "title": "Aqua Star (USA) Corp. v. Travelers Casualty & Surety Co. of America",
+      "citation": "No. 16-35614 (9th Cir. 2018-04-17), unpublished memorandum",
+      "topics": [
+        "case-law",
+        "insurance",
+        "authorisation"
+      ],
+      "status": "case law",
+      "kind": "index",
+      "official_url": "https://law.justia.com/cases/federal/appellate-courts/ca9/16-35614/16-35614-2018-04-17.html",
+      "licence": "us-public-domain",
+      "redistribute": false,
+      "notes": "Authorised-user exclusion barred cover for a fraudulent transfer entered by a person with authority. Link is a secondary host; the court's own copy is on cdn.ca9.uscourts.gov (not allowlisted).",
+      "layer": "case law"
+    },
+    {
+      "id": "eu-eba-travel-rule-gl",
+      "jurisdiction": "EU",
+      "title": "EBA Travel Rule Guidelines",
+      "citation": "EBA/GL/2024/11 (2024-07-04), applicable from 2024-12-30",
+      "topics": [
+        "travel-rule",
+        "aml"
+      ],
+      "status": "guidance",
+      "kind": "index",
+      "official_url": "https://www.eba.europa.eu/sites/default/files/2024-07/6de6e9b9-0ed9-49cd-985d-c0834b5b4356/Travel%20Rule%20Guidelines.pdf",
+      "licence": "unverified",
+      "redistribute": false,
+      "notes": "eba.europa.eu is not on the allowlist and its reuse terms were not checked. Comply-or-explain guidelines addressed to PSPs and CASPs.",
+      "layer": "guidance"
+    },
+    {
+      "id": "intl-fatf-va-guidance-2021",
+      "jurisdiction": "INTL",
+      "title": "FATF Updated Guidance for a Risk-Based Approach to Virtual Assets and VASPs",
+      "citation": "FATF, October 2021",
+      "topics": [
+        "aml",
+        "travel-rule",
+        "stablecoin"
+      ],
+      "status": "guidance",
+      "kind": "index",
+      "official_url": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Guidance-rba-virtual-assets-2021.html",
+      "licence": "unverified",
+      "redistribute": false,
+      "notes": "Addresses stablecoins, unhosted wallets, DeFi and the travel rule. FATF PDFs returned 403 to automated requests.",
+      "layer": "guidance"
+    },
+    {
+      "id": "uk-psr-ps25-5",
+      "jurisdiction": "UK",
+      "title": "PSR PS25/5: APP scams reimbursement consolidated policy statement",
+      "citation": "PSR PS25/5 (May 2025)",
+      "topics": [
+        "payments-liability"
+      ],
+      "status": "guidance",
+      "kind": "index",
+      "official_url": "https://psr.org.uk/media/rhelv4op/ps25-5-app-scams-reimbursement-consolidated-policy-statement-may-2025.pdf",
+      "licence": "copyrighted",
+      "redistribute": false,
+      "notes": "Policy behind SD20. psr.org.uk is not on the allowlist.",
+      "layer": "guidance"
+    },
+    {
+      "id": "uk-payuk-fps-reimbursement",
+      "jurisdiction": "UK",
+      "title": "Pay.UK Faster Payments Reimbursement Rules (Schedule 4) and compliance monitoring regime",
+      "citation": "FPS Reimbursement Rules v4.0; CMR v6.0 (June 2026)",
+      "topics": [
+        "payments-liability"
+      ],
+      "status": "private rulebook",
+      "kind": "index",
+      "official_url": "https://www.wearepay.uk/wp-content/uploads/2024/12/FPS-Reimbursement-Rules-Schedule-4-v4.0.pdf",
+      "licence": "copyrighted",
+      "redistribute": false,
+      "notes": "Private scheme rulebook that operationalises SD20. Compliance monitoring regime v6.0: https://www.wearepay.uk/wp-content/uploads/2026/06/FPS-Reimbursement-Rules-Compliance-Monitoring-Regime-v6.0.pdf",
+      "layer": "private rulebook"
+    },
+    {
+      "id": "intl-card-scheme-rules",
+      "jurisdiction": "INTL",
+      "title": "Card scheme rules (Visa Core Rules, Mastercard Rules) and NACHA Operating Rules",
+      "citation": "various",
+      "topics": [
+        "payments-liability",
+        "authorisation"
+      ],
+      "status": "private rulebook",
+      "kind": "index",
+      "official_url": "https://www.nacha.org/rules",
+      "licence": "copyrighted",
+      "redistribute": false,
+      "notes": "Private rulebooks that allocate fraud and unauthorised-transaction losses between members. Not collected. URLs other than NACHA's not verified.",
+      "layer": "private rulebook"
+    },
+    {
+      "id": "us-ofac-enforcement",
+      "jurisdiction": "US",
+      "title": "OFAC civil penalties and enforcement information (incl. virtual currency cases)",
+      "citation": "OFAC enforcement releases",
+      "topics": [
+        "sanctions"
+      ],
+      "status": "enforcement",
+      "kind": "index",
+      "official_url": "https://ofac.treasury.gov/civil-penalties-and-enforcement-information",
+      "licence": "us-public-domain",
+      "redistribute": false,
+      "notes": "Public domain, but ofac.treasury.gov is not on the allowlist. URL not verified.",
+      "layer": "enforcement"
     }
   ]
 }
