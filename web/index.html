@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>disola — mandates for AI agents that move money</title>
+<title>disola: mandates for AI agents that move money</title>
 <meta name="description" content="Typed intents, enforced mandates and a tamper-evident record for AI agents that move money. Supabase, Arc and Monad testnets.">
 <link rel="stylesheet" href="site.css">
 </head><body class="home"><div class="wrap">
@@ -16,16 +16,16 @@
  <h2>The problem</h2>
  <p class="pull">"A prompt expresses intent; it does not enforce authority."<span>J.P. Morgan Payments, Chief Data and Analytics Officer, 29 September 2026</span></p>
  <p>Banks have begun testing agents on tokenized money, and only in tests so far. HSBC ran agent micropayments on tokenized deposits on a testnet (9 October 2026). J.P. Morgan ran Hyundai Card's agent under a signed mandate on Kinexys, in a simulated environment with no live value moving (18 November 2026). Both describe the same controls: a mandate a machine can read, a policy check the agent can't get around, and a permanent record of each decision.</p>
- <p>The failures to date are mostly ordinary. Bankr's agent wallet lost roughly $155,000–$174,000 when manipulated model output was accepted as an authorized order, with no keys or contracts compromised (Cointelegraph, 13 May 2026). Lobstar Wilde's agent sent about 52 million tokens instead of about 52,000 after losing state (22 February 2026), and a per-transfer cap would have stopped it.</p>
+ <p>The failures to date are mostly ordinary. Bankr's agent wallet lost roughly $155,000 to $174,000 when manipulated model output was accepted as an authorized order, with no keys or contracts compromised (Cointelegraph, 13 May 2026). Lobstar Wilde's agent sent about 52 million tokens instead of about 52,000 after losing state (22 February 2026), and a per-transfer cap would have stopped it.</p>
  <p>Wallets and custodians already offer per-chain spending rules. Less common for on-chain money is a limit check that also leaves a reviewable reason for each action, and a single mandate whose limits and revocation hold on more than one chain. disola is a prototype of both.</p>
 </section>
 
 <section id="approach">
  <h2>Approach</h2>
- <p>The agent isn't trusted to write transactions. It says what it wants in a structured form, the mandate is checked against that statement, and the chain refuses anything outside the limits.</p>
+ <p>The agent never writes transactions. It states what it wants in a structured form, the mandate is checked against that statement, and the chain refuses anything outside the limits.</p>
  <div class="rows">
   <div><div><b>Typed intent</b><span class="label built">built in this demo</span></div><p>The agent submits payee (by LEI), amount, asset, chain, deadline and an invoice hash. It has no direct access to tables. A single Postgres function makes the decision and records the reasons.</p></div>
-  <div><div><b>Solvers</b><span class="label design">design only, not built</span></div><p>Solvers would compete to fill an intent at the best price inside its signed limits. Swap venues such as CoW, UniswapX and NEAR Intents already constrain their solvers this way, so the value here is in the mandate rather than the routing.</p></div>
+  <div><div><b>Solvers</b><span class="label design">design only, not built</span></div><p>Solvers would compete to fill an intent at the best price inside its signed limits. Swap venues such as CoW, UniswapX and NEAR Intents already constrain their solvers this way. disola supplies the mandate that sets those limits.</p></div>
   <div><div><b>Contract enforcement</b><span class="label built">built, testnets only</span></div><p><code>MandateVault</code> on the Arc and Monad testnets holds the funds. When the agent key calls <code>pay()</code> outside the mandate, the transaction reverts. The demo page links the transactions.</p></div>
  </div>
  <h3>A payment, step by step</h3>
@@ -35,7 +35,7 @@
 
 <section id="limits">
  <h2>Limits</h2>
- <p>A mandate can cap and scope an agent. It can't make a counterparty honest. Losses inside a valid mandate need underwriting, not more rules.</p>
+ <p>A mandate can cap and scope an agent. A counterparty can still cheat inside those limits, and covering that loss is an underwriting job.</p>
  <p>An agent's own account of why it acted is weak evidence. Provenance has to come from outside the agent.</p>
  <p>Revoking authority on several chains at once needs a shared source of truth, or authority that expires by default. In this prototype the database mandate and the contract mandate are configured separately and could drift. Compiling one mandate into both is the next step.</p>
 </section>
