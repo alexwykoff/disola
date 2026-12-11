@@ -1,0 +1,1250 @@
+{
+  "description": "Regulatory corpus manifest for disola. See regulations/README.md.",
+  "licences": {
+    "us-public-domain": "Works of the US Government are not subject to copyright (17 U.S.C. 105).",
+    "uk-ogl-3": "Open Government Licence v3.0, per the legislation.gov.uk site footer (checked 2026-12-11). Attribution: Crown copyright.",
+    "eu-2011-833": "Reuse permitted under Commission Decision 2011/833/EU (stored in this corpus as eu-reuse-decision). Only the Official Journal text is authentic.",
+    "hk-datagovhk": "DATA.GOV.HK Terms and Conditions v1.2 (last updated 2025-05-26): free commercial and non-commercial reproduction and redistribution, with attribution to the HKSAR Government, the Department of Justice and DATA.GOV.HK.",
+    "jp-copyright-art13": "Statutes and government translations of them are not subject to copyright (Copyright Act, Act No. 48 of 1970, Art. 13(i) and (iv), checked on e-Gov 2026-12-11).",
+    "ch-copa-art5": "Acts and official decisions are not protected by copyright (Federal Act on Copyright, SR 231.1, Art. 5(1)(a)); stored as ch-copa. Only the German, French and Italian texts are official; English is unofficial.",
+    "gfxc-terms": "GFXC terms of use: material may be reproduced without modification, with acknowledgement of source and no implied endorsement (checked 2026-12-11).",
+    "sg-sso-terms": "SSO Terms of Use cl. 13: reproduction permitted with the notice 'Singapore legislation is subject to copyright of the Singapore Government'; automated extraction only 05:00-07:00 Singapore time; permission revocable (cl. 14).",
+    "copyrighted": "Copyright held by a private or self-regulatory body. Not copied into this public repository; link only.",
+    "unverified": "Reuse terms not verified. Link only until checked."
+  },
+  "items": [
+    {
+      "id": "us-reg-e",
+      "jurisdiction": "US",
+      "title": "Regulation E (Electronic Fund Transfers)",
+      "citation": "12 CFR Part 1005",
+      "topics": [
+        "payments-liability",
+        "authorisation"
+      ],
+      "status": "in force",
+      "kind": "ecfr",
+      "params": {
+        "title": 12,
+        "part": "1005"
+      },
+      "official_url": "https://www.ecfr.gov/current/title-12/part-1005",
+      "licence": "us-public-domain",
+      "notes": "Defines 'unauthorized' EFT (1005.2(m)) and consumer liability (1005.6). Official Interpretations (Supplement I) are part of the part.",
+      "redistribute": true
+    },
+    {
+      "id": "us-bsa-general",
+      "jurisdiction": "US",
+      "title": "Bank Secrecy Act regulations: general provisions (incl. funds-transfer travel rule)",
+      "citation": "31 CFR Part 1010",
+      "topics": [
+        "aml",
+        "travel-rule",
+        "recordkeeping"
+      ],
+      "status": "in force",
+      "kind": "ecfr",
+      "params": {
+        "title": 31,
+        "part": "1010"
+      },
+      "official_url": "https://www.ecfr.gov/current/title-31/part-1010",
+      "licence": "us-public-domain",
+      "notes": "Travel rule at 1010.410(f), USD 3,000 threshold. See us-fr-2026-22809 (withdrawal of the 2020 threshold proposal).",
+      "redistribute": true
+    },
+    {
+      "id": "us-bsa-msb",
+      "jurisdiction": "US",
+      "title": "Bank Secrecy Act regulations: money services businesses",
+      "citation": "31 CFR Part 1022",
+      "topics": [
+        "aml",
+        "licensing"
+      ],
+      "status": "in force",
+      "kind": "ecfr",
+      "params": {
+        "title": 31,
+        "part": "1022"
+      },
+      "official_url": "https://www.ecfr.gov/current/title-31/part-1022",
+      "licence": "us-public-domain",
+      "redistribute": true
+    },
+    {
+      "id": "us-ofac-procedures",
+      "jurisdiction": "US",
+      "title": "OFAC Reporting, Procedures and Penalties Regulations",
+      "citation": "31 CFR Part 501",
+      "topics": [
+        "sanctions"
+      ],
+      "status": "in force",
+      "kind": "ecfr",
+      "params": {
+        "title": 31,
+        "part": "501"
+      },
+      "official_url": "https://www.ecfr.gov/current/title-31/part-501",
+      "licence": "us-public-domain",
+      "notes": "Programme-specific sanctions regulations are in 31 CFR Parts 510-599 and are not collected. The SDN list is data, not law, and is not collected (ofac.treasury.gov is not on the network allowlist).",
+      "redistribute": true
+    },
+    {
+      "id": "us-sec-17a-4",
+      "jurisdiction": "US",
+      "title": "SEC Rule 17a-4: records to be preserved by broker-dealers",
+      "citation": "17 CFR 240.17a-4",
+      "topics": [
+        "recordkeeping",
+        "audit-log"
+      ],
+      "status": "in force",
+      "kind": "ecfr",
+      "params": {
+        "title": 17,
+        "section": "240.17a-4"
+      },
+      "official_url": "https://www.ecfr.gov/current/title-17/section-240.17a-4",
+      "licence": "us-public-domain",
+      "redistribute": true
+    },
+    {
+      "id": "us-sec-15c3-5",
+      "jurisdiction": "US",
+      "title": "SEC Rule 15c3-5: risk management controls for brokers with market access",
+      "citation": "17 CFR 240.15c3-5",
+      "topics": [
+        "automated-controls",
+        "supervision"
+      ],
+      "status": "in force",
+      "kind": "ecfr",
+      "params": {
+        "title": 17,
+        "section": "240.15c3-5"
+      },
+      "official_url": "https://www.ecfr.gov/current/title-17/section-240.15c3-5",
+      "licence": "us-public-domain",
+      "notes": "Closest US precedent for pre-trade hard limits on automated order flow.",
+      "redistribute": true
+    },
+    {
+      "id": "us-genius-act",
+      "jurisdiction": "US",
+      "title": "GENIUS Act (Guiding and Establishing National Innovation for U.S. Stablecoins Act)",
+      "citation": "Pub. L. 119-27",
+      "topics": [
+        "stablecoin"
+      ],
+      "status": "enacted; implementing rules in progress",
+      "kind": "govinfo",
+      "params": {
+        "package": "PLAW-119publ27"
+      },
+      "official_url": "https://www.govinfo.gov/app/details/PLAW-119publ27",
+      "licence": "us-public-domain",
+      "redistribute": true
+    },
+    {
+      "id": "us-efta",
+      "jurisdiction": "US",
+      "title": "Electronic Fund Transfer Act",
+      "citation": "15 U.S.C. 1693 et seq.",
+      "topics": [
+        "payments-liability"
+      ],
+      "status": "in force",
+      "kind": "index",
+      "official_url": "https://uscode.house.gov/view.xhtml?req=granuleid:USC-prelim-title15-chapter41-subchapter6&edition=prelim",
+      "licence": "us-public-domain",
+      "redistribute": true,
+      "notes": "Not fetched: uscode.house.gov bulk download is per title (title 15 is large). Reg E (us-reg-e) implements it."
+    },
+    {
+      "id": "us-fr-2026-21706",
+      "jurisdiction": "US",
+      "title": "OCC final rule implementing the GENIUS Act for issuance of stablecoins",
+      "citation": "Federal Register doc. 2026-21706",
+      "topics": [
+        "stablecoin"
+      ],
+      "status": "see lock.json (type from Federal Register API)",
+      "kind": "fr",
+      "params": {
+        "document_number": "2026-21706"
+      },
+      "official_url": "https://www.federalregister.gov/d/2026-21706",
+      "licence": "us-public-domain",
+      "redistribute": true
+    },
+    {
+      "id": "us-fr-2026-19966",
+      "jurisdiction": "US",
+      "title": "Treasury final rule: Stablecoin Certification Review Committee procedures for state certifications",
+      "citation": "Federal Register doc. 2026-19966",
+      "topics": [
+        "stablecoin"
+      ],
+      "status": "see lock.json (type from Federal Register API)",
+      "kind": "fr",
+      "params": {
+        "document_number": "2026-19966"
+      },
+      "official_url": "https://www.federalregister.gov/d/2026-19966",
+      "licence": "us-public-domain",
+      "redistribute": true
+    },
+    {
+      "id": "us-fr-2026-19860",
+      "jurisdiction": "US",
+      "title": "Federal Reserve proposed rule implementing its GENIUS Act responsibilities",
+      "citation": "Federal Register doc. 2026-19860",
+      "topics": [
+        "stablecoin"
+      ],
+      "status": "see lock.json (type from Federal Register API)",
+      "kind": "fr",
+      "params": {
+        "document_number": "2026-19860"
+      },
+      "official_url": "https://www.federalregister.gov/d/2026-19860",
+      "licence": "us-public-domain",
+      "redistribute": true
+    },
+    {
+      "id": "us-fr-2026-16796",
+      "jurisdiction": "US",
+      "title": "Treasury proposed rule: payment stablecoin issuance, offer and sale",
+      "citation": "Federal Register doc. 2026-16796",
+      "topics": [
+        "stablecoin"
+      ],
+      "status": "see lock.json (type from Federal Register API)",
+      "kind": "fr",
+      "params": {
+        "document_number": "2026-16796"
+      },
+      "official_url": "https://www.federalregister.gov/d/2026-16796",
+      "licence": "us-public-domain",
+      "redistribute": true
+    },
+    {
+      "id": "us-fr-2026-12692",
+      "jurisdiction": "US",
+      "title": "OCC proposed rule: permitted payment stablecoin issuer AML/CFT and sanctions",
+      "citation": "Federal Register doc. 2026-12692",
+      "topics": [
+        "stablecoin"
+      ],
+      "status": "see lock.json (type from Federal Register API)",
+      "kind": "fr",
+      "params": {
+        "document_number": "2026-12692"
+      },
+      "official_url": "https://www.federalregister.gov/d/2026-12692",
+      "licence": "us-public-domain",
+      "redistribute": true
+    },
+    {
+      "id": "us-fr-2026-12460",
+      "jurisdiction": "US",
+      "title": "FinCEN proposed rule: permitted payment stablecoin issuer customer identification program",
+      "citation": "Federal Register doc. 2026-12460",
+      "topics": [
+        "stablecoin"
+      ],
+      "status": "see lock.json (type from Federal Register API)",
+      "kind": "fr",
+      "params": {
+        "document_number": "2026-12460"
+      },
+      "official_url": "https://www.federalregister.gov/d/2026-12460",
+      "licence": "us-public-domain",
+      "redistribute": true
+    },
+    {
+      "id": "us-fr-2026-11342",
+      "jurisdiction": "US",
+      "title": "FDIC proposed rule: BSA and sanctions standards for FDIC-supervised stablecoin issuers",
+      "citation": "Federal Register doc. 2026-11342",
+      "topics": [
+        "stablecoin"
+      ],
+      "status": "see lock.json (type from Federal Register API)",
+      "kind": "fr",
+      "params": {
+        "document_number": "2026-11342"
+      },
+      "official_url": "https://www.federalregister.gov/d/2026-11342",
+      "licence": "us-public-domain",
+      "redistribute": true
+    },
+    {
+      "id": "us-fr-2026-09915",
+      "jurisdiction": "US",
+      "title": "NCUA proposed rule implementing the GENIUS Act",
+      "citation": "Federal Register doc. 2026-09915",
+      "topics": [
+        "stablecoin"
+      ],
+      "status": "see lock.json (type from Federal Register API)",
+      "kind": "fr",
+      "params": {
+        "document_number": "2026-09915"
+      },
+      "official_url": "https://www.federalregister.gov/d/2026-09915",
+      "licence": "us-public-domain",
+      "redistribute": true
+    },
+    {
+      "id": "us-fr-2026-06974",
+      "jurisdiction": "US",
+      "title": "FDIC proposed rule: GENIUS Act requirements for FDIC-supervised issuers",
+      "citation": "Federal Register doc. 2026-06974",
+      "topics": [
+        "stablecoin"
+      ],
+      "status": "see lock.json (type from Federal Register API)",
+      "kind": "fr",
+      "params": {
+        "document_number": "2026-06974"
+      },
+      "official_url": "https://www.federalregister.gov/d/2026-06974",
+      "licence": "us-public-domain",
+      "redistribute": true
+    },
+    {
+      "id": "us-fr-2026-06963",
+      "jurisdiction": "US",
+      "title": "FinCEN/OFAC proposed rule: permitted payment stablecoin issuer AML/CFT program and sanctions compliance",
+      "citation": "Federal Register doc. 2026-06963",
+      "topics": [
+        "stablecoin"
+      ],
+      "status": "see lock.json (type from Federal Register API)",
+      "kind": "fr",
+      "params": {
+        "document_number": "2026-06963"
+      },
+      "official_url": "https://www.federalregister.gov/d/2026-06963",
+      "licence": "us-public-domain",
+      "redistribute": true
+    },
+    {
+      "id": "us-fr-2026-06489",
+      "jurisdiction": "US",
+      "title": "Treasury proposed rule: principles for 'substantially similar' state stablecoin regimes",
+      "citation": "Federal Register doc. 2026-06489",
+      "topics": [
+        "stablecoin"
+      ],
+      "status": "see lock.json (type from Federal Register API)",
+      "kind": "fr",
+      "params": {
+        "document_number": "2026-06489"
+      },
+      "official_url": "https://www.federalregister.gov/d/2026-06489",
+      "licence": "us-public-domain",
+      "redistribute": true
+    },
+    {
+      "id": "us-fr-2026-22809",
+      "jurisdiction": "US",
+      "title": "FinCEN: withdrawal of the proposed rule on the funds-transfer travel-rule threshold and CVC clarification",
+      "citation": "Federal Register doc. 2026-22809",
+      "topics": [
+        "travel-rule",
+        "aml"
+      ],
+      "status": "see lock.json (type from Federal Register API)",
+      "kind": "fr",
+      "params": {
+        "document_number": "2026-22809"
+      },
+      "official_url": "https://www.federalregister.gov/d/2026-22809",
+      "licence": "us-public-domain",
+      "redistribute": true,
+      "notes": "Federal Register type is Proposed Rule, but the title ends \"; Withdrawal\": this withdraws the 2020 proposal to lower the cross-border threshold to USD 250 and extend the rule to CVC. Verify before relying on it."
+    },
+    {
+      "id": "us-ucc-4a",
+      "jurisdiction": "US",
+      "title": "Uniform Commercial Code Article 4A (Funds Transfers)",
+      "citation": "UCC 4A, as enacted by each state",
+      "topics": [
+        "payments-liability",
+        "authorisation"
+      ],
+      "status": "in force (state law)",
+      "kind": "index",
+      "official_url": "https://www.uniformlaws.org/acts/ucc",
+      "licence": "copyrighted",
+      "notes": "Model text is copyright ALI/ULC. Binding text is each state's enactment (e.g. NY UCC 4-A). Security-procedure allocation of loss is 4A-202/203.",
+      "redistribute": false
+    },
+    {
+      "id": "us-finra-3110",
+      "jurisdiction": "US",
+      "title": "FINRA Rule 3110 (Supervision)",
+      "citation": "FINRA Rule 3110",
+      "topics": [
+        "supervision"
+      ],
+      "status": "in force",
+      "kind": "index",
+      "official_url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3110",
+      "licence": "copyrighted",
+      "redistribute": false
+    },
+    {
+      "id": "us-finra-4360",
+      "jurisdiction": "US",
+      "title": "FINRA Rule 4360 (Fidelity Bonds)",
+      "citation": "FINRA Rule 4360",
+      "topics": [
+        "insurance"
+      ],
+      "status": "in force",
+      "kind": "index",
+      "official_url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4360",
+      "licence": "copyrighted",
+      "redistribute": false
+    },
+    {
+      "id": "us-state-mt",
+      "jurisdiction": "US",
+      "title": "State money transmission laws (about 50 regimes) and NY BitLicense",
+      "citation": "e.g. 23 NYCRR Part 200; CSBS Money Transmission Modernization Act",
+      "topics": [
+        "licensing"
+      ],
+      "status": "in force (varies)",
+      "kind": "index",
+      "official_url": "https://www.csbs.org/csbs-money-transmission-modernization-act-mtma",
+      "licence": "unverified",
+      "notes": "Not collected. Needs a state-by-state pass once a first customer's states are known.",
+      "redistribute": false
+    },
+    {
+      "id": "uk-psrs-2017",
+      "jurisdiction": "UK",
+      "title": "Payment Services Regulations 2017",
+      "citation": "SI 2017/752",
+      "topics": [
+        "payments-liability",
+        "authorisation",
+        "authentication"
+      ],
+      "status": "in force (see lock.json for version)",
+      "kind": "ukleg",
+      "params": {
+        "path": "uksi/2017/752"
+      },
+      "official_url": "https://www.legislation.gov.uk/uksi/2017/752",
+      "licence": "uk-ogl-3",
+      "notes": "Unauthorised transactions: regs 76-77. SCA: reg 100 plus the SCA-RTS, now FCA Handbook rules (not collected, copyrighted).",
+      "redistribute": true
+    },
+    {
+      "id": "uk-emrs-2011",
+      "jurisdiction": "UK",
+      "title": "Electronic Money Regulations 2011",
+      "citation": "SI 2011/99",
+      "topics": [
+        "e-money",
+        "stablecoin"
+      ],
+      "status": "in force (see lock.json for version)",
+      "kind": "ukleg",
+      "params": {
+        "path": "uksi/2011/99"
+      },
+      "official_url": "https://www.legislation.gov.uk/uksi/2011/99",
+      "licence": "uk-ogl-3",
+      "notes": "",
+      "redistribute": true
+    },
+    {
+      "id": "uk-mlrs-2017",
+      "jurisdiction": "UK",
+      "title": "Money Laundering, Terrorist Financing and Transfer of Funds Regulations 2017",
+      "citation": "SI 2017/692",
+      "topics": [
+        "aml",
+        "travel-rule"
+      ],
+      "status": "in force (see lock.json for version)",
+      "kind": "ukleg",
+      "params": {
+        "path": "uksi/2017/692"
+      },
+      "official_url": "https://www.legislation.gov.uk/uksi/2017/692",
+      "licence": "uk-ogl-3",
+      "notes": "Cryptoasset travel rule in Part 7A.",
+      "redistribute": true
+    },
+    {
+      "id": "uk-crypto-regs-2026",
+      "jurisdiction": "UK",
+      "title": "Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026",
+      "citation": "SI 2026/102",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "in force (see lock.json for version)",
+      "kind": "ukleg",
+      "params": {
+        "path": "uksi/2026/102"
+      },
+      "official_url": "https://www.legislation.gov.uk/uksi/2026/102",
+      "licence": "uk-ogl-3",
+      "notes": "Made 2026-02-04. Creates regulated activities for qualifying stablecoins and cryptoassets; commencement is staged (check lock.json and the text).",
+      "redistribute": true
+    },
+    {
+      "id": "uk-fsma-2023",
+      "jurisdiction": "UK",
+      "title": "Financial Services and Markets Act 2023",
+      "citation": "2023 c. 29",
+      "topics": [
+        "stablecoin",
+        "payments-liability"
+      ],
+      "status": "in force (see lock.json for version)",
+      "kind": "ukleg",
+      "params": {
+        "path": "ukpga/2023/29"
+      },
+      "official_url": "https://www.legislation.gov.uk/ukpga/2023/29",
+      "licence": "uk-ogl-3",
+      "notes": "Contains the stablecoin and digital settlement asset powers and s.72 (APP reimbursement direction to the PSR).",
+      "redistribute": true
+    },
+    {
+      "id": "uk-samla-2018",
+      "jurisdiction": "UK",
+      "title": "Sanctions and Anti-Money Laundering Act 2018",
+      "citation": "2018 c. 13",
+      "topics": [
+        "sanctions",
+        "aml"
+      ],
+      "status": "in force (see lock.json for version)",
+      "kind": "ukleg",
+      "params": {
+        "path": "ukpga/2018/13"
+      },
+      "official_url": "https://www.legislation.gov.uk/ukpga/2018/13",
+      "licence": "uk-ogl-3",
+      "notes": "",
+      "redistribute": true
+    },
+    {
+      "id": "uk-psr-sd20",
+      "jurisdiction": "UK",
+      "title": "PSR Specific Direction 20: APP scam reimbursement requirement (amended July 2024)",
+      "citation": "PSR SD20",
+      "topics": [
+        "payments-liability"
+      ],
+      "status": "in force since 2024-10-07",
+      "kind": "index",
+      "official_url": "https://www.psr.org.uk/media/rqrpnb0w/amended-specific-direction-20-july-2024.pdf",
+      "licence": "copyrighted",
+      "notes": "PDF reads '(c) The Payment Systems Regulator Limited 2024' with no licence statement. Link only. The PSR is being merged into the FCA.",
+      "redistribute": false
+    },
+    {
+      "id": "uk-fca-handbook",
+      "jurisdiction": "UK",
+      "title": "FCA Handbook (incl. SCA-RTS, PS rules, cryptoasset and stablecoin rules)",
+      "citation": "FCA Handbook",
+      "topics": [
+        "authentication",
+        "stablecoin",
+        "supervision"
+      ],
+      "status": "in force (varies)",
+      "kind": "index",
+      "official_url": "https://www.handbook.fca.org.uk/",
+      "licence": "unverified",
+      "notes": "Not collected. Handbook host not on the allowlist and reuse terms not checked.",
+      "redistribute": false
+    },
+    {
+      "id": "eu-mica",
+      "jurisdiction": "EU",
+      "title": "Markets in Crypto-Assets Regulation (MiCA)",
+      "citation": "Regulation (EU) 2023/1114 (CELEX 32023R1114)",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "see notes",
+      "kind": "cellar",
+      "params": {
+        "celex": "32023R1114"
+      },
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1114",
+      "licence": "eu-2011-833",
+      "notes": "Original Official Journal text; later amendments are not applied. Title IV (ARTs) and Title V (EMTs) applied from 2024-06-30. Arts 59-62 and Annex I define crypto-asset services incl. execution and transmission of orders.",
+      "redistribute": true
+    },
+    {
+      "id": "eu-tfr",
+      "jurisdiction": "EU",
+      "title": "Transfer of Funds Regulation (recast; crypto travel rule)",
+      "citation": "Regulation (EU) 2023/1113 (CELEX 32023R1113)",
+      "topics": [
+        "travel-rule",
+        "aml"
+      ],
+      "status": "see notes",
+      "kind": "cellar",
+      "params": {
+        "celex": "32023R1113"
+      },
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023R1113",
+      "licence": "eu-2011-833",
+      "notes": "Original Official Journal text; later amendments are not applied.",
+      "redistribute": true
+    },
+    {
+      "id": "eu-psd2",
+      "jurisdiction": "EU",
+      "title": "Payment Services Directive 2 (PSD2)",
+      "citation": "Directive (EU) 2015/2366 (CELEX 32015L2366)",
+      "topics": [
+        "payments-liability",
+        "authentication",
+        "authorisation"
+      ],
+      "status": "see notes",
+      "kind": "cellar",
+      "params": {
+        "celex": "32015L2366"
+      },
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32015L2366",
+      "licence": "eu-2011-833",
+      "notes": "Original Official Journal text; later amendments are not applied. Directive: binding text is each member state's transposition (not collected). Arts 73-74 unauthorised transactions, Art 97 SCA. PSD3 and the Payment Services Regulation: no 2025-2026 act with 'payment services' in its English title found in Cellar on 2026-12-11.",
+      "redistribute": true
+    },
+    {
+      "id": "eu-sca-rts",
+      "jurisdiction": "EU",
+      "title": "RTS on strong customer authentication and secure communication",
+      "citation": "Delegated Regulation (EU) 2018/389 (CELEX 32018R0389)",
+      "topics": [
+        "authentication"
+      ],
+      "status": "see notes",
+      "kind": "cellar",
+      "params": {
+        "celex": "32018R0389"
+      },
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32018R0389",
+      "licence": "eu-2011-833",
+      "notes": "Original Official Journal text; later amendments are not applied.",
+      "redistribute": true
+    },
+    {
+      "id": "eu-emd2",
+      "jurisdiction": "EU",
+      "title": "Electronic Money Directive 2",
+      "citation": "Directive 2009/110/EC (CELEX 32009L0110)",
+      "topics": [
+        "e-money",
+        "stablecoin"
+      ],
+      "status": "see notes",
+      "kind": "cellar",
+      "params": {
+        "celex": "32009L0110"
+      },
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32009L0110",
+      "licence": "eu-2011-833",
+      "notes": "Original Official Journal text; later amendments are not applied. Directive: transposed per member state.",
+      "redistribute": true
+    },
+    {
+      "id": "eu-ipr",
+      "jurisdiction": "EU",
+      "title": "Instant Payments Regulation (incl. verification of payee)",
+      "citation": "Regulation (EU) 2024/886 (CELEX 32024R0886)",
+      "topics": [
+        "payments-liability",
+        "authorisation"
+      ],
+      "status": "see notes",
+      "kind": "cellar",
+      "params": {
+        "celex": "32024R0886"
+      },
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R0886",
+      "licence": "eu-2011-833",
+      "notes": "Original Official Journal text; later amendments are not applied.",
+      "redistribute": true
+    },
+    {
+      "id": "eu-dora",
+      "jurisdiction": "EU",
+      "title": "Digital Operational Resilience Act (DORA)",
+      "citation": "Regulation (EU) 2022/2554 (CELEX 32022R2554)",
+      "topics": [
+        "vendor",
+        "operational-resilience"
+      ],
+      "status": "see notes",
+      "kind": "cellar",
+      "params": {
+        "celex": "32022R2554"
+      },
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2554",
+      "licence": "eu-2011-833",
+      "notes": "Original Official Journal text; later amendments are not applied.",
+      "redistribute": true
+    },
+    {
+      "id": "eu-ai-act",
+      "jurisdiction": "EU",
+      "title": "Artificial Intelligence Act",
+      "citation": "Regulation (EU) 2024/1689 (CELEX 32024R1689)",
+      "topics": [
+        "ai",
+        "supervision"
+      ],
+      "status": "see notes",
+      "kind": "cellar",
+      "params": {
+        "celex": "32024R1689"
+      },
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689",
+      "licence": "eu-2011-833",
+      "notes": "Original Official Journal text; later amendments are not applied.",
+      "redistribute": true
+    },
+    {
+      "id": "eu-amlr",
+      "jurisdiction": "EU",
+      "title": "Anti-Money Laundering Regulation (AMLR)",
+      "citation": "Regulation (EU) 2024/1624 (CELEX 32024R1624)",
+      "topics": [
+        "aml"
+      ],
+      "status": "see notes",
+      "kind": "cellar",
+      "params": {
+        "celex": "32024R1624"
+      },
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1624",
+      "licence": "eu-2011-833",
+      "notes": "Original Official Journal text; later amendments are not applied. Applies from 2027-07-10.",
+      "redistribute": true
+    },
+    {
+      "id": "eu-mifid2",
+      "jurisdiction": "EU",
+      "title": "MiFID II",
+      "citation": "Directive 2014/65/EU (CELEX 32014L0065)",
+      "topics": [
+        "automated-controls",
+        "supervision"
+      ],
+      "status": "see notes",
+      "kind": "cellar",
+      "params": {
+        "celex": "32014L0065"
+      },
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0065",
+      "licence": "eu-2011-833",
+      "notes": "Original Official Journal text; later amendments are not applied. Art 17: algorithmic trading controls. Directive: transposed per member state.",
+      "redistribute": true
+    },
+    {
+      "id": "eu-rts6",
+      "jurisdiction": "EU",
+      "title": "RTS 6: organisational requirements for algorithmic trading",
+      "citation": "Delegated Regulation (EU) 2017/589 (CELEX 32017R0589)",
+      "topics": [
+        "automated-controls"
+      ],
+      "status": "see notes",
+      "kind": "cellar",
+      "params": {
+        "celex": "32017R0589"
+      },
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017R0589",
+      "licence": "eu-2011-833",
+      "notes": "Original Official Journal text; later amendments are not applied.",
+      "redistribute": true
+    },
+    {
+      "id": "eu-gdpr",
+      "jurisdiction": "EU",
+      "title": "General Data Protection Regulation",
+      "citation": "Regulation (EU) 2016/679 (CELEX 32016R0679)",
+      "topics": [
+        "data-protection",
+        "audit-log"
+      ],
+      "status": "see notes",
+      "kind": "cellar",
+      "params": {
+        "celex": "32016R0679"
+      },
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679",
+      "licence": "eu-2011-833",
+      "notes": "Original Official Journal text; later amendments are not applied. Art 17 right to erasure vs immutable logs.",
+      "redistribute": true
+    },
+    {
+      "id": "eu-reuse-decision",
+      "jurisdiction": "EU",
+      "title": "Commission Decision on the reuse of Commission documents",
+      "citation": "Decision 2011/833/EU (CELEX 32011D0833)",
+      "topics": [
+        "licence"
+      ],
+      "status": "see notes",
+      "kind": "cellar",
+      "params": {
+        "celex": "32011D0833"
+      },
+      "official_url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011D0833",
+      "licence": "eu-2011-833",
+      "notes": "Original Official Journal text; later amendments are not applied. Licence basis for the EU texts in this corpus.",
+      "redistribute": true
+    },
+    {
+      "id": "eu-sanctions",
+      "jurisdiction": "EU",
+      "title": "EU restrictive measures (e.g. Russia: Regs 833/2014 and 269/2014)",
+      "citation": "various",
+      "topics": [
+        "sanctions"
+      ],
+      "status": "in force, amended frequently",
+      "kind": "index",
+      "official_url": "https://www.sanctionsmap.eu/",
+      "licence": "eu-2011-833",
+      "redistribute": true,
+      "notes": "Not collected: originals without dozens of amendments would mislead. Use consolidated versions when needed."
+    },
+    {
+      "id": "sg-psa-2019",
+      "jurisdiction": "SG",
+      "title": "Payment Services Act 2019",
+      "citation": "Act 2 of 2019",
+      "topics": [
+        "licensing",
+        "stablecoin",
+        "aml"
+      ],
+      "status": "in force",
+      "kind": "sso",
+      "params": {
+        "path": "Act/PSA2019"
+      },
+      "official_url": "https://sso.agc.gov.sg/Act/PSA2019",
+      "licence": "sg-sso-terms",
+      "notes": "SSO returned HTTP 403 to a plain request on 2026-12-11 19:17 UTC (03:17 SGT, outside the 05:00-07:00 SGT automated-access window). Retry inside the window.",
+      "redistribute": true
+    },
+    {
+      "id": "sg-mas-psn02",
+      "jurisdiction": "SG",
+      "title": "MAS Notice PSN02: AML/CFT for digital payment token services",
+      "citation": "MAS Notice PSN02",
+      "topics": [
+        "aml",
+        "travel-rule"
+      ],
+      "status": "in force",
+      "kind": "index",
+      "official_url": "https://www.mas.gov.sg/regulation/notices/psn02-aml-cft-notice---digital-payment-token-service",
+      "licence": "unverified",
+      "notes": "mas.gov.sg served a 'Maintenance' page on 2026-12-11; MAS terms of use not checked.",
+      "redistribute": false
+    },
+    {
+      "id": "sg-mas-stablecoin",
+      "jurisdiction": "SG",
+      "title": "MAS stablecoin regulatory framework (single-currency stablecoins)",
+      "citation": "MAS response to consultation, Aug 2023",
+      "topics": [
+        "stablecoin"
+      ],
+      "status": "framework announced; legislative amendments status unverified",
+      "kind": "index",
+      "official_url": "https://www.mas.gov.sg/",
+      "licence": "unverified",
+      "notes": "Not retrieved (MAS site in maintenance). Exact document URL not verified.",
+      "redistribute": false
+    },
+    {
+      "id": "sg-mas-epug",
+      "jurisdiction": "SG",
+      "title": "MAS E-Payments User Protection Guidelines",
+      "citation": "MAS EUPG",
+      "topics": [
+        "payments-liability"
+      ],
+      "status": "in force",
+      "kind": "index",
+      "official_url": "https://www.mas.gov.sg/regulation/guidelines/e-payments-user-protection-guidelines",
+      "licence": "unverified",
+      "redistribute": false
+    },
+    {
+      "id": "sg-mas-trm",
+      "jurisdiction": "SG",
+      "title": "MAS Technology Risk Management Guidelines",
+      "citation": "MAS TRM Guidelines (Jan 2021)",
+      "topics": [
+        "operational-resilience",
+        "vendor"
+      ],
+      "status": "in force",
+      "kind": "index",
+      "official_url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
+      "licence": "unverified",
+      "redistribute": false
+    },
+    {
+      "id": "hk-cap656",
+      "jurisdiction": "HK",
+      "title": "Stablecoins Ordinance",
+      "citation": "Cap. 656",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "in force (see lock.json for version date)",
+      "kind": "hkzip",
+      "params": {
+        "cap": "656",
+        "zip": "601"
+      },
+      "official_url": "https://www.elegislation.gov.hk/hk/cap656",
+      "licence": "hk-datagovhk",
+      "notes": "English and Chinese texts are equally authentic. Retrieved from the Department of Justice bulk XML on DATA.GOV.HK. In operation from 2025-08-01.",
+      "redistribute": true
+    },
+    {
+      "id": "hk-cap615",
+      "jurisdiction": "HK",
+      "title": "Anti-Money Laundering and Counter-Terrorist Financing Ordinance",
+      "citation": "Cap. 615",
+      "topics": [
+        "aml",
+        "travel-rule",
+        "licensing"
+      ],
+      "status": "in force (see lock.json for version date)",
+      "kind": "hkzip",
+      "params": {
+        "cap": "615",
+        "zip": "601"
+      },
+      "official_url": "https://www.elegislation.gov.hk/hk/cap615",
+      "licence": "hk-datagovhk",
+      "notes": "English and Chinese texts are equally authentic. Retrieved from the Department of Justice bulk XML on DATA.GOV.HK.",
+      "redistribute": true
+    },
+    {
+      "id": "hk-cap584",
+      "jurisdiction": "HK",
+      "title": "Payment Systems and Stored Value Facilities Ordinance",
+      "citation": "Cap. 584",
+      "topics": [
+        "e-money",
+        "payments-liability"
+      ],
+      "status": "in force (see lock.json for version date)",
+      "kind": "hkzip",
+      "params": {
+        "cap": "584",
+        "zip": "301"
+      },
+      "official_url": "https://www.elegislation.gov.hk/hk/cap584",
+      "licence": "hk-datagovhk",
+      "notes": "English and Chinese texts are equally authentic. Retrieved from the Department of Justice bulk XML on DATA.GOV.HK.",
+      "redistribute": true
+    },
+    {
+      "id": "hk-hkma-guidance",
+      "jurisdiction": "HK",
+      "title": "HKMA guidelines for licensed stablecoin issuers and SVF guidance",
+      "citation": "HKMA",
+      "topics": [
+        "stablecoin",
+        "aml"
+      ],
+      "status": "in force",
+      "kind": "index",
+      "official_url": "https://www.hkma.gov.hk/",
+      "licence": "unverified",
+      "notes": "Not collected in this pass.",
+      "redistribute": false
+    },
+    {
+      "id": "jp-421AC0000000059",
+      "jurisdiction": "JP",
+      "title": "Payment Services Act (資金決済に関する法律)",
+      "citation": "Act No. 59 of 2009",
+      "topics": [
+        "stablecoin",
+        "e-money",
+        "licensing"
+      ],
+      "status": "current enforced version (see lock.json)",
+      "kind": "egov",
+      "params": {
+        "law_id": "421AC0000000059"
+      },
+      "official_url": "https://laws.e-gov.go.jp/law/421AC0000000059",
+      "licence": "jp-copyright-art13",
+      "notes": "Japanese only; the official text. English translations at japaneselawtranslation.go.jp are unofficial and may lag amendments. Electronic payment instruments (stablecoins) and crypto-asset exchange services.",
+      "redistribute": true
+    },
+    {
+      "id": "jp-422CO0000000019",
+      "jurisdiction": "JP",
+      "title": "Payment Services Act Enforcement Order (資金決済に関する法律施行令)",
+      "citation": "Cabinet Order No. 19 of 2010",
+      "topics": [
+        "stablecoin",
+        "licensing"
+      ],
+      "status": "current enforced version (see lock.json)",
+      "kind": "egov",
+      "params": {
+        "law_id": "422CO0000000019"
+      },
+      "official_url": "https://laws.e-gov.go.jp/law/422CO0000000019",
+      "licence": "jp-copyright-art13",
+      "notes": "Japanese only; the official text. English translations at japaneselawtranslation.go.jp are unofficial and may lag amendments.",
+      "redistribute": true
+    },
+    {
+      "id": "jp-419AC0000000022",
+      "jurisdiction": "JP",
+      "title": "Act on Prevention of Transfer of Criminal Proceeds (犯罪による収益の移転防止に関する法律)",
+      "citation": "Act No. 22 of 2007",
+      "topics": [
+        "aml",
+        "travel-rule"
+      ],
+      "status": "current enforced version (see lock.json)",
+      "kind": "egov",
+      "params": {
+        "law_id": "419AC0000000022"
+      },
+      "official_url": "https://laws.e-gov.go.jp/law/419AC0000000022",
+      "licence": "jp-copyright-art13",
+      "notes": "Japanese only; the official text. English translations at japaneselawtranslation.go.jp are unofficial and may lag amendments.",
+      "redistribute": true
+    },
+    {
+      "id": "jp-324AC0000000228",
+      "jurisdiction": "JP",
+      "title": "Foreign Exchange and Foreign Trade Act (外国為替及び外国貿易法)",
+      "citation": "Act No. 228 of 1949",
+      "topics": [
+        "sanctions",
+        "capital-controls"
+      ],
+      "status": "current enforced version (see lock.json)",
+      "kind": "egov",
+      "params": {
+        "law_id": "324AC0000000228"
+      },
+      "official_url": "https://laws.e-gov.go.jp/law/324AC0000000228",
+      "licence": "jp-copyright-art13",
+      "notes": "Japanese only; the official text. English translations at japaneselawtranslation.go.jp are unofficial and may lag amendments.",
+      "redistribute": true
+    },
+    {
+      "id": "jp-345AC0000000048",
+      "jurisdiction": "JP",
+      "title": "Copyright Act (著作権法)",
+      "citation": "Act No. 48 of 1970",
+      "topics": [
+        "licence"
+      ],
+      "status": "current enforced version (see lock.json)",
+      "kind": "egov",
+      "params": {
+        "law_id": "345AC0000000048"
+      },
+      "official_url": "https://laws.e-gov.go.jp/law/345AC0000000048",
+      "licence": "jp-copyright-art13",
+      "notes": "Japanese only; the official text. English translations at japaneselawtranslation.go.jp are unofficial and may lag amendments. Art. 13: licence basis for the Japanese texts.",
+      "redistribute": true
+    },
+    {
+      "id": "ch-sr955_0",
+      "jurisdiction": "CH",
+      "title": "Anti-Money Laundering Act (AMLA)",
+      "citation": "SR 955.0",
+      "topics": [
+        "aml"
+      ],
+      "status": "latest consolidated version (see lock.json)",
+      "kind": "fedlex",
+      "params": {
+        "eli": "cc/1998/892_892_892"
+      },
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/1998/892_892_892/en",
+      "licence": "ch-copa-art5",
+      "notes": "",
+      "redistribute": true
+    },
+    {
+      "id": "ch-sr955_01",
+      "jurisdiction": "CH",
+      "title": "Anti-Money Laundering Ordinance (AMLO)",
+      "citation": "SR 955.01",
+      "topics": [
+        "aml",
+        "travel-rule"
+      ],
+      "status": "latest consolidated version (see lock.json)",
+      "kind": "fedlex",
+      "params": {
+        "eli": "cc/2015/791"
+      },
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/2015/791/en",
+      "licence": "ch-copa-art5",
+      "notes": "",
+      "redistribute": true
+    },
+    {
+      "id": "ch-sr958_1",
+      "jurisdiction": "CH",
+      "title": "Financial Market Infrastructure Act (FinMIA)",
+      "citation": "SR 958.1",
+      "topics": [
+        "automated-controls",
+        "licensing"
+      ],
+      "status": "latest consolidated version (see lock.json)",
+      "kind": "fedlex",
+      "params": {
+        "eli": "cc/2015/853"
+      },
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/2015/853/en",
+      "licence": "ch-copa-art5",
+      "notes": "Includes DLT trading facilities.",
+      "redistribute": true
+    },
+    {
+      "id": "ch-sr952_0",
+      "jurisdiction": "CH",
+      "title": "Banking Act",
+      "citation": "SR 952.0",
+      "topics": [
+        "licensing",
+        "e-money"
+      ],
+      "status": "latest consolidated version (see lock.json)",
+      "kind": "fedlex",
+      "params": {
+        "eli": "cc/51/117_121_129"
+      },
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/51/117_121_129/en",
+      "licence": "ch-copa-art5",
+      "notes": "Art. 1b fintech licence.",
+      "redistribute": true
+    },
+    {
+      "id": "ch-sr946_231",
+      "jurisdiction": "CH",
+      "title": "Embargo Act",
+      "citation": "SR 946.231",
+      "topics": [
+        "sanctions"
+      ],
+      "status": "latest consolidated version (see lock.json)",
+      "kind": "fedlex",
+      "params": {
+        "eli": "cc/2002/564"
+      },
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/2002/564/en",
+      "licence": "ch-copa-art5",
+      "notes": "",
+      "redistribute": true
+    },
+    {
+      "id": "ch-copa",
+      "jurisdiction": "CH",
+      "title": "Federal Act on Copyright",
+      "citation": "SR 231.1",
+      "topics": [
+        "licence"
+      ],
+      "status": "latest consolidated version (see lock.json)",
+      "kind": "fedlex",
+      "params": {
+        "eli": "cc/1993/1798_1798_1798"
+      },
+      "official_url": "https://www.fedlex.admin.ch/eli/cc/1993/1798_1798_1798/en",
+      "licence": "ch-copa-art5",
+      "notes": "Art. 5: licence basis for the Swiss texts.",
+      "redistribute": true
+    },
+    {
+      "id": "ch-finma-06-2024",
+      "jurisdiction": "CH",
+      "title": "FINMA Guidance 06/2024: stablecoins",
+      "citation": "FINMA Guidance 06/2024 (2024-07-26)",
+      "topics": [
+        "stablecoin",
+        "aml"
+      ],
+      "status": "published",
+      "kind": "index",
+      "official_url": "https://www.finma.ch/en/news/2024/07/20240726-m-am-06-24-stablecoins/",
+      "licence": "unverified",
+      "redistribute": false
+    },
+    {
+      "id": "intl-fx-global-code",
+      "jurisdiction": "INTL",
+      "title": "FX Global Code",
+      "citation": "GFXC, FX Global Code",
+      "topics": [
+        "fx-conduct"
+      ],
+      "status": "voluntary code",
+      "kind": "url",
+      "params": {
+        "url": "https://www.globalfxc.org/docs/fx_global.pdf",
+        "ext": "pdf"
+      },
+      "official_url": "https://www.globalfxc.org/fx-global-code/",
+      "licence": "gfxc-terms",
+      "redistribute": true
+    },
+    {
+      "id": "intl-fatf-recs",
+      "jurisdiction": "INTL",
+      "title": "FATF Recommendations (incl. R.15 and R.16 travel rule)",
+      "citation": "FATF Recommendations",
+      "topics": [
+        "aml",
+        "travel-rule"
+      ],
+      "status": "standard",
+      "kind": "index",
+      "official_url": "https://www.fatf-gafi.org/en/publications/Fatfrecommendations/Fatf-recommendations.html",
+      "licence": "unverified",
+      "notes": "PDF download returned HTTP 403 on 2026-12-11. Reuse terms not checked.",
+      "redistribute": false
+    }
+  ]
+}

@@ -1,0 +1,1225 @@
+{
+  "ch-copa": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:41:01+00:00",
+    "version": {
+      "consolidation_date": "2025-07-01",
+      "languages": [
+        "DEU",
+        "ENG",
+        "FRA"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/ch/ch-copa.eng.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20250701/en/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20250701-en-xml-6.xml",
+        "content_type": "application/xml",
+        "bytes": 188408,
+        "sha256": "ef1e542d747c4eeedc331e6fb02721c638d321a003ea92fac30c513693ec1425"
+      },
+      {
+        "path": "regulations/ch/ch-copa.deu.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20250701/de/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20250701-de-xml-7.xml",
+        "content_type": "application/xml",
+        "bytes": 192996,
+        "sha256": "4f98ae50ab3d5e7b91c1b26692a3fd208a1db725ad4d446dd206c8c3e698e7cb"
+      },
+      {
+        "path": "regulations/ch/ch-copa.fra.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/1798_1798_1798/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-1993-1798_1798_1798-20250701-fr-xml-7.xml",
+        "content_type": "application/xml",
+        "bytes": 209940,
+        "sha256": "d23a4127eefb1e60c95767fa3fbddb76dbadfa0619d8d316732b1aa4183a55ed"
+      }
+    ]
+  },
+  "ch-finma-06-2024": {
+    "status": "index-only",
+    "checked_at": "2026-12-11T19:41:04+00:00",
+    "reason": "link only: Reuse terms not verified. Link only until checked."
+  },
+  "ch-sr946_231": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:59+00:00",
+    "version": {
+      "consolidation_date": "2022-01-01",
+      "languages": [
+        "DEU",
+        "ENG",
+        "FRA"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/ch/ch-sr946_231.eng.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/564/20220101/en/xml/fedlex-data-admin-ch-eli-cc-2002-564-20220101-en-xml-2.xml",
+        "content_type": "application/xml",
+        "bytes": 24082,
+        "sha256": "ebb63291ef9bcf967f0f3c432b60e3bf34656dfade924e787fea74343be4207d"
+      },
+      {
+        "path": "regulations/ch/ch-sr946_231.deu.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/564/20220101/de/xml/fedlex-data-admin-ch-eli-cc-2002-564-20220101-de-xml-2.xml",
+        "content_type": "application/xml",
+        "bytes": 23296,
+        "sha256": "8c124f87e5ecb6488a4319d21f4766ca4f08af4a4eff4cc875361c835915fd52"
+      },
+      {
+        "path": "regulations/ch/ch-sr946_231.fra.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/564/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-2002-564-20220101-fr-xml-2.xml",
+        "content_type": "application/xml",
+        "bytes": 24169,
+        "sha256": "5e9c7988050f414d1b563b744911cddeab93ee80d8fbdecd4e8e6512187a17a7"
+      }
+    ]
+  },
+  "ch-sr952_0": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:57+00:00",
+    "version": {
+      "consolidation_date": "2026-10-01",
+      "languages": [
+        "DEU",
+        "FRA"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/ch/ch-sr952_0.deu.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20261001/de/xml/fedlex-data-admin-ch-eli-cc-51-117_121_129-20261001-de-xml.xml",
+        "content_type": "application/xml",
+        "bytes": 239258,
+        "sha256": "7f1c17e0f2bbf754ce629109fd696b8449c8922df7250b4c4bb376ee877ea584"
+      },
+      {
+        "path": "regulations/ch/ch-sr952_0.fra.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/51/117_121_129/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-51-117_121_129-20261001-fr-xml.xml",
+        "content_type": "application/xml",
+        "bytes": 260167,
+        "sha256": "279637e31eb61480a5e4481533543b547c69b61dacd42c4f7f8991b9b7970914"
+      }
+    ]
+  },
+  "ch-sr955_0": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:48+00:00",
+    "version": {
+      "consolidation_date": "2026-10-01",
+      "languages": [
+        "DEU",
+        "ENG",
+        "FRA"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/ch/ch-sr955_0.eng.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20261001/en/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20261001-en-xml-2.xml",
+        "content_type": "application/xml",
+        "bytes": 236417,
+        "sha256": "7f05fd45f09064ec6371fc9b4a0203e9eae84814e33bdbbc5b1a29546f1e9aec"
+      },
+      {
+        "path": "regulations/ch/ch-sr955_0.deu.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20261001/de/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20261001-de-xml-5.xml",
+        "content_type": "application/xml",
+        "bytes": 241593,
+        "sha256": "269bb0dfc8d228e2bdc39045a4615b4c74a76797c70c92fa15e73d2b5872aa64"
+      },
+      {
+        "path": "regulations/ch/ch-sr955_0.fra.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/892_892_892/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-1998-892_892_892-20261001-fr-xml-5.xml",
+        "content_type": "application/xml",
+        "bytes": 263643,
+        "sha256": "c69918ae5069a7f848a0fe763dcd14fbe5cb54803745531df30a2d285a3109f5"
+      }
+    ]
+  },
+  "ch-sr955_01": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:52+00:00",
+    "version": {
+      "consolidation_date": "2026-10-01",
+      "languages": [
+        "DEU",
+        "FRA"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/ch/ch-sr955_01.deu.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/791/20261001/de/xml/fedlex-data-admin-ch-eli-cc-2015-791-20261001-de-xml.xml",
+        "content_type": "application/xml",
+        "bytes": 104484,
+        "sha256": "a406dc93b18940b1e2f68a32f9e7a46a582f214a716aa20a61f15e94f69583f5"
+      },
+      {
+        "path": "regulations/ch/ch-sr955_01.fra.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/791/20261001/fr/xml/fedlex-data-admin-ch-eli-cc-2015-791-20261001-fr-xml.xml",
+        "content_type": "application/xml",
+        "bytes": 108372,
+        "sha256": "43f9139788c8148ef8cb5843d62d6020ae230d4ef0909e9a3db4dabd88589be9"
+      }
+    ]
+  },
+  "ch-sr958_1": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:54+00:00",
+    "version": {
+      "consolidation_date": "2024-02-01",
+      "languages": [
+        "DEU",
+        "ENG",
+        "FRA"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/ch/ch-sr958_1.eng.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20240201/en/xml/fedlex-data-admin-ch-eli-cc-2015-853-20240201-en-xml-4.xml",
+        "content_type": "application/xml",
+        "bytes": 236377,
+        "sha256": "e8c83ea18978545aa96d477739382b1ced1cb7ad1bcf6a6fa83b43e772aac80e"
+      },
+      {
+        "path": "regulations/ch/ch-sr958_1.deu.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20240201/de/xml/fedlex-data-admin-ch-eli-cc-2015-853-20240201-de-xml-5.xml",
+        "content_type": "application/xml",
+        "bytes": 242098,
+        "sha256": "4a79ae613fe7fdface196c27d0c3a4783accaaea82120947ae8c966e3d530d8d"
+      },
+      {
+        "path": "regulations/ch/ch-sr958_1.fra.xml",
+        "url": "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/853/20240201/fr/xml/fedlex-data-admin-ch-eli-cc-2015-853-20240201-fr-xml-5.xml",
+        "content_type": "application/xml",
+        "bytes": 260646,
+        "sha256": "446be20781ba12c8e9e9f5d7d8eb5e3142131f1172bf4e11fc3efc301d8b4077"
+      }
+    ]
+  },
+  "eu-ai-act": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:37+00:00",
+    "version": {
+      "celex": "32024R1689",
+      "cellar_manifestation": "https://publications.europa.eu/resource/cellar/dc8116a1-3fe6-11ef-865a-01aa75ed71a1.0006.03/DOC_1",
+      "version": "original Official Journal text (amendments not applied)"
+    },
+    "files": [
+      {
+        "path": "regulations/eu/eu-ai-act.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/dc8116a1-3fe6-11ef-865a-01aa75ed71a1.0006.03/DOC_1",
+        "content_type": "application/xhtml+xml",
+        "bytes": 1262391,
+        "sha256": "8f0b656302f9864cc87e040c371f209a9d65ae1a6cecc25ca5eb737e872d721a"
+      }
+    ]
+  },
+  "eu-amlr": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:39+00:00",
+    "version": {
+      "celex": "32024R1624",
+      "cellar_manifestation": "https://publications.europa.eu/resource/cellar/868bf3cf-2dd4-11ef-a61b-01aa75ed71a1.0006.03/DOC_1",
+      "version": "original Official Journal text (amendments not applied)"
+    },
+    "files": [
+      {
+        "path": "regulations/eu/eu-amlr.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/868bf3cf-2dd4-11ef-a61b-01aa75ed71a1.0006.03/DOC_1",
+        "content_type": "application/xhtml+xml",
+        "bytes": 1169761,
+        "sha256": "83a2e2e277276cc26b2b0a980382e38f2beee4b6c06446710e8bf2d4f56f3512"
+      }
+    ]
+  },
+  "eu-dora": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:36+00:00",
+    "version": {
+      "celex": "32022R2554",
+      "cellar_manifestation": "https://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0006.03/DOC_1",
+      "version": "original Official Journal text (amendments not applied)"
+    },
+    "files": [
+      {
+        "path": "regulations/eu/eu-dora.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/0caf473a-85bd-11ed-9887-01aa75ed71a1.0006.03/DOC_1",
+        "content_type": "application/xhtml+xml",
+        "bytes": 746866,
+        "sha256": "cf50d8f023d23b2a56f535aaee0760eba7f1925ef08a9858c5c31d43d414f46b"
+      }
+    ]
+  },
+  "eu-emd2": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:34+00:00",
+    "version": {
+      "celex": "32009L0110",
+      "cellar_manifestation": "https://publications.europa.eu/resource/cellar/bb562081-8f79-4ee2-9f0d-13a01ceb66b6.0006.03/DOC_1",
+      "version": "original Official Journal text (amendments not applied)"
+    },
+    "files": [
+      {
+        "path": "regulations/eu/eu-emd2.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/bb562081-8f79-4ee2-9f0d-13a01ceb66b6.0006.03/DOC_1",
+        "content_type": "application/xhtml+xml",
+        "bytes": 114697,
+        "sha256": "3d3e20a9d56b600747228538cdfa39d50120219f5a06a961b295b305bc0b8cb2"
+      }
+    ]
+  },
+  "eu-gdpr": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:43+00:00",
+    "version": {
+      "celex": "32016R0679",
+      "cellar_manifestation": "https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1",
+      "version": "original Official Journal text (amendments not applied)"
+    },
+    "files": [
+      {
+        "path": "regulations/eu/eu-gdpr.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/3e485e15-11bd-11e6-ba9a-01aa75ed71a1.0006.03/DOC_1",
+        "content_type": "application/xhtml+xml",
+        "bytes": 806864,
+        "sha256": "962539af03738bf552319ff4ce42d69e5f95a576307c4dfed7bf87e81b646b9d"
+      }
+    ]
+  },
+  "eu-ipr": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:35+00:00",
+    "version": {
+      "celex": "32024R0886",
+      "cellar_manifestation": "https://publications.europa.eu/resource/cellar/d395dbf7-e597-11ee-8b2b-01aa75ed71a1.0006.03/DOC_1",
+      "version": "original Official Journal text (amendments not applied)"
+    },
+    "files": [
+      {
+        "path": "regulations/eu/eu-ipr.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/d395dbf7-e597-11ee-8b2b-01aa75ed71a1.0006.03/DOC_1",
+        "content_type": "application/xhtml+xml",
+        "bytes": 184657,
+        "sha256": "eb87077a794a31ec63c5b52c817d1184eed1da9f100ec8d33bc3bf0206bbadd8"
+      }
+    ]
+  },
+  "eu-mica": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:29+00:00",
+    "version": {
+      "celex": "32023R1114",
+      "cellar_manifestation": "https://publications.europa.eu/resource/cellar/01d55833-0660-11ee-b12e-01aa75ed71a1.0006.03/DOC_1",
+      "version": "original Official Journal text (amendments not applied)"
+    },
+    "files": [
+      {
+        "path": "regulations/eu/eu-mica.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/01d55833-0660-11ee-b12e-01aa75ed71a1.0006.03/DOC_1",
+        "content_type": "application/xhtml+xml",
+        "bytes": 1681465,
+        "sha256": "c694819af2efbd715735cacf4bb65eade4685f88b30787197658122ff04c26fb"
+      }
+    ]
+  },
+  "eu-mifid2": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:40+00:00",
+    "version": {
+      "celex": "32014L0065",
+      "cellar_manifestation": "https://publications.europa.eu/resource/cellar/056587cf-f1f8-11e3-8cd4-01aa75ed71a1.0006.03/DOC_1",
+      "version": "original Official Journal text (amendments not applied)"
+    },
+    "files": [
+      {
+        "path": "regulations/eu/eu-mifid2.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/056587cf-f1f8-11e3-8cd4-01aa75ed71a1.0006.03/DOC_1",
+        "content_type": "application/xhtml+xml",
+        "bytes": 1325420,
+        "sha256": "ae6af58784ff69ac770bf032ef4b9f0e2927ec38a8e7244f315cbd45e69fa286"
+      }
+    ]
+  },
+  "eu-psd2": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:32+00:00",
+    "version": {
+      "celex": "32015L2366",
+      "cellar_manifestation": "https://publications.europa.eu/resource/cellar/dd85ef2e-a953-11e5-b528-01aa75ed71a1.0006.03/DOC_1",
+      "version": "original Official Journal text (amendments not applied)"
+    },
+    "files": [
+      {
+        "path": "regulations/eu/eu-psd2.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/dd85ef2e-a953-11e5-b528-01aa75ed71a1.0006.03/DOC_1",
+        "content_type": "application/xhtml+xml",
+        "bytes": 859273,
+        "sha256": "9ca1d7e9a83b9165c453d0731dd9b1405ba3629676b9f60660dbd7c69b37d767"
+      }
+    ]
+  },
+  "eu-reuse-decision": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:44+00:00",
+    "version": {
+      "celex": "32011D0833",
+      "cellar_manifestation": "https://publications.europa.eu/resource/cellar/cb76d4a0-c886-40bd-99d7-8db018a723d0.0010.03/DOC_1",
+      "version": "original Official Journal text (amendments not applied)"
+    },
+    "files": [
+      {
+        "path": "regulations/eu/eu-reuse-decision.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/cb76d4a0-c886-40bd-99d7-8db018a723d0.0010.03/DOC_1",
+        "content_type": "application/xhtml+xml",
+        "bytes": 48730,
+        "sha256": "2d5bc877b9a5aad948af21c680aca1d3409f41df5dd0dcc57ef9b1b225f60982"
+      }
+    ]
+  },
+  "eu-rts6": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:42+00:00",
+    "version": {
+      "celex": "32017R0589",
+      "cellar_manifestation": "https://publications.europa.eu/resource/cellar/df076b02-15d2-11e7-808e-01aa75ed71a1.0006.03/DOC_1",
+      "version": "original Official Journal text (amendments not applied)"
+    },
+    "files": [
+      {
+        "path": "regulations/eu/eu-rts6.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/df076b02-15d2-11e7-808e-01aa75ed71a1.0006.03/DOC_1",
+        "content_type": "application/xhtml+xml",
+        "bytes": 290471,
+        "sha256": "bf12d7b50cbf430e17b33cc609f41db9d65e66c84b17b21d24602935a4b5cc29"
+      }
+    ]
+  },
+  "eu-sanctions": {
+    "status": "index-only",
+    "checked_at": "2026-12-11T19:40:45+00:00",
+    "reason": "link only: Reuse permitted under Commission Decision 2011/833/EU (stored in this corpus as eu-reuse-decision). Only the Official Journal text is authentic."
+  },
+  "eu-sca-rts": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:33+00:00",
+    "version": {
+      "celex": "32018R0389",
+      "cellar_manifestation": "https://publications.europa.eu/resource/cellar/28c2f705-268d-11e8-ac73-01aa75ed71a1.0006.03/DOC_1",
+      "version": "original Official Journal text (amendments not applied)"
+    },
+    "files": [
+      {
+        "path": "regulations/eu/eu-sca-rts.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/28c2f705-268d-11e8-ac73-01aa75ed71a1.0006.03/DOC_1",
+        "content_type": "application/xhtml+xml",
+        "bytes": 187549,
+        "sha256": "b90d806ea3f85de420e9d203d68012563c3f37eab7bfe8bb70ab6fb5b6bfa376"
+      }
+    ]
+  },
+  "eu-tfr": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:31+00:00",
+    "version": {
+      "celex": "32023R1113",
+      "cellar_manifestation": "https://publications.europa.eu/resource/cellar/48eca7a6-0660-11ee-b12e-01aa75ed71a1.0006.03/DOC_1",
+      "version": "original Official Journal text (amendments not applied)"
+    },
+    "files": [
+      {
+        "path": "regulations/eu/eu-tfr.xhtml",
+        "url": "https://publications.europa.eu/resource/cellar/48eca7a6-0660-11ee-b12e-01aa75ed71a1.0006.03/DOC_1",
+        "content_type": "application/xhtml+xml",
+        "bytes": 325962,
+        "sha256": "2d662c058f4675dbdaa205850940950175b5f7af48d6dee6b6a8bfd26d12f001"
+      }
+    ]
+  },
+  "hk-cap584": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:45+00:00",
+    "version": {
+      "version_en": "20250523",
+      "version_zh-Hant": "20250523"
+    },
+    "files": [
+      {
+        "path": "regulations/hk/hk-cap584.en.xml",
+        "url": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_301_cap_600_en.zip#cap_584_en_c\\cap_584_20250523000000_en_c.xml",
+        "content_type": "application/xml",
+        "bytes": 724331,
+        "sha256": "52366e37257a69978ac22b032beeaf33cd3a7a1f87ff685af9a89abcca22b815"
+      },
+      {
+        "path": "regulations/hk/hk-cap584.zh-Hant.xml",
+        "url": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_301_cap_600_zh-Hant.zip#cap_584_zh-Hant_c\\cap_584_20250523000000_zh-Hant_c.xml",
+        "content_type": "application/xml",
+        "bytes": 632928,
+        "sha256": "0fce6a4e9da2d236a6ab7d68d5dc8033b30db0a5f179ec00bfbdc99b6fec75d9"
+      }
+    ]
+  },
+  "hk-cap615": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:45+00:00",
+    "version": {
+      "version_en": "20260924",
+      "version_zh-Hant": "20260924"
+    },
+    "files": [
+      {
+        "path": "regulations/hk/hk-cap615.en.xml",
+        "url": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_601_cap_end_en.zip#cap_615_en_c\\cap_615_20260924000000_en_c.xml",
+        "content_type": "application/xml",
+        "bytes": 1375889,
+        "sha256": "dfd14b85bccb9cdd56ed254d933594ae1769e9fc61228a3dc6d5130d0dceac6c"
+      },
+      {
+        "path": "regulations/hk/hk-cap615.zh-Hant.xml",
+        "url": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_601_cap_end_zh-Hant.zip#cap_615_zh-Hant_c\\cap_615_20260924000000_zh-Hant_c.xml",
+        "content_type": "application/xml",
+        "bytes": 1162046,
+        "sha256": "7294fe318e050ac602e060b0b88cb6f7216fab8fa8ea3a28fcf47ab3c432e315"
+      }
+    ]
+  },
+  "hk-cap656": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:45+00:00",
+    "version": {
+      "version_en": "20260910",
+      "version_zh-Hant": "20260910"
+    },
+    "files": [
+      {
+        "path": "regulations/hk/hk-cap656.en.xml",
+        "url": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_601_cap_end_en.zip#cap_656_en_c\\cap_656_20260910000000_en_c.xml",
+        "content_type": "application/xml",
+        "bytes": 675362,
+        "sha256": "d31629f86cf475d5a835646dd7dfe0f75e6ae2f4eaffe171ebe9ecb593f9dd4f"
+      },
+      {
+        "path": "regulations/hk/hk-cap656.zh-Hant.xml",
+        "url": "https://resource.data.one.gov.hk/doj/data/hkel_c_leg_cap_601_cap_end_zh-Hant.zip#cap_656_zh-Hant_c\\cap_656_20260910000000_zh-Hant_c.xml",
+        "content_type": "application/xml",
+        "bytes": 616847,
+        "sha256": "86120d7854fe281d3a92bf227e54ce7d8ed1fc8470f9a52dcf6557abae7c7565"
+      }
+    ]
+  },
+  "hk-hkma-guidance": {
+    "status": "index-only",
+    "checked_at": "2026-12-11T19:40:45+00:00",
+    "reason": "link only: Reuse terms not verified. Link only until checked."
+  },
+  "intl-fatf-recs": {
+    "status": "index-only",
+    "checked_at": "2026-12-11T19:41:06+00:00",
+    "reason": "link only: Reuse terms not verified. Link only until checked."
+  },
+  "intl-fx-global-code": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:41:04+00:00",
+    "version": {},
+    "files": [
+      {
+        "path": "regulations/intl/intl-fx-global-code.pdf",
+        "url": "https://www.globalfxc.org/uploads/fx_global.pdf",
+        "content_type": "application/pdf",
+        "bytes": 1534125,
+        "sha256": "c036abb1836e058a1145a530d876e5dab16c1a62f63bbb3c7257d64248becaf5"
+      }
+    ]
+  },
+  "jp-324AC0000000228": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:47+00:00",
+    "version": {
+      "law_revision_id": "324AC0000000228_20260812_508AC0000000064",
+      "amendment_enforcement_date": "2026-08-12",
+      "amendment_law_num": "令和八年法律第六十四号",
+      "current_revision_status": "CurrentEnforced",
+      "updated": "2026-07-23T11:54:00+09:00"
+    },
+    "files": [
+      {
+        "path": "regulations/jp/jp-324AC0000000228.xml",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/324AC0000000228?law_full_text_format=xml",
+        "content_type": "application/xml",
+        "bytes": 422383,
+        "sha256": "ea1fea08993d9df5862a7775e7e5082953097471439ec4ad44f19883bbb7d0ec"
+      }
+    ]
+  },
+  "jp-345AC0000000048": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:48+00:00",
+    "version": {
+      "law_revision_id": "345AC0000000048_20260624_508AC0000000048",
+      "amendment_enforcement_date": "2026-06-24",
+      "amendment_law_num": "令和八年法律第四十八号",
+      "current_revision_status": "CurrentEnforced",
+      "updated": "2026-06-24T10:30:12+09:00"
+    },
+    "files": [
+      {
+        "path": "regulations/jp/jp-345AC0000000048.xml",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/345AC0000000048?law_full_text_format=xml",
+        "content_type": "application/xml",
+        "bytes": 879120,
+        "sha256": "3b33e0a6650309786eb9c98a11b0d80a81d30220aa44e1609ca9ed9d49b33300"
+      }
+    ]
+  },
+  "jp-419AC0000000022": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:46+00:00",
+    "version": {
+      "law_revision_id": "419AC0000000022_20260812_508AC0000000064",
+      "amendment_enforcement_date": "2026-08-12",
+      "amendment_law_num": "令和八年法律第六十四号",
+      "current_revision_status": "CurrentEnforced",
+      "updated": "2026-07-28T11:27:01+09:00"
+    },
+    "files": [
+      {
+        "path": "regulations/jp/jp-419AC0000000022.xml",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/419AC0000000022?law_full_text_format=xml",
+        "content_type": "application/xml",
+        "bytes": 267134,
+        "sha256": "b83e7732ceee930145316a9a23f9c676093ad60dde76ae25ce4c2a3e16fc1cd8"
+      }
+    ]
+  },
+  "jp-421AC0000000059": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:45+00:00",
+    "version": {
+      "law_revision_id": "421AC0000000059_20260812_508AC0000000064",
+      "amendment_enforcement_date": "2026-08-12",
+      "amendment_law_num": "令和八年法律第六十四号",
+      "current_revision_status": "CurrentEnforced",
+      "updated": "2026-07-23T14:49:36+09:00"
+    },
+    "files": [
+      {
+        "path": "regulations/jp/jp-421AC0000000059.xml",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/421AC0000000059?law_full_text_format=xml",
+        "content_type": "application/xml",
+        "bytes": 820897,
+        "sha256": "334835e507b8e8a603c086223ab0232759a666d78cda8a00578998b0f1187562"
+      }
+    ]
+  },
+  "jp-422CO0000000019": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:46+00:00",
+    "version": {
+      "law_revision_id": "422CO0000000019_20260601_508CO0000000173",
+      "amendment_enforcement_date": "2026-06-01",
+      "amendment_law_num": "令和八年政令第百七十三号",
+      "current_revision_status": "CurrentEnforced",
+      "updated": "2026-06-09T13:29:41+09:00"
+    },
+    "files": [
+      {
+        "path": "regulations/jp/jp-422CO0000000019.xml",
+        "url": "https://laws.e-gov.go.jp/api/2/law_data/422CO0000000019?law_full_text_format=xml",
+        "content_type": "application/xml",
+        "bytes": 312749,
+        "sha256": "71c633e9552f4563dfa9b1cd00aa33841c0df03027cb3c43feb5527f5d73bca3"
+      }
+    ]
+  },
+  "sg-mas-epug": {
+    "status": "index-only",
+    "checked_at": "2026-12-11T19:40:45+00:00",
+    "reason": "link only: Reuse terms not verified. Link only until checked."
+  },
+  "sg-mas-psn02": {
+    "status": "index-only",
+    "checked_at": "2026-12-11T19:40:45+00:00",
+    "reason": "link only: Reuse terms not verified. Link only until checked."
+  },
+  "sg-mas-stablecoin": {
+    "status": "index-only",
+    "checked_at": "2026-12-11T19:40:45+00:00",
+    "reason": "link only: Reuse terms not verified. Link only until checked."
+  },
+  "sg-mas-trm": {
+    "status": "index-only",
+    "checked_at": "2026-12-11T19:40:45+00:00",
+    "reason": "link only: Reuse terms not verified. Link only until checked."
+  },
+  "sg-psa-2019": {
+    "status": "failed",
+    "attempted_at": "2026-12-11T19:40:45+00:00",
+    "error": "skipped: SSO terms allow automated extraction only 05:00-07:00 SGT (now 03h SGT)"
+  },
+  "uk-crypto-regs-2026": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:28+00:00",
+    "version": {
+      "dc_modified": "2026-12-04",
+      "restrict_start_date": "2026-11-19",
+      "made_date": "2026-02-04",
+      "valid_date": "2026-11-19"
+    },
+    "files": [
+      {
+        "path": "regulations/uk/uk-crypto-regs-2026.xml",
+        "url": "https://www.legislation.gov.uk/uksi/2026/102/data.xml",
+        "content_type": "application/xml",
+        "bytes": 533882,
+        "sha256": "244db9401a829f87a9c1984cc62b06bce8ac4a19b1c878b44d87651df727fde9"
+      }
+    ]
+  },
+  "uk-emrs-2011": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:28+00:00",
+    "version": {
+      "dc_modified": "2026-02-25",
+      "restrict_start_date": "2026-02-25",
+      "made_date": "2011-01-18",
+      "valid_date": "2026-02-25",
+      "unapplied_effects_outstanding": true
+    },
+    "files": [
+      {
+        "path": "regulations/uk/uk-emrs-2011.xml",
+        "url": "https://www.legislation.gov.uk/uksi/2011/99/data.xml",
+        "content_type": "application/xml",
+        "bytes": 1415209,
+        "sha256": "1b28d13ad7ef759f2484131d37168e5d822ae0994eb77d1078755138906c5c36"
+      }
+    ]
+  },
+  "uk-fca-handbook": {
+    "status": "index-only",
+    "checked_at": "2026-12-11T19:40:29+00:00",
+    "reason": "link only: Reuse terms not verified. Link only until checked."
+  },
+  "uk-fsma-2023": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:29+00:00",
+    "version": {
+      "dc_modified": "2026-11-23",
+      "restrict_start_date": "2026-11-19",
+      "valid_date": "2026-11-19",
+      "unapplied_effects_outstanding": true
+    },
+    "files": [
+      {
+        "path": "regulations/uk/uk-fsma-2023.xml",
+        "url": "https://www.legislation.gov.uk/ukpga/2023/29/data.xml",
+        "content_type": "application/xml",
+        "bytes": 3096998,
+        "sha256": "b882a66d1561dacc719b730290d4b3b516b7c83fb6b8941ebfdb1cdbad89952a"
+      }
+    ]
+  },
+  "uk-mlrs-2017": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:28+00:00",
+    "version": {
+      "dc_modified": "2026-07-03",
+      "restrict_start_date": "2026-06-30",
+      "valid_date": "2026-06-30",
+      "unapplied_effects_outstanding": true
+    },
+    "files": [
+      {
+        "path": "regulations/uk/uk-mlrs-2017.xml",
+        "url": "https://www.legislation.gov.uk/uksi/2017/692/data.xml",
+        "content_type": "application/xml",
+        "bytes": 2411032,
+        "sha256": "e773d159697db8c848cf24b37521462bde7ec37708cbc900b204284b0f2174ba"
+      }
+    ]
+  },
+  "uk-psr-sd20": {
+    "status": "index-only",
+    "checked_at": "2026-12-11T19:40:29+00:00",
+    "reason": "link only: Copyright held by a private or self-regulatory body. Not copied into this public repository; link only."
+  },
+  "uk-psrs-2017": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:28+00:00",
+    "version": {
+      "dc_modified": "2026-04-28",
+      "restrict_start_date": "2026-04-28",
+      "made_date": "2017-07-18",
+      "valid_date": "2026-04-28",
+      "unapplied_effects_outstanding": true
+    },
+    "files": [
+      {
+        "path": "regulations/uk/uk-psrs-2017.xml",
+        "url": "https://www.legislation.gov.uk/uksi/2017/752/data.xml",
+        "content_type": "application/xml",
+        "bytes": 1753725,
+        "sha256": "9ef120575c8c6f1ff1bd3570fe2ee04acbb1debef2375cdfe6feb3174a6506a7"
+      }
+    ]
+  },
+  "uk-samla-2018": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:29+00:00",
+    "version": {
+      "dc_modified": "2026-10-27",
+      "restrict_start_date": "2026-10-15",
+      "valid_date": "2026-10-15",
+      "unapplied_effects_outstanding": true
+    },
+    "files": [
+      {
+        "path": "regulations/uk/uk-samla-2018.xml",
+        "url": "https://www.legislation.gov.uk/ukpga/2018/13/data.xml",
+        "content_type": "application/xml",
+        "bytes": 1043522,
+        "sha256": "7eefba6b2bab7fe2daa0d14ba3a2c5ba2477e48a7bd041d6f981c21680b97bf6"
+      }
+    ]
+  },
+  "us-bsa-general": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:12+00:00",
+    "version": {
+      "ecfr_up_to_date_as_of": "2026-12-09"
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-bsa-general.xml",
+        "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-09/title-31.xml?part=1010",
+        "content_type": "application/xml",
+        "bytes": 366691,
+        "sha256": "4586f5963633a7698c42e66aeb0e0b8eb09f9c1bcb50cefcb9edd041ea6d67c8"
+      }
+    ]
+  },
+  "us-bsa-msb": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:13+00:00",
+    "version": {
+      "ecfr_up_to_date_as_of": "2026-12-09"
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-bsa-msb.xml",
+        "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-09/title-31.xml?part=1022",
+        "content_type": "application/xml",
+        "bytes": 43998,
+        "sha256": "fcd9c98d465b17ab3d88435373f0552b82d3bc6d9719a24702a892de27bfe627"
+      }
+    ]
+  },
+  "us-efta": {
+    "status": "index-only",
+    "checked_at": "2026-12-11T19:40:23+00:00",
+    "reason": "link only: Works of the US Government are not subject to copyright (17 U.S.C. 105)."
+  },
+  "us-finra-3110": {
+    "status": "index-only",
+    "checked_at": "2026-12-11T19:40:28+00:00",
+    "reason": "link only: Copyright held by a private or self-regulatory body. Not copied into this public repository; link only."
+  },
+  "us-finra-4360": {
+    "status": "index-only",
+    "checked_at": "2026-12-11T19:40:28+00:00",
+    "reason": "link only: Copyright held by a private or self-regulatory body. Not copied into this public repository; link only."
+  },
+  "us-fr-2026-06489": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:27+00:00",
+    "version": {
+      "type": "Proposed Rule",
+      "publication_date": "2026-04-03",
+      "effective_on": null,
+      "citation": "91 FR 16844",
+      "title": "GENIUS Act Broad-Based Principles for Determining Whether a State-Level Regulatory Regime Is Substantially Similar to the Federal Regulatory Framework",
+      "comments_close_on": "2026-06-02",
+      "agencies": [
+        "Treasury Department"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-2026-06489.xml",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-03/xml/2026-06489.xml",
+        "content_type": "text/html",
+        "bytes": 44172,
+        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+      }
+    ]
+  },
+  "us-fr-2026-06963": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:27+00:00",
+    "version": {
+      "type": "Proposed Rule",
+      "publication_date": "2026-04-10",
+      "effective_on": null,
+      "citation": "91 FR 18582",
+      "title": "Permitted Payment Stablecoin Issuer Anti-Money Laundering/Countering the Financing of Terrorism Program and Sanctions Compliance Program Requirements",
+      "comments_close_on": "2026-06-09",
+      "agencies": [
+        "Treasury Department",
+        "Foreign Assets Control Office",
+        "Financial Crimes Enforcement Network"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-2026-06963.xml",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-10/xml/2026-06963.xml",
+        "content_type": "text/html",
+        "bytes": 44172,
+        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+      }
+    ]
+  },
+  "us-fr-2026-06974": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:26+00:00",
+    "version": {
+      "type": "Proposed Rule",
+      "publication_date": "2026-04-10",
+      "effective_on": null,
+      "citation": "91 FR 18534",
+      "title": "GENIUS Act Requirements and Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers and Insured Depository Institutions",
+      "comments_close_on": "2026-06-09",
+      "agencies": [
+        "Federal Deposit Insurance Corporation"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-2026-06974.xml",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-10/xml/2026-06974.xml",
+        "content_type": "text/html",
+        "bytes": 44172,
+        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+      }
+    ]
+  },
+  "us-fr-2026-09915": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:26+00:00",
+    "version": {
+      "type": "Proposed Rule",
+      "publication_date": "2026-05-18",
+      "effective_on": null,
+      "citation": "91 FR 28956",
+      "title": "Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the National Credit Union Administration",
+      "comments_close_on": "2026-07-17",
+      "agencies": [
+        "National Credit Union Administration"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-2026-09915.xml",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-18/xml/2026-09915.xml",
+        "content_type": "text/html",
+        "bytes": 44172,
+        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+      }
+    ]
+  },
+  "us-fr-2026-11342": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:25+00:00",
+    "version": {
+      "type": "Proposed Rule",
+      "publication_date": "2026-06-05",
+      "effective_on": null,
+      "citation": "91 FR 34171",
+      "title": "Bank Secrecy Act and Sanctions Compliance Standards for FDIC-Supervised Permitted Payment Stablecoin Issuers",
+      "comments_close_on": "2026-08-04",
+      "agencies": [
+        "Federal Deposit Insurance Corporation"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-2026-11342.xml",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-05/xml/2026-11342.xml",
+        "content_type": "text/html",
+        "bytes": 44172,
+        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+      }
+    ]
+  },
+  "us-fr-2026-12460": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:25+00:00",
+    "version": {
+      "type": "Proposed Rule",
+      "publication_date": "2026-06-22",
+      "effective_on": null,
+      "citation": "91 FR 37234",
+      "title": "Permitted Payment Stablecoin Issuer Customer Identification Program",
+      "comments_close_on": "2026-08-21",
+      "agencies": [
+        "Treasury Department",
+        "Financial Crimes Enforcement Network"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-2026-12460.xml",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-22/xml/2026-12460.xml",
+        "content_type": "text/html",
+        "bytes": 44172,
+        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+      }
+    ]
+  },
+  "us-fr-2026-12692": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:24+00:00",
+    "version": {
+      "type": "Proposed Rule",
+      "publication_date": "2026-06-24",
+      "effective_on": null,
+      "citation": "91 FR 37840",
+      "title": "Permitted Payment Stablecoin Issuer Anti-Money Laundering/Countering the Financing of Terrorism and Sanctions Compliance Risk Management",
+      "comments_close_on": "2026-07-24",
+      "agencies": [
+        "Treasury Department",
+        "Comptroller of the Currency"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-2026-12692.xml",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-24/xml/2026-12692.xml",
+        "content_type": "text/html",
+        "bytes": 44172,
+        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+      }
+    ]
+  },
+  "us-fr-2026-16796": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:24+00:00",
+    "version": {
+      "type": "Proposed Rule",
+      "publication_date": "2026-08-18",
+      "effective_on": null,
+      "citation": "91 FR 53368",
+      "title": "GENIUS Act Regulations on Payment Stablecoin Issuance, Offer, and Sale",
+      "comments_close_on": "2026-10-19",
+      "agencies": [
+        "Treasury Department"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-2026-16796.xml",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-18/xml/2026-16796.xml",
+        "content_type": "text/html",
+        "bytes": 44172,
+        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+      }
+    ]
+  },
+  "us-fr-2026-19860": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:24+00:00",
+    "version": {
+      "type": "Proposed Rule",
+      "publication_date": "2026-09-29",
+      "effective_on": null,
+      "citation": "91 FR 61580",
+      "title": "Implementing the Federal Reserve Board's Responsibilities Under the GENIUS Act",
+      "comments_close_on": "2026-11-30",
+      "agencies": [
+        "Federal Reserve System"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-2026-19860.xml",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-29/xml/2026-19860.xml",
+        "content_type": "text/html",
+        "bytes": 44172,
+        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+      }
+    ]
+  },
+  "us-fr-2026-19966": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:23+00:00",
+    "version": {
+      "type": "Rule",
+      "publication_date": "2026-09-30",
+      "effective_on": "2026-09-30",
+      "citation": "91 FR 61688",
+      "title": "Forms and Procedures for Review of State Certifications by the Stablecoin Certification Review Committee",
+      "comments_close_on": "2026-11-30",
+      "agencies": [
+        "Treasury Department"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-2026-19966.xml",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/xml/2026-19966.xml",
+        "content_type": "text/html",
+        "bytes": 44172,
+        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+      }
+    ]
+  },
+  "us-fr-2026-21706": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:23+00:00",
+    "version": {
+      "type": "Rule",
+      "publication_date": "2026-10-23",
+      "effective_on": "2027-01-18",
+      "citation": "91 FR 67000",
+      "title": "Implementing the Guiding and Establishing National Innovation for U.S. Stablecoins Act for the Issuance of Stablecoins by Entities Subject to the Jurisdiction of the Office of the Comptroller of the Currency",
+      "comments_close_on": null,
+      "agencies": [
+        "Treasury Department",
+        "Comptroller of the Currency"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-2026-21706.xml",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-23/xml/2026-21706.xml",
+        "content_type": "text/html",
+        "bytes": 44172,
+        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+      }
+    ]
+  },
+  "us-fr-2026-22809": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:28+00:00",
+    "version": {
+      "type": "Proposed Rule",
+      "publication_date": "2026-11-09",
+      "effective_on": null,
+      "citation": "91 FR 70824",
+      "title": "Threshold for the Requirement To Collect, Retain, and Transmit Information on Funds Transfers and Transmittals of Funds That Begin or End Outside the United States, and Clarification of the Requirement To Collect, Retain, and Transmit Information on Transactions Involving Convertible Virtual Currencies and Digital Assets With Legal Tender Status; Withdrawal",
+      "comments_close_on": null,
+      "agencies": [
+        "Treasury Department",
+        "Financial Crimes Enforcement Network"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-2026-22809.xml",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/xml/2026-22809.xml",
+        "content_type": "text/html",
+        "bytes": 44172,
+        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+      }
+    ]
+  },
+  "us-genius-act": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:23+00:00",
+    "version": {
+      "package": "PLAW-119publ27"
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-genius-act.xml",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ27/uslm/PLAW-119publ27.xml",
+        "content_type": "application/xml",
+        "bytes": 358508,
+        "sha256": "9c7bf33496c2f65085234dbf7f5cecaa72919520912c43f9f7769264e261d282"
+      },
+      {
+        "path": "regulations/us/us-genius-act.pdf",
+        "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ27/pdf/PLAW-119publ27.pdf",
+        "content_type": "application/pdf",
+        "bytes": 315625,
+        "sha256": "6eaa3cf8ff45f1b2aff792adc73d69605a657a64eb54f72d5a47c182692de38f"
+      }
+    ]
+  },
+  "us-ofac-procedures": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:17+00:00",
+    "version": {
+      "ecfr_up_to_date_as_of": "2026-12-09"
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-ofac-procedures.xml",
+        "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-09/title-31.xml?part=501",
+        "content_type": "application/xml",
+        "bytes": 227262,
+        "sha256": "47a825c6322df192d29e29be35d641c28e47ad1f6bf177b68fa80a1d5484aa33"
+      }
+    ]
+  },
+  "us-reg-e": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:11+00:00",
+    "version": {
+      "ecfr_up_to_date_as_of": "2026-12-09"
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-reg-e.xml",
+        "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-09/title-12.xml?part=1005",
+        "content_type": "application/xml",
+        "bytes": 859423,
+        "sha256": "0669a14f83f836f4086de21514f3bcd40041784e50c444b415f4d8e1909a10d0"
+      }
+    ]
+  },
+  "us-sec-15c3-5": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:22+00:00",
+    "version": {
+      "ecfr_up_to_date_as_of": "2026-12-09"
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-sec-15c3-5.xml",
+        "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-09/title-17.xml?section=240.15c3-5",
+        "content_type": "text/xml",
+        "bytes": 7204,
+        "sha256": "21b37126305ee95347173f35c70cd5d38a4b3e4c8e36e6159cc2e02c29312ce1"
+      }
+    ]
+  },
+  "us-sec-17a-4": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-11T19:40:18+00:00",
+    "version": {
+      "ecfr_up_to_date_as_of": "2026-12-09"
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-sec-17a-4.xml",
+        "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-09/title-17.xml?section=240.17a-4",
+        "content_type": "text/xml",
+        "bytes": 37930,
+        "sha256": "e1e20733235b9d6e9fcfa54377120eb9e588899a00659847cb5f7574b8408292"
+      }
+    ]
+  },
+  "us-state-mt": {
+    "status": "index-only",
+    "checked_at": "2026-12-11T19:40:28+00:00",
+    "reason": "link only: Reuse terms not verified. Link only until checked."
+  },
+  "us-ucc-4a": {
+    "status": "index-only",
+    "checked_at": "2026-12-11T19:40:28+00:00",
+    "reason": "link only: Copyright held by a private or self-regulatory body. Not copied into this public repository; link only."
+  }
+}
