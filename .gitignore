@@ -1,0 +1,5 @@
+node_modules/
+.hh-cache/
+.hh-artifacts/
+coverage/
+coverage.json
