@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>disola: agent case file</title>
+<link rel="stylesheet" href="../site.css">
+<style>
+.case h1{font-size:30px;margin:28px 0 4px}
+.case .sentence{font-family:var(--serif);font-size:19px;line-height:1.5;max-width:820px;margin:8px 0 18px}
+.case .pick a{margin-right:16px}
+.case .pick a.on{font-weight:600;text-decoration:none;color:var(--ink)}
+.case .sum{display:flex;gap:28px;flex-wrap:wrap;border-top:1px solid var(--ink);border-bottom:1px solid var(--rule);padding:10px 0;margin:14px 0 22px;font-size:14px}
+.case .sum b{font-family:var(--serif);font-size:22px;display:block}
+.case td.rule{max-width:360px}
+.case .tools button{display:inline-block;width:auto;border:1px solid var(--rule);padding:6px 12px;margin-right:8px}
+@media print{.mast,.tools,.pick{display:none}body{background:#fff}.case h1{margin-top:0}a{text-decoration:none}}
+</style></head><body class="case"><main>
+<header class="mast"><span class="name"><a href="../" style="text-decoration:none">disola</a></span><nav><a href="../">Home</a><a href="../demo/">Demo</a><a href="../dashboard/">Dashboard</a><a href="../audit/" class="on">Case file</a><a href="https://github.com/alexwykoff/disola">Code</a></nav></header>
+<p class="pick" id="pick"></p>
+<h1 id="title">Agent case file</h1>
+<div class="live" id="meta">loading…</div>
+<p class="sentence" id="sentence"></p>
+<div class="sum" id="sum"></div>
+<p class="tools"><button onclick="window.print()">Print or save as PDF</button><button id="csv">Download CSV</button></p>
+<h2 style="font:600 15px var(--sans)">Mandate history</h2>
+<table><thead><tr><th>Version</th><th>Issued</th><th>Per payment</th><th>Per day</th><th>Assets</th><th>Chains</th><th>Expires</th><th>Status</th></tr></thead><tbody id="mandates"></tbody></table>
+<h2 style="font:600 15px var(--sans);margin-top:26px">Timeline of actions</h2>
+<table><thead><tr><th>#</th><th>Time</th><th>What the agent asked for</th><th>Decision</th><th>Rule applied</th><th>Mandate</th><th>Record</th></tr></thead><tbody id="tl"></tbody></table>
+<p class="src" id="integ" style="margin-top:18px"></p>
+<p class="src">Source: Supabase function <code>agent_case()</code>, read-only. Decisions are made by <code>submit_intent()</code> and written to an append-only audit log in which each row's hash covers the previous row. Testnet demo; settlement on this path is stubbed.</p>
+</main>
+<script src="../config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
+<script>
+const sb=window.supabase.createClient(window.DISOLA.url,window.DISOLA.anonKey);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s??'').replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const num=n=>Number(n).toLocaleString(undefined,{maximumFractionDigits:2});
+const when=t=>new Date(t).toLocaleString(undefined,{dateStyle:'medium',timeStyle:'medium'});
+const list=a=>(a||[]).join(', ');
+const params=new URLSearchParams(location.search);
+const agentId=params.get('agent')||'00000000-0000-0000-0000-0000000000b1';
+let names={};
+function rule(code,r,d){
+ const a=num(d.amount)+' '+d.asset;
+ switch(code){
+  case 'over_per_tx_limit':return `Payment of ${a} is above the per-payment limit of ${num(r.per_tx_limit)}.`;
+  case 'over_period_limit':return `Payment of ${a} would take spending in the last 24 hours past the daily limit of ${num(r.period_limit)} (already spent: ${num(d.spent_in_period_before??0)}).`;
+  case 'asset_not_allowed':return `${d.asset} is not an allowed asset. Allowed: ${list(r.allowed_assets)}.`;
+  case 'chain_not_allowed':return `${d.chain} is not an allowed network. Allowed: ${list(r.allowed_chains)}.`;
+  case 'unknown_counterparty':return `Payee LEI ${d.payee_lei} is not on the approved payee list for ${d.chain}.`;
+  case 'counterparty_not_approved':return `Payee ${names[d.payee_lei]||d.payee_lei} is on file but not approved for payment.`;
+  case 'mandate_revoked':return 'The mandate had been revoked by the principal.';
+  case 'mandate_expired':return 'The mandate had expired.';
+  case 'mandate_not_yet_valid':return 'The mandate was not yet in force.';
+  case 'no_mandate':return 'The agent had no mandate.';
+  case 'deadline_passed':return 'The requested deadline was already in the past.';
+  case 'deadline_too_far':return 'The requested deadline was further out than the mandate allows.';
+  case 'amount_not_positive':return 'The amount was zero or negative.';
+  case 'bad_invoice_hash':return 'The invoice reference was not a valid 32-byte hash.';
+  default:return code;
+ }
+}
+function row(e){
+ const d=e.detail||{};
+ if(e.event==='intent_accepted'||e.event==='intent_rejected'){
+  const ok=e.event==='intent_accepted';
+  const ask=`Pay ${num(d.amount)} ${d.asset} to ${names[d.payee_lei]||'unknown payee'} (LEI ${d.payee_lei}) on ${d.chain}`;
+  const why=ok?`Within all limits of mandate v${e.mandate_version}: per payment ${num(e.per_tx_limit)}, per day ${num(e.period_limit)}, payee approved.`:(d.reasons||[]).map(c=>rule(c,e,d)).join(' ');
+  return {ask,decision:ok?'Allowed':'Denied',why,ok};
+ }
+ if(e.event==='mandate_revoked')return {ask:'Principal revoked the mandate',decision:'Mandate revoked',why:'All further payments by this agent are refused until a new mandate is issued.',ok:false};
+ if(e.event==='mandate_reissued')return {ask:'Principal issued a new mandate version',decision:'Mandate issued',why:'Spending limits restart against the new version.',ok:true};
+ return {ask:e.event.replace(/_/g,' '),decision:'Recorded',why:JSON.stringify(d),ok:true};
+}
+let rowsOut=[];
+async function load(){
+ const {data:c,error}=await sb.rpc('agent_case',{p_agent_id:agentId});
+ if(error){$('meta').textContent='error: '+error.message;return;}
+ c.counterparties.forEach(p=>names[p.lei]=p.name);
+ $('pick').innerHTML='Agent: '+c.agents.map(a=>`<a href="?agent=${a.id}" class="${a.id===agentId?'on':''}">${esc(a.name)}</a>`).join('');
+ $('title').textContent='Case file: '+c.agent.name;
+ $('meta').textContent=`${c.org} · agent ID ${c.agent.id} · generated ${when(c.generated_at)}`;
+ const m=c.mandates[c.mandates.length-1];
+ const payees=c.counterparties.filter(p=>p.approved&&m&&m.allowed_chains.includes(p.chain));
+ $('sentence').innerHTML=m?`${esc(c.org)} authorises <b>${esc(c.agent.name)}</b> to pay up to <b>${num(m.per_tx_limit)}</b> per payment and <b>${num(m.period_limit)}</b> in any 24 hours, in ${esc(list(m.allowed_assets))}, on ${esc(list(m.allowed_chains))}, only to ${esc([...new Set(payees.map(p=>p.name))].join(', ')||'no approved payees')}. Mandate v${m.version} ${m.revoked_at?'was <b>revoked</b> on '+esc(when(m.revoked_at)):'expires '+esc(when(m.expires_at))}.`:'No mandate on file.';
+ rowsOut=c.timeline.map(e=>({e,...row(e)}));
+ const acc=rowsOut.filter(r=>r.decision==='Allowed'),den=rowsOut.filter(r=>r.decision==='Denied');
+ const sumAmt=a=>a.reduce((s,r)=>s+Number(r.e.detail.amount||0),0);
+ $('sum').innerHTML=`<div><b>${acc.length}</b>allowed (${num(sumAmt(acc))})</div><div><b class="bad">${den.length}</b>denied (${num(sumAmt(den))})</div><div><b>${c.mandates.length}</b>mandate versions</div><div><b class="${c.integrity.chain_valid?'ok':'bad'}">${c.integrity.chain_valid?'Intact':'Broken'}</b>audit chain</div>`;
+ $('mandates').innerHTML=c.mandates.slice().reverse().map(v=>`<tr><td>v${v.version}</td><td>${esc(when(v.created_at))}</td><td>${num(v.per_tx_limit)}</td><td>${num(v.period_limit)}</td><td>${esc(list(v.allowed_assets))}</td><td>${esc(list(v.allowed_chains))}</td><td>${esc(when(v.expires_at))}</td><td>${v.revoked_at?'<span class="tag bad">revoked</span>':(v.version===m.version?'<span class="tag ok">current</span>':'superseded')}</td></tr>`).join('');
+ $('tl').innerHTML=rowsOut.length?rowsOut.map(r=>`<tr><td>${r.e.id}</td><td class="mono">${esc(when(r.e.at))}</td><td>${esc(r.ask)}</td><td><span class="tag ${r.ok?'ok':'bad'}">${esc(r.decision)}</span></td><td class="rule">${esc(r.why)}</td><td>${r.e.mandate_version?'v'+r.e.mandate_version:''}</td><td class="mono" title="${esc(r.e.hash)}">${esc(r.e.hash.slice(0,10))}</td></tr>`).join(''):'<tr><td colspan="7">No actions recorded for this agent.</td></tr>';
+ $('integ').textContent=`Integrity: ${c.integrity.org_rows} audit rows for this organisation checked; hash chain ${c.integrity.chain_valid?'verifies':'DOES NOT verify'} (${c.integrity.algorithm}).`;
+}
+$('csv').onclick=()=>{
+ const q=s=>'"'+String(s??'').replace(/"/g,'""')+'"';
+ const lines=[['record_id','time_utc','event','request','decision','rule_applied','mandate_version','reason_codes','record_hash','prev_hash'].join(',')].concat(rowsOut.map(r=>[r.e.id,r.e.at,r.e.event,r.ask,r.decision,r.why,r.e.mandate_version??'',(r.e.detail.reasons||[]).join(';'),r.e.hash,r.e.prev_hash].map(q).join(',')));
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([lines.join('\n')],{type:'text/csv'}));a.download='case-'+agentId+'.csv';a.click();
+};
+load();
+</script></body></html>
