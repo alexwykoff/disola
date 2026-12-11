@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>disola: live mandate dashboard</title>
+<style>
+:root{--bg:#07090d;--fg:#eef0f3;--mut:#9aa4b2;--line:#222a35;--card:#0f141b;--acc:#f5b041;--ok:#3fb950;--bad:#f85149}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
+main{max-width:1180px;margin:0 auto;padding:20px 24px}a{color:#58a6ff}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}h1{font-size:22px;margin:0}
+.live{font-size:13px;color:var(--mut)}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok);margin-right:6px;animation:p 1.5s infinite}@keyframes p{50%{opacity:.3}}
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:14px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}.tile .k{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.06em}.tile .v{font-size:28px;font-weight:700;margin-top:4px}
+.row{display:grid;grid-template-columns:1fr 1.6fr;gap:14px}@media(max-width:860px){.row{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:0 0 12px}
+.bar{display:grid;grid-template-columns:190px 1fr 30px;align-items:center;gap:8px;margin:7px 0;font-size:13px}.bar i{display:block;height:10px;border-radius:5px;background:var(--bad)}
+.meter{height:12px;background:#1a212b;border-radius:6px;overflow:hidden;margin:8px 0}.meter i{display:block;height:100%;background:var(--acc)}
+table{width:100%;border-collapse:collapse;font-size:13px}td{padding:6px 4px;border-bottom:1px solid var(--line);vertical-align:top}
+.tag{display:inline-block;padding:1px 7px;border-radius:10px;font-size:12px}.ok{background:#12361f;color:var(--ok)}.bad{background:#3d1416;color:var(--bad)}
+.mono{font-family:ui-monospace,monospace;font-size:12px;color:var(--mut)}.new{animation:f 1.5s}@keyframes f{from{background:#2d2000}}
+</style></head><body><main>
+<header><div><h1>disola · live mandate dashboard</h1><div class="live"><span class="dot"></span>Live from Supabase, refreshes every 3s · <a href="../">home</a> · <a href="../demo/">try the demo</a></div></div><div class="live" id="ts"></div></header>
+<div class="tiles">
+ <div class="tile"><div class="k">Intents accepted</div><div class="v" id="acc">–</div></div>
+ <div class="tile"><div class="k">Intents blocked</div><div class="v" id="rej" style="color:var(--bad)">–</div></div>
+ <div class="tile"><div class="k">USDC blocked</div><div class="v" id="blk">–</div></div>
+ <div class="tile"><div class="k">Mandate</div><div class="v" id="mv" style="font-size:20px">–</div></div>
+ <div class="tile"><div class="k">Audit chain</div><div class="v" id="chain" style="font-size:20px">–</div></div>
+</div>
+<div class="row">
+ <div>
+  <div class="card"><h2>Why intents were blocked</h2><div id="reasons"></div></div>
+  <div class="card" style="margin-top:14px"><h2>Daily limit used (current mandate)</h2><div id="spend"></div></div>
+  <div class="card" style="margin-top:14px"><h2>On-chain enforcement (testnets)</h2>
+   <div style="font-size:13px">Arc: vault <a class="mono" href="https://explorer.testnet.arc.io/address/0xfd30ccf33cdee023cbd11caa71353c5152d93602" target="_blank" rel="noopener">0xfd30…3602</a><br>
+   <a href="https://explorer.testnet.arc.io/tx/0x2601f015b18424bcc0a4513ac9d9944726d65e1e20d9826dec817b624e08287d" target="_blank" rel="noopener">paid 0.5 ✓</a> · <a href="https://explorer.testnet.arc.io/tx/0x7f993bdd09f55a03a51cb7df141c9efe6adf8f195fe8f4d7a89a8b497f284f13" target="_blank" rel="noopener">1.5 reverted</a> · <a href="https://explorer.testnet.arc.io/tx/0x78b5edce649995b3c66e4962cd0f753edb6471ac0e47cb267d67185e8d6b5c40" target="_blank" rel="noopener">attacker reverted</a><br><br>
+   Monad: vault <a class="mono" href="https://testnet.monadvision.com/address/0xfd30ccf33cdee023cbd11caa71353c5152d93602" target="_blank" rel="noopener">0xfd30…3602</a><br>
+   <a href="https://testnet.monadvision.com/tx/0xee53302c83cd15521b6c19960d6b850339b8ae1e3583289375e164b4d449466d" target="_blank" rel="noopener">paid 0.5 ✓</a> · <a href="https://testnet.monadvision.com/tx/0x7acf7c7d2d5da32f0327b4a30fccb6f3fffd9673121082f41d1dd5aad8746ff6" target="_blank" rel="noopener">1.5 reverted</a> · <a href="https://testnet.monadvision.com/tx/0xabcc347405be3d68a36a5a8a99c2b203a5f6807ab9d3e1049ae8fc2ea573cd2b" target="_blank" rel="noopener">attacker reverted</a></div></div>
+ </div>
+ <div class="card"><h2>Audit log, newest first</h2><table><tbody id="audit"></tbody></table></div>
+</div>
+</main>
+<script src="../config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
+<script>
+const sb=window.supabase.createClient(window.DISOLA.url,window.DISOLA.anonKey);
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const fmt=n=>Number(n).toLocaleString(undefined,{maximumFractionDigits:2});
+let lastTop=0;
+async function tick(){
+ const {data:d,error}=await sb.rpc('dashboard_view');
+ if(error){$('ts').textContent='error: '+error.message;return;}
+ $('ts').textContent='updated '+new Date(d.generated_at).toLocaleTimeString();
+ $('acc').textContent=fmt(d.totals.accepted);$('rej').textContent=fmt(d.totals.rejected);$('blk').textContent=fmt(d.totals.blocked_amount);
+ $('mv').innerHTML='v'+d.mandate.version+' '+(d.mandate.revoked?'<span class="tag bad">revoked</span>':'<span class="tag ok">active</span>');
+ $('chain').innerHTML=d.chain_valid?'<span class="tag ok">verified</span>':'<span class="tag bad">BROKEN</span>';
+ const rs=Object.entries(d.reasons).sort((a,b)=>b[1]-a[1]);const mx=Math.max(1,...rs.map(r=>r[1]));
+ $('reasons').innerHTML=rs.length?rs.map(([k,n])=>`<div class="bar"><span>${esc(k.replace(/_/g,' '))}</span><i style="width:${n/mx*100}%"></i><b>${n}</b></div>`).join(''):'<span class="mono">nothing blocked yet</span>';
+ const pct=Math.min(100,d.mandate.spent_in_period/d.mandate.period_limit*100);
+ $('spend').innerHTML=`<div class="meter"><i style="width:${pct}%"></i></div><span class="mono">${fmt(d.mandate.spent_in_period)} of ${fmt(d.mandate.period_limit)} USDC · per-tx cap ${fmt(d.mandate.per_tx_limit)}</span>`;
+ const top=d.audit[0]?.id||0;
+ $('audit').innerHTML=d.audit.map(a=>{const det=a.detail,rej=a.event==='intent_rejected',acc=a.event==='intent_accepted';
+  const s=acc||rej?`${esc(fmt(det.amount))} ${esc(det.asset)} → <span class="mono">${esc(det.payee_lei)}</span> on ${esc(det.chain)}${rej?'<br><span style="color:var(--bad)">'+esc((det.reasons||[]).join(', '))+'</span>':''}`:esc(JSON.stringify(det));
+  return `<tr class="${a.id>lastTop&&lastTop?'new':''}"><td class="mono">${new Date(a.at).toLocaleTimeString()}</td><td><span class="tag ${rej||a.event==='mandate_revoked'?'bad':'ok'}">${esc(a.event.replace('intent_',''))}</span></td><td>${s}</td><td class="mono">${esc(a.hash.slice(0,8))}</td></tr>`}).join('');
+ lastTop=top;
+}
+tick();setInterval(tick,3000);
+</script></body></html>

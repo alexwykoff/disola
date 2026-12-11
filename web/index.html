@@ -1,102 +1,79 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>disola: agent mandates that hold</title>
+<title>disola: mandates for AI agents that move money</title>
+<meta name="description" content="Declarative intents, enforced mandates, and an audit trail for AI agents that move money. Supabase + Arc + Monad testnets.">
 <style>
-:root{--bg:#0e1116;--fg:#e6e8eb;--mut:#8b949e;--ok:#3fb950;--bad:#f85149;--card:#161b22;--line:#30363d;--acc:#58a6ff}
-*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;background:var(--bg);color:var(--fg)}
-main{max-width:1100px;margin:0 auto;padding:24px}
-h1{font-size:28px;margin:0}h2{font-size:15px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:0 0 10px}
-.lede{font-size:18px;color:var(--mut);margin:6px 0 18px}
-.banner{border:1px solid #9e6a03;background:#2d2000;color:#e3b341;padding:8px 12px;border-radius:6px;font-size:13px;margin-bottom:18px}
-.grid{display:grid;grid-template-columns:1fr 1.4fr;gap:16px}@media(max-width:800px){.grid{grid-template-columns:1fr}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px}
-dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:0}dt{color:var(--mut)}dd{margin:0}
-button{display:block;width:100%;text-align:left;margin:6px 0;padding:10px 12px;border-radius:6px;border:1px solid var(--line);background:#21262d;color:var(--fg);font:inherit;cursor:pointer}
-button:hover{border-color:var(--acc)}button.evil{border-color:#6e2a2a;background:#2a1414}button.admin{background:#13233a}
-#result{min-height:56px;margin-top:10px;padding:10px;border-radius:6px;background:#0b0e13;font-family:ui-monospace,monospace;font-size:13px;white-space:pre-wrap}
-.ok{color:var(--ok)}.bad{color:var(--bad)}
-table{width:100%;border-collapse:collapse;font-size:13px}td,th{padding:6px 4px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}th{color:var(--mut);font-weight:500}
-code,.mono{font-family:ui-monospace,monospace;font-size:12px}a{color:var(--acc)}
-.tag{display:inline-block;padding:1px 6px;border-radius:10px;font-size:12px}.tag.ok{background:#12361f}.tag.bad{background:#3d1416}
-</style></head><body><main>
-<h1>disola</h1>
-<p class="lede">Your AI agent has a mandate. It can't spend outside it, even when it's compromised.</p>
-<div class="banner">Testnet demo built in 90 minutes for Supabase Builder Day. Supabase-path settlement is <b>stubbed</b> (no funds move). The onchain transactions below are real testnet transactions that a script sent, not this page. Demo keys are public on purpose.</div>
-<div class="grid">
- <section class="card">
-  <h2>Mandate (agent "AP agent")</h2>
-  <dl id="mandate"><dt>loading…</dt><dd></dd></dl>
-  <h2 style="margin-top:16px">Try it as the agent</h2>
-  <button data-a="ok">Pay Globex 400 USDC on Arc</button>
-  <button data-a="pertx">Pay Globex 1,500 USDC (over per-tx limit)</button>
-  <button data-a="lei">Pay an unknown LEI</button>
-  <button data-a="unapproved">Pay Initech (LEI known, not approved)</button>
-  <button data-a="asset">Pay in EURC (asset not allowed)</button>
-  <button class="evil" data-a="drain">Compromised agent: drain 10,000 USDC to attacker on Ethereum</button>
-  <h2 style="margin-top:16px">As the principal</h2>
-  <button class="admin" data-a="revoke">Revoke the agent's mandate</button>
-  <button class="admin" data-a="reset">Re-issue mandate (reset demo)</button>
-  <div id="result">Press a button.</div>
- </section>
- <section class="card">
-  <h2>Audit log (Supabase, append-only, hash-chained)</h2>
-  <table><thead><tr><th>#</th><th>event</th><th>detail</th><th>hash</th></tr></thead><tbody id="audit"></tbody></table>
- </section>
-</div>
-<section class="card" style="margin-top:16px">
- <h2>The same rules, enforced onchain</h2>
- <p style="margin:0 0 8px;color:var(--mut)"><span class="mono">MandateVault.sol</span> holds the principal's funds. The agent key can call <span class="mono">pay()</span>, but the contract reverts on any breach of the mandate.</p>
- <div id="onchain"></div>
-</section>
-<p style="color:var(--mut);font-size:13px;margin-top:18px">How it works: the agent never writes tables. RLS is on everywhere with no policies, and the only way in is <span class="mono">submit_intent()</span>, a <span class="mono">SECURITY DEFINER</span> Postgres function. It checks limits, counterparties by LEI, assets, chains, expiry and revocation, then writes the result to an audit log that refuses UPDATE and DELETE. <a href="https://github.com/alexwykoff/disola">Source</a></p>
-</main>
-<script src="config.js"></script>
-<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.120.0/dist/umd/supabase.js"></script>
-<script type="module">
-const { createClient } = window.supabase;
-const ONCHAIN = {"arc-testnet": {"vault": "0xfd30ccf33cdee023cbd11caa71353c5152d93602", "vaultUrl": "https://explorer.testnet.arc.io/address/0xfd30ccf33cdee023cbd11caa71353c5152d93602", "txs": [{"label": "agent pays Globex 0.5: within mandate", "hash": "0x2601f015b18424bcc0a4513ac9d9944726d65e1e20d9826dec817b624e08287d", "status": "success", "url": "https://explorer.testnet.arc.io/tx/0x2601f015b18424bcc0a4513ac9d9944726d65e1e20d9826dec817b624e08287d"}, {"label": "agent pays Globex 1.5: over per-tx limit, reverts (OverPerTx)", "hash": "0x7f993bdd09f55a03a51cb7df141c9efe6adf8f195fe8f4d7a89a8b497f284f13", "status": "reverted", "url": "https://explorer.testnet.arc.io/tx/0x7f993bdd09f55a03a51cb7df141c9efe6adf8f195fe8f4d7a89a8b497f284f13"}, {"label": "compromised agent pays attacker: payee not approved, reverts", "hash": "0x78b5edce649995b3c66e4962cd0f753edb6471ac0e47cb267d67185e8d6b5c40", "status": "reverted", "url": "https://explorer.testnet.arc.io/tx/0x78b5edce649995b3c66e4962cd0f753edb6471ac0e47cb267d67185e8d6b5c40"}]}, "monad-testnet": {"vault": "0xfd30ccf33cdee023cbd11caa71353c5152d93602", "vaultUrl": "https://testnet.monadvision.com/address/0xfd30ccf33cdee023cbd11caa71353c5152d93602", "txs": [{"label": "agent pays Globex 0.5: within mandate", "hash": "0xee53302c83cd15521b6c19960d6b850339b8ae1e3583289375e164b4d449466d", "status": "success", "url": "https://testnet.monadvision.com/tx/0xee53302c83cd15521b6c19960d6b850339b8ae1e3583289375e164b4d449466d"}, {"label": "agent pays Globex 1.5: over per-tx limit, reverts (OverPerTx)", "hash": "0x7acf7c7d2d5da32f0327b4a30fccb6f3fffd9673121082f41d1dd5aad8746ff6", "status": "reverted", "url": "https://testnet.monadvision.com/tx/0x7acf7c7d2d5da32f0327b4a30fccb6f3fffd9673121082f41d1dd5aad8746ff6"}, {"label": "compromised agent pays attacker: payee not approved, reverts", "hash": "0xabcc347405be3d68a36a5a8a99c2b203a5f6807ab9d3e1049ae8fc2ea573cd2b", "status": "reverted", "url": "https://testnet.monadvision.com/tx/0xabcc347405be3d68a36a5a8a99c2b203a5f6807ab9d3e1049ae8fc2ea573cd2b"}]}};
-const sb = createClient(window.DISOLA.url, window.DISOLA.anonKey);
-const AGENT='demo-agent-key', ADMIN='demo-admin-key', AGENT_ID='00000000-0000-0000-0000-0000000000b1';
-const GLOBEX='5493001KJTIIGC8Y1R12', INITECH='529900T8BM49AURSDO55';
-const inv=()=>'0x'+[...crypto.getRandomValues(new Uint8Array(32))].map(b=>b.toString(16).padStart(2,'0')).join('');
-const dl=()=>new Date(Date.now()+3600e3).toISOString();
-const A={
- ok:['arc-testnet','USDC',400,GLOBEX], pertx:['arc-testnet','USDC',1500,GLOBEX], lei:['arc-testnet','USDC',50,'HWUPKR0MPOU8FGXBT394'],
- unapproved:['arc-testnet','USDC',50,INITECH], asset:['arc-testnet','EURC',50,GLOBEX], drain:['ethereum','USDC',10000,'ATTACKER00000000XX00'],
-};
-const out=document.getElementById('result');
-const esc=s=>String(s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
-async function act(a){
- out.textContent='…';
- let r;
- if(a==='revoke') r=await sb.rpc('revoke_mandate',{p_admin_key:ADMIN,p_agent_id:AGENT_ID});
- else if(a==='reset') r=await sb.rpc('reset_demo',{p_admin_key:ADMIN});
- else { const [chain,asset,amount,lei]=A[a];
-   r=await sb.rpc('submit_intent',{p_agent_key:AGENT,p_payee_lei:lei,p_chain:chain,p_asset:asset,p_amount:amount,p_deadline:dl(),p_invoice_hash:inv()}); }
- if(r.error){out.innerHTML=`<span class="bad">error: ${esc(r.error.message)}</span>`;return refresh();}
- const d=r.data;
- out.innerHTML = d.status==='accepted' ? `<span class="ok">ACCEPTED</span>  intent ${esc(d.intent_hash.slice(0,16))}…  settlement: ${esc(d.settlement)}`
-   : d.status==='rejected' ? `<span class="bad">REJECTED by mandate v${esc(d.mandate_version)}</span>  ${esc(d.reasons.join(', '))}`
-   : esc(JSON.stringify(d));
- refresh();
-}
-document.querySelectorAll('button[data-a]').forEach(b=>b.onclick=()=>act(b.dataset.a));
-async function refresh(){
- const {data,error}=await sb.rpc('agent_view',{p_agent_key:AGENT});
- if(error){document.getElementById('mandate').innerHTML=`<dt class="bad">${esc(error.message)}</dt><dd></dd>`;return;}
- const m=data.mandate;
- document.getElementById('mandate').innerHTML=[
-  ['version',m.version+(m.revoked_at?' <span class="tag bad">REVOKED</span>':' <span class="tag ok">active</span>')],
-  ['per tx',Number(m.per_tx_limit).toLocaleString()+' USDC'],['per day',Number(m.period_limit).toLocaleString()+' USDC'],
-  ['assets',m.allowed_assets.join(', ')],['chains',m.allowed_chains.join(', ')],
-  ['payees',data.counterparties.map(c=>`${esc(c.name)} <span class="mono">${esc(c.lei)}</span> ${esc(c.chain)} ${c.approved?'':'<span class="tag bad">not approved</span>'}`).join('<br>')],
-  ['expires',new Date(m.expires_at).toLocaleDateString()]].map(([k,v])=>`<dt>${k}</dt><dd>${v}</dd>`).join('');
- document.getElementById('audit').innerHTML=data.audit.map(a=>{
-  const det=a.detail, rej=a.event==='intent_rejected', acc=a.event==='intent_accepted';
-  const s=acc||rej?`${esc(det.amount)} ${esc(det.asset)} → ${esc(det.payee_lei)} on ${esc(det.chain)}${rej?'<br><span class="bad">'+esc((det.reasons||[]).join(', '))+'</span>':''}`:esc(JSON.stringify(det));
-  return `<tr><td>${a.id}</td><td><span class="tag ${rej||a.event==='mandate_revoked'?'bad':'ok'}">${esc(a.event)}</span></td><td>${s}</td><td class="mono" title="prev ${esc(a.prev_hash)}">${esc(a.hash.slice(0,10))}…</td></tr>`}).join('');
-}
-document.getElementById('onchain').innerHTML=Object.entries(ONCHAIN).map(([chain,v])=>`<p style="margin:10px 0 4px"><b>${chain}</b>: vault <a class="mono" href="${v.vaultUrl}" target="_blank" rel="noopener">${v.vault}</a></p>`+
- v.txs.map(t=>`<div>${t.status==='success'?'<span class="tag ok">success</span>':'<span class="tag bad">reverted</span>'} <a href="${t.url}" target="_blank" rel="noopener">${esc(t.label)}</a></div>`).join('')).join('');
-refresh();
-</script></body></html>
+:root{--bg:#07090d;--fg:#eef0f3;--mut:#9aa4b2;--line:#222a35;--card:#0f141b;--acc:#f5b041;--ok:#3fb950;--bad:#f85149}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
+a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+nav{position:sticky;top:0;z-index:5;background:rgba(7,9,13,.8);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}nav b{letter-spacing:.04em}nav a{margin-left:20px;color:var(--mut);text-decoration:none;font-size:14px}nav a:hover{color:var(--fg)}
+.hero{position:relative;min-height:86vh;display:flex;align-items:flex-end;background:#000 url(hero.jpg) center/cover no-repeat;background-image:url(hero.jpg),url(https://cdn.jsdelivr.net/gh/alexwykoff/disola@main/web/hero.jpg)}
+.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,9,13,.25) 0%,rgba(7,9,13,.55) 45%,var(--bg) 100%)}
+.hero .wrap{position:relative;padding-bottom:72px}
+.kicker{color:var(--acc);text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:600}
+h1{font-size:clamp(34px,6vw,64px);line-height:1.05;margin:12px 0 16px;max-width:900px}
+.sub{font-size:clamp(17px,2.2vw,21px);color:#d4d9e0;max-width:720px;margin:0 0 28px}
+.cta a{display:inline-block;margin:0 10px 10px 0;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:600}
+.cta .p{background:var(--acc);color:#111}.cta .s{border:1px solid #4a5361;background:rgba(15,20,27,.6)}
+section{padding:72px 0;border-top:1px solid var(--line)}h2{font-size:clamp(26px,3.4vw,38px);margin:0 0 12px}
+.lead{color:var(--mut);max-width:760px;margin:0 0 32px;font-size:18px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
+.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0;color:var(--mut)}
+blockquote{margin:0 0 28px;padding:18px 22px;border-left:3px solid var(--acc);background:var(--card);font-size:20px;border-radius:0 10px 10px 0}
+blockquote cite{display:block;margin-top:8px;font-size:13px;color:var(--mut);font-style:normal}
+.src{font-size:12px;color:#6f7a88;margin-top:10px}
+.status{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:10px;margin-bottom:10px}
+.yes{background:#12361f;color:var(--ok)}.no{background:#3d2a0a;color:var(--acc)}
+.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;counter-reset:s}
+.flow div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:15px}
+.flow div:before{counter-increment:s;content:counter(s);display:inline-block;width:22px;height:22px;border-radius:50%;background:var(--acc);color:#111;text-align:center;font-weight:700;font-size:13px;line-height:22px;margin-right:8px}
+ul.tight{margin:0;padding-left:18px;color:var(--mut)}ul.tight li{margin:6px 0}
+footer{padding:40px 0;color:#6f7a88;font-size:14px;border-top:1px solid var(--line)}
+code{font-family:ui-monospace,monospace;font-size:.9em;background:#141b24;padding:1px 5px;border-radius:4px}
+</style></head><body>
+<nav><div class="wrap"><b>disola</b><div><a href="#gap">The gap</a><a href="#approach">Approach</a><a href="#limits">Limits</a><a href="demo/">Demo</a><a href="dashboard/">Dashboard</a><a href="https://github.com/alexwykoff/disola">GitHub</a></div></div></nav>
+
+<header class="hero"><div class="wrap">
+ <div class="kicker">Mandates for AI agents that move money</div>
+ <h1>Your agent can be tricked. Its authority shouldn't be.</h1>
+ <p class="sub">disola turns what an agent wants to do into a typed intent. It checks the intent against a principal's mandate, and enforces that mandate where the money sits. Every accept and every refusal is written to an audit log nobody can edit.</p>
+ <div class="cta"><a class="p" href="demo/">Try to break the mandate</a><a class="s" href="dashboard/">Live dashboard</a><a class="s" href="https://github.com/alexwykoff/disola">Source</a></div>
+</div></header>
+
+<section id="gap"><div class="wrap">
+ <h2>The gap</h2>
+ <blockquote>"A prompt expresses intent; it does not enforce authority."<cite>J.P. Morgan Payments, Chief Data and Analytics Officer, 2026-09-29</cite></blockquote>
+ <p class="lead">Banks are starting to let agents touch tokenized money, but only in tests. The controls they describe are the same three: a machine-readable mandate, a policy check the agent cannot bypass, and an unalterable record of each decision.</p>
+ <div class="grid">
+  <div class="card"><h3>Pilots, not production</h3><p>HSBC tested agent micropayments on tokenized deposits on a testnet. J.P. Morgan ran Hyundai Card's agent under a signed mandate on Kinexys, in a simulated test with no live value moving.</p><div class="src">HSBC 2026-10-09 · J.P. Morgan 2026-11-18</div></div>
+  <div class="card"><h3>Losses inside valid authority</h3><p>Bankr's agent wallet lost about $155k–$174k when manipulated AI output was treated as an authorized order. No keys or contracts were compromised.</p><div class="src">Cointelegraph 2026-05-13</div></div>
+  <div class="card"><h3>Crude failures are common</h3><p>An agent sent about 52M tokens instead of about 52,000 after a state-loss bug. A per-transfer cap would have stopped it.</p><div class="src">Lobstar Wilde, 2026-02-22</div></div>
+ </div>
+ <p class="lead" style="margin-top:28px">Per-chain spending rules already exist in wallets and custodians. What doesn't clearly ship for on-chain money is <b>bounds plus a per-action, reviewable reason</b>, or <b>one mandate whose limits and revocation hold across chains</b>. That's the seam disola works on.</p>
+</div></section>
+
+<section id="approach"><div class="wrap">
+ <h2>Why intents, solvers and contracts</h2>
+ <p class="lead">Don't trust the agent's transaction. Make it state what it wants in a form a machine can check, let competitors fill it inside fixed bounds, and let the chain refuse anything outside them.</p>
+ <div class="grid">
+  <div class="card"><span class="status yes">In the demo</span><h3>Declarative intent</h3><p>The agent submits a typed intent: payee by LEI, amount, asset, chain, deadline, invoice hash. It never writes a raw transaction or touches a table. One Postgres function decides, and records why.</p></div>
+  <div class="card"><span class="status no">Design only</span><h3>Solvers</h3><p>Solvers compete to fill an intent at the best price, but only inside the signed bounds. They aren't built here. Swap venues (CoW, UniswapX, NEAR Intents) already bound their solvers this way, so the value is in the mandate, not the routing.</p></div>
+  <div class="card"><span class="status yes">In the demo</span><h3>Smart-contract enforcement</h3><p><code>MandateVault</code> on Arc and Monad testnets holds the funds. A compromised agent key calling <code>pay()</code> outside the mandate reverts on-chain. The explorer links are on the demo page.</p></div>
+ </div>
+ <h3 style="margin:40px 0 14px">One payment, end to end</h3>
+ <div class="flow"><div>Agent proposes a typed intent</div><div>Mandate check: limits, LEI, asset, chain, expiry, revocation</div><div>Accept or reject, with every reason</div><div>Hash-chained audit row</div><div>Contract enforces the same bounds on-chain</div></div>
+ <p class="src" style="margin-top:14px">Built on Supabase: RLS on every table with no policies, so clients get zero direct row access. The only entry points are <code>SECURITY DEFINER</code> RPCs. The audit log refuses UPDATE, DELETE and TRUNCATE.</p>
+</div></section>
+
+<section id="limits"><div class="wrap">
+ <h2>What a mandate can't do</h2>
+ <div class="grid">
+  <div class="card"><ul class="tight"><li>It can't make a counterparty honest. The loss left over inside a valid mandate is an underwriting problem, not a rules problem.</li><li>An agent's own explanation of why it acted is weak evidence. Provenance has to come from outside the agent.</li></ul></div>
+  <div class="card"><ul class="tight"><li>Revoking across chains needs one source of truth that every chain reads, or authority that expires by default.</li><li>This demo keeps the Supabase and contract mandates separately, so they can drift. Compiling one mandate into both is the next step.</li></ul></div>
+ </div>
+</div></section>
+
+<footer><div class="wrap">Built from scratch in 90 minutes at Supabase Builder Day Austin, 2026-12-10. Testnet only, not audited, no real funds. EIP-712 signing, cross-chain settlement, solvers and Cedar policies are designed but not built. · <a href="https://github.com/alexwykoff/disola">github.com/alexwykoff/disola</a></div></footer>
+</body></html>
