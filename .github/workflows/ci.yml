@@ -18,26 +18,48 @@ jobs:
       PGHOST: localhost
       PGUSER: postgres
       PGPASSWORD: postgres
+      MIN_COVERAGE: "70"
     steps:
       - uses: actions/checkout@v4
       - name: Supabase role stubs
         run: psql -v ON_ERROR_STOP=1 -c "create role anon nologin; create role authenticated nologin;"
-      - name: Apply migration and seed
-        run: psql -v ON_ERROR_STOP=1 -f supabase/migrations/20261211000000_mandate_enforcement.sql -f supabase/seed.sql
+      - name: Create test databases (migrations + seed)
+        run: |
+          for db in scenario sqlcov webcov; do
+            createdb $db
+            psql -d $db -v ON_ERROR_STOP=1 -q $(for f in supabase/migrations/*.sql; do echo -f $f; done) -f supabase/seed.sql
+          done
       - name: Scenario test
         run: |
-          psql -q -f supabase/tests/scenario.sql > out.txt 2>&1 || true
+          psql -d scenario -q -f supabase/tests/scenario.sql > out.txt 2>&1 || true
           cat out.txt
           for want in accepted over_per_tx_limit over_period_limit unknown_counterparty counterparty_not_approved asset_not_allowed chain_not_allowed mandate_revoked "unknown agent key" "permission denied for table intents" "permission denied for table audit_log" "permission denied for function _audit_append" "audit_log is append-only"; do
             grep -q "$want" out.txt || { echo "missing expected result: $want"; exit 1; }
           done
           grep -E '^\s+[0-9]+ \| t$' out.txt || { echo "audit hash chain check failed"; exit 1; }
+      - name: SQL coverage (outcomes + functions)
+        run: python3 tests/sql/coverage.py -d sqlcov
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Install web test deps
+        run: |
+          npm ci --no-audit --no-fund
+          npm i --no-save --no-audit --no-fund playwright
+          npx playwright install --with-deps chromium
+      - name: Web page coverage (Chromium, V8)
+        run: PGDATABASE=webcov node tests/web/coverage.mjs
   contract:
     runs-on: ubuntu-latest
+    env:
+      MIN_COVERAGE: "70"
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
-      - run: npm i --no-save solc@0.8.28
-      - name: Compile MandateVault
+      - run: npm ci --no-audit --no-fund
+      - name: Compile MandateVault (deploy artifact)
         run: node contracts/compile.js contracts/MandateVault.sol /tmp/MandateVault.json
+      - name: Contract tests with coverage
+        run: npx hardhat coverage
+      - name: Coverage gate
+        run: node tests/contracts/check-coverage.js
