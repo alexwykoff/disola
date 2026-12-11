@@ -177,42 +177,42 @@ begin
    for update;
 
   if not found then
-    v_reasons := v_reasons || 'no_mandate';
+    v_reasons := array_append(v_reasons, 'no_mandate');
   else
-    if v_m.revoked_at is not null then v_reasons := v_reasons || 'mandate_revoked'; end if;
-    if now() < v_m.valid_from     then v_reasons := v_reasons || 'mandate_not_yet_valid'; end if;
-    if now() >= v_m.expires_at    then v_reasons := v_reasons || 'mandate_expired'; end if;
-    if not (p_asset = any (v_m.allowed_assets)) then v_reasons := v_reasons || 'asset_not_allowed'; end if;
-    if not (p_chain = any (v_m.allowed_chains)) then v_reasons := v_reasons || 'chain_not_allowed'; end if;
+    if v_m.revoked_at is not null then v_reasons := array_append(v_reasons, 'mandate_revoked'); end if;
+    if now() < v_m.valid_from     then v_reasons := array_append(v_reasons, 'mandate_not_yet_valid'); end if;
+    if now() >= v_m.expires_at    then v_reasons := array_append(v_reasons, 'mandate_expired'); end if;
+    if not (p_asset = any (v_m.allowed_assets)) then v_reasons := array_append(v_reasons, 'asset_not_allowed'); end if;
+    if not (p_chain = any (v_m.allowed_chains)) then v_reasons := array_append(v_reasons, 'chain_not_allowed'); end if;
     if p_amount is null or p_amount <= 0 then
-      v_reasons := v_reasons || 'amount_not_positive';
+      v_reasons := array_append(v_reasons, 'amount_not_positive');
     elsif p_amount > v_m.per_tx_limit then
-      v_reasons := v_reasons || 'over_per_tx_limit';
+      v_reasons := array_append(v_reasons, 'over_per_tx_limit');
     end if;
     if p_deadline is null or p_deadline <= now() then
-      v_reasons := v_reasons || 'deadline_passed';
+      v_reasons := array_append(v_reasons, 'deadline_passed');
     elsif p_deadline > now() + make_interval(secs => v_m.max_deadline_seconds) then
-      v_reasons := v_reasons || 'deadline_too_far';
+      v_reasons := array_append(v_reasons, 'deadline_too_far');
     end if;
 
     select coalesce(sum(amount), 0) into v_spent from public.intents
-     where agent_id = v_agent.id and status = 'accepted'
+     where mandate_id = v_m.id and status = 'accepted'
        and created_at > now() - make_interval(secs => v_m.period_seconds);
     if p_amount > 0 and v_spent + p_amount > v_m.period_limit then
-      v_reasons := v_reasons || 'over_period_limit';
+      v_reasons := array_append(v_reasons, 'over_period_limit');
     end if;
   end if;
 
   select * into v_cp from public.counterparties
    where org_id = v_agent.org_id and lei = p_payee_lei and chain = p_chain;
   if not found then
-    v_reasons := v_reasons || 'unknown_counterparty';
+    v_reasons := array_append(v_reasons, 'unknown_counterparty');
   elsif not v_cp.approved then
-    v_reasons := v_reasons || 'counterparty_not_approved';
+    v_reasons := array_append(v_reasons, 'counterparty_not_approved');
   end if;
 
   if coalesce(p_invoice_hash, '') !~ '^0x[0-9a-f]{64}$' then
-    v_reasons := v_reasons || 'bad_invoice_hash';
+    v_reasons := array_append(v_reasons, 'bad_invoice_hash');
   end if;
 
   v_status := case when cardinality(v_reasons) = 0 then 'accepted' else 'rejected' end;
@@ -303,3 +303,42 @@ revoke execute on function public.agent_view(text) from public;
 grant  execute on function public.submit_intent(text, text, text, text, numeric, timestamptz, text) to anon, authenticated;
 grant  execute on function public.revoke_mandate(text, uuid) to anon, authenticated;
 grant  execute on function public.agent_view(text) to anon, authenticated;
+
+-- ---------------------------------------------------------------- demo reset
+-- The demo keys are public, so anyone can revoke. reset_demo issues a fresh
+-- mandate version (same terms, not revoked). Nothing is deleted: intents and
+-- the audit log keep full history. Period spend is counted per mandate
+-- version (see submit_intent), so a new version starts a fresh period.
+-- That is a demo simplification: in production a re-issued mandate should
+-- not reset spend.
+create function public.reset_demo(p_admin_key text)
+returns jsonb
+language plpgsql security definer set search_path = ''
+as $$
+declare
+  v_org public.orgs%rowtype;
+  v_m   public.mandates%rowtype;
+  v_new public.mandates%rowtype;
+begin
+  select * into v_org from public.orgs
+   where admin_key_hash = sha256(convert_to(coalesce(p_admin_key, ''), 'UTF8'));
+  if not found then raise exception 'unknown admin key' using errcode = '28000'; end if;
+
+  for v_m in
+    select distinct on (agent_id) * from public.mandates
+     where org_id = v_org.id order by agent_id, version desc
+  loop
+    insert into public.mandates (org_id, agent_id, version, per_tx_limit, period_limit,
+      period_seconds, allowed_assets, allowed_chains, max_deadline_seconds, expires_at)
+    values (v_m.org_id, v_m.agent_id, v_m.version + 1, v_m.per_tx_limit, v_m.period_limit,
+      v_m.period_seconds, v_m.allowed_assets, v_m.allowed_chains, v_m.max_deadline_seconds,
+      greatest(v_m.expires_at, now() + interval '30 days'))
+    returning * into v_new;
+    perform public._audit_append(v_org.id, v_m.agent_id, v_new.id, null, 'mandate_reissued',
+      jsonb_build_object('version', v_new.version, 'reason', 'demo_reset'));
+  end loop;
+  return jsonb_build_object('reset', true);
+end $$;
+
+revoke execute on function public.reset_demo(text) from public;
+grant  execute on function public.reset_demo(text) to anon, authenticated;
