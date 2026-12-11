@@ -3,3 +3,6 @@ node_modules/
 .hh-artifacts/
 coverage/
 coverage.json
+
+# UK legislation texts are fetch-on-demand (GitHub push protection false positive)
+regulations/uk/*.xml

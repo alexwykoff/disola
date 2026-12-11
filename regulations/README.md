@@ -55,7 +55,7 @@ The repo is **public**, so only texts whose reuse terms were checked are committ
 Attribution: Hong Kong texts © HKSAR Government, from DATA.GOV.HK. UK texts contain public sector information licensed under the Open Government Licence v3.0. EU texts © European Union, https://eur-lex.europa.eu.
 
 ## What is not here, and why
-- **UK texts (6 items) are fetched but not committed yet.** GitHub push protection flagged them as containing Mailgun API keys. They don't: legislation.gov.uk names each amendment record `key-` plus 32 hex characters, which matches Mailgun's key pattern. Run `python3 scripts/fetch_regulations.py --jur UK` to get them locally. They can be committed once the repo owner allows these false positives in GitHub.
+- **UK texts (6 items) are fetch-on-demand by decision.** GitHub push protection flags them as Mailgun API keys. They aren't: legislation.gov.uk names each amendment record `key-` plus 32 hex characters (2,554 such ids across the six files), which matches Mailgun's pattern. Run `python3 scripts/fetch_regulations.py --jur UK` to get them locally; `regulations/uk/*.xml` is gitignored. `lock.json` holds the sha256 of the copies retrieved on 2026-12-11.
 - **Singapore Payment Services Act 2019.** Singapore Statutes Online returned HTTP 403 at 03:17 SGT, outside the 05:00 to 07:00 SGT window its terms allow for automated extraction. The fetcher refuses to run outside that window. Retry inside it.
 - **MAS notices and guidelines (PSN02, stablecoin framework, E-Payments User Protection Guidelines, TRM).** `www.mas.gov.sg` served a maintenance page at 19:20 and again at 20:10 UTC on 2026-12-11, and MAS's reuse terms were not checked.
 - **FATF Recommendations.** The PDF returned HTTP 403, and reuse terms were not checked.
