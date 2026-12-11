@@ -1,0 +1,77 @@
+{
+  "arc-testnet": {
+    "chainId": 5042002,
+    "vault": "0xfd30ccf33cdee023cbd11caa71353c5152d93602",
+    "vaultUrl": "https://explorer.testnet.arc.io/address/0xfd30ccf33cdee023cbd11caa71353c5152d93602",
+    "principal": "0x713efFBC2F1F82ffdC27Ef1331C0f38E22704C8b",
+    "agent": "0xC04d6aE5395ffF8c3Ef8C20c146Ad4c65F005490",
+    "payee": "0x353439333030314b4a5449494743385931523132",
+    "txs": [
+      {
+        "label": "deploy (principal funds vault 2.5)",
+        "hash": "0xa0257f293caa661408a88a40da9c2d5382b45a6d7833a7cd9ceb7cbe089a0dbf",
+        "status": "success",
+        "url": "https://explorer.testnet.arc.io/tx/0xa0257f293caa661408a88a40da9c2d5382b45a6d7833a7cd9ceb7cbe089a0dbf"
+      },
+      {
+        "label": "principal approves payee Globex (LEI 5493001KJTIIGC8Y1R12)",
+        "hash": "0xfef2430891464002d58d3b6b98761a5664b8f51cd9aedb7dd2cddb8a0aef9401",
+        "status": "success",
+        "url": "https://explorer.testnet.arc.io/tx/0xfef2430891464002d58d3b6b98761a5664b8f51cd9aedb7dd2cddb8a0aef9401"
+      },
+      {
+        "label": "principal funds agent gas",
+        "hash": "0x782177047cecdb8aac66367a4314891b4ed19ba23cce07d26a6918b57f087bcf",
+        "status": "success",
+        "url": "https://explorer.testnet.arc.io/tx/0x782177047cecdb8aac66367a4314891b4ed19ba23cce07d26a6918b57f087bcf"
+      },
+      {
+        "label": "agent pays Globex 0.5: within mandate",
+        "hash": "0x2601f015b18424bcc0a4513ac9d9944726d65e1e20d9826dec817b624e08287d",
+        "status": "success",
+        "url": "https://explorer.testnet.arc.io/tx/0x2601f015b18424bcc0a4513ac9d9944726d65e1e20d9826dec817b624e08287d"
+      },
+      {
+        "label": "agent pays Globex 1.5: over per-tx limit, reverts (OverPerTx)",
+        "hash": "0x7f993bdd09f55a03a51cb7df141c9efe6adf8f195fe8f4d7a89a8b497f284f13",
+        "status": "reverted",
+        "url": "https://explorer.testnet.arc.io/tx/0x7f993bdd09f55a03a51cb7df141c9efe6adf8f195fe8f4d7a89a8b497f284f13"
+      },
+      {
+        "label": "compromised agent pays attacker: payee not approved, reverts",
+        "hash": "0x78b5edce649995b3c66e4962cd0f753edb6471ac0e47cb267d67185e8d6b5c40",
+        "status": "reverted",
+        "url": "https://explorer.testnet.arc.io/tx/0x78b5edce649995b3c66e4962cd0f753edb6471ac0e47cb267d67185e8d6b5c40"
+      }
+    ]
+  },
+  "monad-testnet": {
+    "chainId": 10143,
+    "vault": "0xfd30ccf33cdee023cbd11caa71353c5152d93602",
+    "vaultUrl": "https://testnet.monadvision.com/address/0xfd30ccf33cdee023cbd11caa71353c5152d93602",
+    "principal": "0x713efFBC2F1F82ffdC27Ef1331C0f38E22704C8b",
+    "agent": "0xC04d6aE5395ffF8c3Ef8C20c146Ad4c65F005490",
+    "payee": "0x353439333030314b4a5449494743385931523132",
+    "txs": [
+      {
+        "label": "agent pays Globex 0.5: within mandate",
+        "hash": "0xee53302c83cd15521b6c19960d6b850339b8ae1e3583289375e164b4d449466d",
+        "status": "success",
+        "url": "https://testnet.monadvision.com/tx/0xee53302c83cd15521b6c19960d6b850339b8ae1e3583289375e164b4d449466d"
+      },
+      {
+        "label": "agent pays Globex 1.5: over per-tx limit, reverts (OverPerTx)",
+        "hash": "0x7acf7c7d2d5da32f0327b4a30fccb6f3fffd9673121082f41d1dd5aad8746ff6",
+        "status": "reverted",
+        "url": "https://testnet.monadvision.com/tx/0x7acf7c7d2d5da32f0327b4a30fccb6f3fffd9673121082f41d1dd5aad8746ff6"
+      },
+      {
+        "label": "compromised agent pays attacker: payee not approved, reverts",
+        "hash": "0xabcc347405be3d68a36a5a8a99c2b203a5f6807ab9d3e1049ae8fc2ea573cd2b",
+        "status": "reverted",
+        "url": "https://testnet.monadvision.com/tx/0xabcc347405be3d68a36a5a8a99c2b203a5f6807ab9d3e1049ae8fc2ea573cd2b"
+      }
+    ],
+    "note": "Deploy/approve/fund tx hashes from the first run were not recorded (script crashed on an RPC simulation error after those txs landed). A second deploy attempt at 0x24749ef7627c34a2c0b8bb0272269d42b9fedf8c reverted and is unused."
+  }
+}
