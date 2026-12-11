@@ -1,0 +1,43 @@
+name: ci
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  sql:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_PASSWORD: postgres
+        ports: ["5432:5432"]
+        options: >-
+          --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    env:
+      PGHOST: localhost
+      PGUSER: postgres
+      PGPASSWORD: postgres
+    steps:
+      - uses: actions/checkout@v4
+      - name: Supabase role stubs
+        run: psql -v ON_ERROR_STOP=1 -c "create role anon nologin; create role authenticated nologin;"
+      - name: Apply migration and seed
+        run: psql -v ON_ERROR_STOP=1 -f supabase/migrations/20261211000000_mandate_enforcement.sql -f supabase/seed.sql
+      - name: Scenario test
+        run: |
+          psql -q -f supabase/tests/scenario.sql > out.txt 2>&1 || true
+          cat out.txt
+          for want in accepted over_per_tx_limit over_period_limit unknown_counterparty counterparty_not_approved asset_not_allowed chain_not_allowed mandate_revoked "unknown agent key" "permission denied for table intents" "permission denied for table audit_log" "permission denied for function _audit_append" "audit_log is append-only"; do
+            grep -q "$want" out.txt || { echo "missing expected result: $want"; exit 1; }
+          done
+          grep -E '^\s+[0-9]+ \| t$' out.txt || { echo "audit hash chain check failed"; exit 1; }
+  contract:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm i --no-save solc@0.8.28
+      - name: Compile MandateVault
+        run: node contracts/compile.js contracts/MandateVault.sol /tmp/MandateVault.json
