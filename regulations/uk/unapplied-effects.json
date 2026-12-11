@@ -1,0 +1,332 @@
+{
+ "source": "legislation.gov.uk CLML metadata (ukm:UnappliedEffects) in the files fetched by fetch_regulations.py",
+ "generated_at": "2026-12-11T21:01:05+00:00",
+ "meaning": "Each row is an amendment legislation.gov.uk has logged against the text but not yet worked into it. Until applied, the revised text may be wrong for the affected provision.",
+ "texts": {
+  "uk-crypto-regs-2026": {
+   "count": 0,
+   "by_affecting_act": {},
+   "effects": []
+  },
+  "uk-emrs-2011": {
+   "count": 4,
+   "by_affecting_act": {
+    "Sanctions and Anti-Money Laundering Act 2018": 1,
+    "Financial Services and Markets Act 2023": 1,
+    "The Financial Services and Markets Act 2000 (Amendment) (EU Exit) Regulations 2019": 1,
+    "Financial Services Act 2021": 1
+   },
+   "effects": [
+    {
+     "type": "words revoked",
+     "affected_provisions": "reg. 13(8)(d)",
+     "affecting": "Sanctions and Anti-Money Laundering Act 2018",
+     "affecting_uri": "http://www.legislation.gov.uk/id/ukpga/2018/13",
+     "affecting_provisions": "Sch. 3 para. 9",
+     "requires_applied": "true",
+     "logged": "2023-09-06"
+    },
+    {
+     "type": "revoked",
+     "affected_provisions": "Regulations",
+     "affecting": "Financial Services and Markets Act 2023",
+     "affecting_uri": "http://www.legislation.gov.uk/id/ukpga/2023/29",
+     "affecting_provisions": "Sch. 1 Pt. 2",
+     "requires_applied": "true",
+     "logged": "2026-12-04"
+    },
+    {
+     "type": "omitted",
+     "affected_provisions": "Sch. 2A para. 1(13)",
+     "affecting": "The Financial Services and Markets Act 2000 (Amendment) (EU Exit) Regulations 2019",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2019/632",
+     "affecting_provisions": "reg. 195",
+     "requires_applied": "false",
+     "logged": "2023-09-06"
+    },
+    {
+     "type": "power to amend conferred",
+     "affected_provisions": "Regulations",
+     "affecting": "Financial Services Act 2021",
+     "affecting_uri": "http://www.legislation.gov.uk/id/ukpga/2021/22",
+     "affecting_provisions": "s. 23",
+     "requires_applied": "true",
+     "logged": "2023-09-06"
+    }
+   ]
+  },
+  "uk-fsma-2023": {
+   "count": 19,
+   "by_affecting_act": {
+    "The Financial Services and Markets Act 2023 (Commencement No. 11 and Saving Provisions) Regulations 2025": 7,
+    "The Financial Services and Markets Act 2023 (Commencement No. 15 and Saving and Transitional Provisions) Regulations 2026": 4,
+    "The Financial Services and Markets Act 2023 (Commencement No. 12 and Saving Provisions) Regulations 2026": 4,
+    "The Financial Services and Markets Act 2023 (Commencement No. 13) Regulations 2026": 2,
+    "The Financial Services and Markets Act 2023 (Commencement No. 16) Regulations 2026": 2
+   },
+   "effects": [
+    {
+     "type": "coming into force",
+     "affected_provisions": "s. 1(1)",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 11 and Saving Provisions) Regulations 2025",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2025/1078",
+     "affecting_provisions": "reg. 9(a)",
+     "requires_applied": "true",
+     "logged": "2026-01-29"
+    },
+    {
+     "type": "coming into force",
+     "affected_provisions": "Sch. 1 Pt. 1",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 11 and Saving Provisions) Regulations 2025",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2025/1078",
+     "affecting_provisions": "reg. 9(b)",
+     "requires_applied": "true",
+     "logged": "2026-01-29"
+    },
+    {
+     "type": "coming into force",
+     "affected_provisions": "Sch. 1 Pt. 3",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 11 and Saving Provisions) Regulations 2025",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2025/1078",
+     "affecting_provisions": "reg. 9(c)",
+     "requires_applied": "true",
+     "logged": "2026-01-29"
+    },
+    {
+     "type": "coming into force",
+     "affected_provisions": "Sch. 1 Pt. 5",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 11 and Saving Provisions) Regulations 2025",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2025/1078",
+     "affecting_provisions": "reg. 9(d)(i)",
+     "requires_applied": "true",
+     "logged": "2026-01-29"
+    },
+    {
+     "type": "coming into force",
+     "affected_provisions": "Sch. 1 Pt. 5",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 11 and Saving Provisions) Regulations 2025",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2025/1078",
+     "affecting_provisions": "reg. 9(d)(ii)",
+     "requires_applied": "true",
+     "logged": "2026-01-29"
+    },
+    {
+     "type": "coming into force",
+     "affected_provisions": "s. 1(1)",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 11 and Saving Provisions) Regulations 2025",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2025/1078",
+     "affecting_provisions": "reg. 10(a)",
+     "requires_applied": "true",
+     "logged": "2026-01-29"
+    },
+    {
+     "type": "coming into force",
+     "affected_provisions": "Sch. 1 Pt. 5",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 11 and Saving Provisions) Regulations 2025",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2025/1078",
+     "affecting_provisions": "reg. 10(b)",
+     "requires_applied": "true",
+     "logged": "2026-01-29"
+    },
+    {
+     "type": "coming into force",
+     "affected_provisions": "s. 1(1)",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 13) Regulations 2026",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2026/174",
+     "affecting_provisions": "reg. 2(a)",
+     "requires_applied": "true",
+     "logged": ""
+    },
+    {
+     "type": "coming into force",
+     "affected_provisions": "Sch. 1 Pt. 1",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 13) Regulations 2026",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2026/174",
+     "affecting_provisions": "reg. 2(b)",
+     "requires_applied": "true",
+     "logged": ""
+    },
+    {
+     "type": "coming into force",
+     "affected_provisions": "s. 1(1)",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 15 and Saving and Transitional Provisions) Regulations 2026",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2026/682",
+     "affecting_provisions": "reg. 2(a)",
+     "requires_applied": "true",
+     "logged": ""
+    },
+    {
+     "type": "coming into force",
+     "affected_provisions": "Sch. 1 Pt. 1",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 15 and Saving and Transitional Provisions) Regulations 2026",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2026/682",
+     "affecting_provisions": "reg. 2(b)",
+     "requires_applied": "true",
+     "logged": ""
+    },
+    {
+     "type": "coming into force",
+     "affected_provisions": "Sch. 1 Pt. 2",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 15 and Saving and Transitional Provisions) Regulations 2026",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2026/682",
+     "affecting_provisions": "reg. 2(c)",
+     "requires_applied": "true",
+     "logged": ""
+    },
+    {
+     "type": "coming into force",
+     "affected_provisions": "Sch. 1 Pt. 3",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 15 and Saving and Transitional Provisions) Regulations 2026",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2026/682",
+     "affecting_provisions": "reg. 2(d)",
+     "requires_applied": "true",
+     "logged": ""
+    },
+    {
+     "type": "coming into force",
+     "affected_provisions": "s. 1(1)",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 12 and Saving Provisions) Regulations 2026",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2026/45",
+     "affecting_provisions": "reg. 3(a)",
+     "requires_applied": "true",
+     "logged": "2026-09-10"
+    },
+    {
+     "type": "coming into force",
+     "affected_provisions": "Sch. 1 Pt. 1",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 12 and Saving Provisions) Regulations 2026",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2026/45",
+     "affecting_provisions": "reg. 3(b) Sch. Pt. 1",
+     "requires_applied": "true",
+     "logged": "2026-09-10"
+    },
+    {
+     "type": "coming into force",
+     "affected_provisions": "Sch. 1 Pt. 2",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 12 and Saving Provisions) Regulations 2026",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2026/45",
+     "affecting_provisions": "reg. 3(c)",
+     "requires_applied": "true",
+     "logged": "2026-09-10"
+    },
+    {
+     "type": "coming into force",
+     "affected_provisions": "Sch. 1 Pt. 3",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 12 and Saving Provisions) Regulations 2026",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2026/45",
+     "affecting_provisions": "reg. 3(d) Sch. Pt. 2",
+     "requires_applied": "true",
+     "logged": "2026-09-10"
+    },
+    {
+     "type": "coming into force",
+     "affected_provisions": "s. 1(1)",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 16) Regulations 2026",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2026/1266",
+     "affecting_provisions": "reg. 2(a)",
+     "requires_applied": "true",
+     "logged": ""
+    },
+    {
+     "type": "coming into force",
+     "affected_provisions": "Sch. 1 Pt. 2",
+     "affecting": "The Financial Services and Markets Act 2023 (Commencement No. 16) Regulations 2026",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2026/1266",
+     "affecting_provisions": "reg. 2(b)",
+     "requires_applied": "true",
+     "logged": ""
+    }
+   ]
+  },
+  "uk-mlrs-2017": {
+   "count": 3,
+   "by_affecting_act": {
+    "The Money Laundering and Terrorist Financing (Amendment) Regulations 2026": 2,
+    "The Money Laundering and Transfer of Funds (Information) (Amendment) (EU Exit) Regulations 2019": 1
+   },
+   "effects": [
+    {
+     "type": "words inserted",
+     "affected_provisions": "reg. 3(1)",
+     "affecting": "The Money Laundering and Transfer of Funds (Information) (Amendment) (EU Exit) Regulations 2019",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2019/253",
+     "affecting_provisions": "reg. 3(b)",
+     "requires_applied": "false",
+     "logged": "2021-11-09"
+    },
+    {
+     "type": "inserted",
+     "affected_provisions": "reg. 34A",
+     "affecting": "The Money Laundering and Terrorist Financing (Amendment) Regulations 2026",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2026/621",
+     "affecting_provisions": "reg. 20",
+     "requires_applied": "true",
+     "logged": ""
+    },
+    {
+     "type": "inserted",
+     "affected_provisions": "Sch. 6 para. 7(ga)",
+     "affecting": "The Money Laundering and Terrorist Financing (Amendment) Regulations 2026",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2026/621",
+     "affecting_provisions": "reg. 36(b)",
+     "requires_applied": "true",
+     "logged": ""
+    }
+   ]
+  },
+  "uk-psrs-2017": {
+   "count": 3,
+   "by_affecting_act": {
+    "Sanctions and Anti-Money Laundering Act 2018": 1,
+    "The Financial Services and Markets Act 2000 (Amendment) (EU Exit) Regulations 2019": 1,
+    "Financial Services Act 2021": 1
+   },
+   "effects": [
+    {
+     "type": "revoked",
+     "affected_provisions": "reg. 14(5)(e)",
+     "affecting": "Sanctions and Anti-Money Laundering Act 2018",
+     "affecting_uri": "http://www.legislation.gov.uk/id/ukpga/2018/13",
+     "affecting_provisions": "Sch. 3 para. 9",
+     "requires_applied": "true",
+     "logged": "2023-09-21"
+    },
+    {
+     "type": "omitted",
+     "affected_provisions": "Sch. 5 para. 1(13)",
+     "affecting": "The Financial Services and Markets Act 2000 (Amendment) (EU Exit) Regulations 2019",
+     "affecting_uri": "http://www.legislation.gov.uk/id/uksi/2019/632",
+     "affecting_provisions": "reg. 196",
+     "requires_applied": "false",
+     "logged": "2023-09-21"
+    },
+    {
+     "type": "power to amend conferred",
+     "affected_provisions": "Regulations",
+     "affecting": "Financial Services Act 2021",
+     "affecting_uri": "http://www.legislation.gov.uk/id/ukpga/2021/22",
+     "affecting_provisions": "s. 23",
+     "requires_applied": "true",
+     "logged": "2023-09-21"
+    }
+   ]
+  },
+  "uk-samla-2018": {
+   "count": 1,
+   "by_affecting_act": {
+    "Financial Services and Markets Act 2023": 1
+   },
+   "effects": [
+    {
+     "type": "modified",
+     "affected_provisions": "s. 49",
+     "affecting": "Financial Services and Markets Act 2023",
+     "affecting_uri": "http://www.legislation.gov.uk/id/ukpga/2023/29",
+     "affecting_provisions": "s. 77(1)(2)",
+     "requires_applied": "true",
+     "logged": "2026-10-27"
+    }
+   ]
+  }
+ }
+}
