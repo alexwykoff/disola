@@ -63,3 +63,19 @@ jobs:
         run: npx hardhat coverage
       - name: Coverage gate
         run: node scripts/check-contract-coverage.js
+  lean:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Source anchors match the corpus (sha256 + verbatim quotes)
+        run: python3 scripts/check_formal_sources.py
+      - name: Install elan
+        run: |
+          curl -sSfL https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+      - name: Build and check all proofs
+        working-directory: formal
+        run: lake build
+      - name: No sorry or new axioms
+        run: |
+          if grep -rnE '\bsorry\b|^\s*axiom\b|native_decide' --include='*.lean' formal/Disola; then exit 1; fi
