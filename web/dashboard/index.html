@@ -1,23 +1,9 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>disola: live mandate dashboard</title>
-<style>
-:root{--bg:#07090d;--fg:#eef0f3;--mut:#9aa4b2;--line:#222a35;--card:#0f141b;--acc:#f5b041;--ok:#3fb950;--bad:#f85149}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.5 system-ui,-apple-system,Segoe UI,sans-serif}
-main{max-width:1180px;margin:0 auto;padding:20px 24px}a{color:#58a6ff}
-header{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}h1{font-size:22px;margin:0}
-.live{font-size:13px;color:var(--mut)}.dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--ok);margin-right:6px;animation:p 1.5s infinite}@keyframes p{50%{opacity:.3}}
-.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:14px}
-.tile{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px}.tile .k{color:var(--mut);font-size:12px;text-transform:uppercase;letter-spacing:.06em}.tile .v{font-size:28px;font-weight:700;margin-top:4px}
-.row{display:grid;grid-template-columns:1fr 1.6fr;gap:14px}@media(max-width:860px){.row{grid-template-columns:1fr}}
-.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}h2{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--mut);margin:0 0 12px}
-.bar{display:grid;grid-template-columns:190px 1fr 30px;align-items:center;gap:8px;margin:7px 0;font-size:13px}.bar i{display:block;height:10px;border-radius:5px;background:var(--bad)}
-.meter{height:12px;background:#1a212b;border-radius:6px;overflow:hidden;margin:8px 0}.meter i{display:block;height:100%;background:var(--acc)}
-table{width:100%;border-collapse:collapse;font-size:13px}td{padding:6px 4px;border-bottom:1px solid var(--line);vertical-align:top}
-.tag{display:inline-block;padding:1px 7px;border-radius:10px;font-size:12px}.ok{background:#12361f;color:var(--ok)}.bad{background:#3d1416;color:var(--bad)}
-.mono{font-family:ui-monospace,monospace;font-size:12px;color:var(--mut)}.new{animation:f 1.5s}@keyframes f{from{background:#2d2000}}
-</style></head><body><main>
-<header><div><h1>disola · live mandate dashboard</h1><div class="live"><span class="dot"></span>Live from Supabase, refreshes every 3s · <a href="../">home</a> · <a href="../demo/">try the demo</a></div></div><div class="live" id="ts"></div></header>
+<link rel="stylesheet" href="../site.css"></head><body class="dash"><main>
+<header class="mast"><span class="name"><a href="../" style="text-decoration:none">disola</a></span><nav><a href="../">Home</a><a href="../demo/">Demo</a><a href="../dashboard/" class="on">Dashboard</a><a href="../audit/">Case file</a><a href="https://github.com/alexwykoff/disola">Code</a></nav></header>
+<header><div><h1>Live dashboard</h1><div class="live">Read from Supabase every 3 seconds.</div></div><div class="live" id="ts"></div></header>
 <div class="tiles">
  <div class="tile"><div class="k">Intents accepted</div><div class="v" id="acc">–</div></div>
  <div class="tile"><div class="k">Intents blocked</div><div class="v" id="rej" style="color:var(--bad)">–</div></div>

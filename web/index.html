@@ -1,79 +1,44 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>disola: mandates for AI agents that move money</title>
-<meta name="description" content="Declarative intents, enforced mandates, and an audit trail for AI agents that move money. Supabase + Arc + Monad testnets.">
-<style>
-:root{--bg:#07090d;--fg:#eef0f3;--mut:#9aa4b2;--line:#222a35;--card:#0f141b;--acc:#f5b041;--ok:#3fb950;--bad:#f85149}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,Segoe UI,sans-serif}
-a{color:inherit}.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
-nav{position:sticky;top:0;z-index:5;background:rgba(7,9,13,.8);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:56px}nav b{letter-spacing:.04em}nav a{margin-left:20px;color:var(--mut);text-decoration:none;font-size:14px}nav a:hover{color:var(--fg)}
-.hero{position:relative;min-height:86vh;display:flex;align-items:flex-end;background:#000 url(hero.jpg) center/cover no-repeat;background-image:url(hero.jpg),url(https://cdn.jsdelivr.net/gh/alexwykoff/disola@ed2fb51bbf00f293ac1af28c7f0030449f92c15e/web/hero.jpg)}
-.hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(7,9,13,.25) 0%,rgba(7,9,13,.55) 45%,var(--bg) 100%)}
-.hero .wrap{position:relative;padding-bottom:72px}
-.kicker{color:var(--acc);text-transform:uppercase;letter-spacing:.12em;font-size:13px;font-weight:600}
-h1{font-size:clamp(34px,6vw,64px);line-height:1.05;margin:12px 0 16px;max-width:900px}
-.sub{font-size:clamp(17px,2.2vw,21px);color:#d4d9e0;max-width:720px;margin:0 0 28px}
-.cta a{display:inline-block;margin:0 10px 10px 0;padding:12px 20px;border-radius:8px;text-decoration:none;font-weight:600}
-.cta .p{background:var(--acc);color:#111}.cta .s{border:1px solid #4a5361;background:rgba(15,20,27,.6)}
-section{padding:72px 0;border-top:1px solid var(--line)}h2{font-size:clamp(26px,3.4vw,38px);margin:0 0 12px}
-.lead{color:var(--mut);max-width:760px;margin:0 0 32px;font-size:18px}
-.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:22px}
-.card h3{margin:0 0 8px;font-size:19px}.card p{margin:0;color:var(--mut)}
-blockquote{margin:0 0 28px;padding:18px 22px;border-left:3px solid var(--acc);background:var(--card);font-size:20px;border-radius:0 10px 10px 0}
-blockquote cite{display:block;margin-top:8px;font-size:13px;color:var(--mut);font-style:normal}
-.src{font-size:12px;color:#6f7a88;margin-top:10px}
-.status{display:inline-block;font-size:12px;font-weight:700;padding:2px 8px;border-radius:10px;margin-bottom:10px}
-.yes{background:#12361f;color:var(--ok)}.no{background:#3d2a0a;color:var(--acc)}
-.flow{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;counter-reset:s}
-.flow div{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px;font-size:15px}
-.flow div:before{counter-increment:s;content:counter(s);display:inline-block;width:22px;height:22px;border-radius:50%;background:var(--acc);color:#111;text-align:center;font-weight:700;font-size:13px;line-height:22px;margin-right:8px}
-ul.tight{margin:0;padding-left:18px;color:var(--mut)}ul.tight li{margin:6px 0}
-footer{padding:40px 0;color:#6f7a88;font-size:14px;border-top:1px solid var(--line)}
-code{font-family:ui-monospace,monospace;font-size:.9em;background:#141b24;padding:1px 5px;border-radius:4px}
-</style></head><body>
-<nav><div class="wrap"><b>disola</b><div><a href="#gap">The gap</a><a href="#approach">Approach</a><a href="#limits">Limits</a><a href="demo/">Demo</a><a href="dashboard/">Dashboard</a><a href="https://github.com/alexwykoff/disola">GitHub</a></div></div></nav>
+<meta name="description" content="Typed intents, enforced mandates and a tamper-evident record for AI agents that move money. Supabase, Arc and Monad testnets.">
+<link rel="stylesheet" href="site.css">
+</head><body class="home"><div class="wrap">
+<header class="mast"><span class="name">disola</span><nav><a href="#gap">Problem</a><a href="#approach">Approach</a><a href="#limits">Limits</a><a href="demo/">Demo</a><a href="dashboard/">Dashboard</a><a href="audit/">Case file</a><a href="https://github.com/alexwykoff/disola">Code</a></nav></header>
 
-<header class="hero"><div class="wrap">
- <div class="kicker">Mandates for AI agents that move money</div>
- <h1>Your agent can be tricked. Its authority shouldn't be.</h1>
- <p class="sub">disola turns what an agent wants to do into a typed intent. It checks the intent against a principal's mandate, and enforces that mandate where the money sits. Every accept and every refusal is written to an audit log nobody can edit.</p>
- <div class="cta"><a class="p" href="demo/">Try to break the mandate</a><a class="s" href="dashboard/">Live dashboard</a><a class="s" href="https://github.com/alexwykoff/disola">Source</a></div>
-</div></header>
+<h1>Mandates for AI agents that move money</h1>
+<p class="standfirst">An agent proposes a payment as a typed intent. A mandate set by the person responsible decides whether it goes ahead, and a contract enforces the same limits where the funds are held. Every decision, including each refusal, is written to a record that can't be edited.</p>
+<p class="links"><a href="demo/">Try to break the mandate</a> <a href="dashboard/">Live dashboard</a> <a href="audit/">Investigator case file</a> <a href="https://github.com/alexwykoff/disola">Source on GitHub</a></p>
 
-<section id="gap"><div class="wrap">
- <h2>The gap</h2>
- <blockquote>"A prompt expresses intent; it does not enforce authority."<cite>J.P. Morgan Payments, Chief Data and Analytics Officer, 2026-09-29</cite></blockquote>
- <p class="lead">Banks are starting to let agents touch tokenized money, but only in tests. The controls they describe are the same three: a machine-readable mandate, a policy check the agent cannot bypass, and an unalterable record of each decision.</p>
- <div class="grid">
-  <div class="card"><h3>Pilots, not production</h3><p>HSBC tested agent micropayments on tokenized deposits on a testnet. J.P. Morgan ran Hyundai Card's agent under a signed mandate on Kinexys, in a simulated test with no live value moving.</p><div class="src">HSBC 2026-10-09 · J.P. Morgan 2026-11-18</div></div>
-  <div class="card"><h3>Losses inside valid authority</h3><p>Bankr's agent wallet lost about $155k–$174k when manipulated AI output was treated as an authorized order. No keys or contracts were compromised.</p><div class="src">Cointelegraph 2026-05-13</div></div>
-  <div class="card"><h3>Crude failures are common</h3><p>An agent sent about 52M tokens instead of about 52,000 after a state-loss bug. A per-transfer cap would have stopped it.</p><div class="src">Lobstar Wilde, 2026-02-22</div></div>
+<figure><img src="https://cdn.jsdelivr.net/gh/alexwykoff/disola@ed2fb51bbf00f293ac1af28c7f0030449f92c15e/web/hero.jpg" alt="Illustration of robot traders on a crowded exchange floor" width="1600" height="900"><figcaption>Illustration: automated traders on an exchange floor.</figcaption></figure>
+
+<section id="gap">
+ <h2>The problem</h2>
+ <p class="pull">"A prompt expresses intent; it does not enforce authority."<span>J.P. Morgan Payments, Chief Data and Analytics Officer, 29 September 2026</span></p>
+ <p>Banks have begun testing agents on tokenized money, and only in tests so far. HSBC ran agent micropayments on tokenized deposits on a testnet (9 October 2026). J.P. Morgan ran Hyundai Card's agent under a signed mandate on Kinexys, in a simulated environment with no live value moving (18 November 2026). Both describe the same controls: a mandate a machine can read, a policy check the agent can't get around, and a permanent record of each decision.</p>
+ <p>The failures to date are mostly ordinary. Bankr's agent wallet lost roughly $155,000 to $174,000 when manipulated model output was accepted as an authorized order, with no keys or contracts compromised (Cointelegraph, 13 May 2026). Lobstar Wilde's agent sent about 52 million tokens instead of about 52,000 after losing state (22 February 2026), and a per-transfer cap would have stopped it.</p>
+ <p>Wallets and custodians already offer per-chain spending rules. Less common for on-chain money is a limit check that also leaves a reviewable reason for each action, and a single mandate whose limits and revocation hold on more than one chain. disola is a prototype of both.</p>
+</section>
+
+<section id="approach">
+ <h2>Approach</h2>
+ <p>The agent never writes transactions. It states what it wants in a structured form, the mandate is checked against that statement, and the chain refuses anything outside the limits.</p>
+ <div class="rows">
+  <div><div><b>Typed intent</b><span class="label built">built in this demo</span></div><p>The agent submits payee (by LEI), amount, asset, chain, deadline and an invoice hash. It has no direct access to tables. A single Postgres function makes the decision and records the reasons.</p></div>
+  <div><div><b>Solvers</b><span class="label design">design only, not built</span></div><p>Solvers would compete to fill an intent at the best price inside its signed limits. Swap venues such as CoW, UniswapX and NEAR Intents already constrain their solvers this way. disola supplies the mandate that sets those limits.</p></div>
+  <div><div><b>Contract enforcement</b><span class="label built">built, testnets only</span></div><p><code>MandateVault</code> on the Arc and Monad testnets holds the funds. When the agent key calls <code>pay()</code> outside the mandate, the transaction reverts. The demo page links the transactions.</p></div>
  </div>
- <p class="lead" style="margin-top:28px">Per-chain spending rules already exist in wallets and custodians. What doesn't clearly ship for on-chain money is <b>bounds plus a per-action, reviewable reason</b>, or <b>one mandate whose limits and revocation hold across chains</b>. That's the seam disola works on.</p>
-</div></section>
+ <h3>A payment, step by step</h3>
+ <ol class="steps"><li>The agent proposes a typed intent.</li><li>The mandate is checked: limits, counterparty LEI, asset, chain, expiry and revocation.</li><li>The intent is accepted or rejected, with every reason listed.</li><li>A row is appended to the hash-chained audit log.</li><li>The contract applies the same limits on-chain.</li></ol>
+ <p class="src">Supabase setup: row-level security is on for every table with no policies, so clients can't read or write rows directly. The only entry points are <code>SECURITY DEFINER</code> functions. The audit log rejects UPDATE, DELETE and TRUNCATE.</p>
+</section>
 
-<section id="approach"><div class="wrap">
- <h2>Why intents, solvers and contracts</h2>
- <p class="lead">Don't trust the agent's transaction. Make it state what it wants in a form a machine can check, let competitors fill it inside fixed bounds, and let the chain refuse anything outside them.</p>
- <div class="grid">
-  <div class="card"><span class="status yes">In the demo</span><h3>Declarative intent</h3><p>The agent submits a typed intent: payee by LEI, amount, asset, chain, deadline, invoice hash. It never writes a raw transaction or touches a table. One Postgres function decides, and records why.</p></div>
-  <div class="card"><span class="status no">Design only</span><h3>Solvers</h3><p>Solvers compete to fill an intent at the best price, but only inside the signed bounds. They aren't built here. Swap venues (CoW, UniswapX, NEAR Intents) already bound their solvers this way, so the value is in the mandate, not the routing.</p></div>
-  <div class="card"><span class="status yes">In the demo</span><h3>Smart-contract enforcement</h3><p><code>MandateVault</code> on Arc and Monad testnets holds the funds. A compromised agent key calling <code>pay()</code> outside the mandate reverts on-chain. The explorer links are on the demo page.</p></div>
- </div>
- <h3 style="margin:40px 0 14px">One payment, end to end</h3>
- <div class="flow"><div>Agent proposes a typed intent</div><div>Mandate check: limits, LEI, asset, chain, expiry, revocation</div><div>Accept or reject, with every reason</div><div>Hash-chained audit row</div><div>Contract enforces the same bounds on-chain</div></div>
- <p class="src" style="margin-top:14px">Built on Supabase: RLS on every table with no policies, so clients get zero direct row access. The only entry points are <code>SECURITY DEFINER</code> RPCs. The audit log refuses UPDATE, DELETE and TRUNCATE.</p>
-</div></section>
+<section id="limits">
+ <h2>Limits</h2>
+ <p>A mandate can cap and scope an agent. A counterparty can still cheat inside those limits, and covering that loss is an underwriting job.</p>
+ <p>An agent's own account of why it acted is weak evidence. Provenance has to come from outside the agent.</p>
+ <p>Revoking authority on several chains at once needs a shared source of truth, or authority that expires by default. In this prototype the database mandate and the contract mandate are configured separately and could drift. Compiling one mandate into both is the next step.</p>
+</section>
 
-<section id="limits"><div class="wrap">
- <h2>What a mandate can't do</h2>
- <div class="grid">
-  <div class="card"><ul class="tight"><li>It can't make a counterparty honest. The loss left over inside a valid mandate is an underwriting problem, not a rules problem.</li><li>An agent's own explanation of why it acted is weak evidence. Provenance has to come from outside the agent.</li></ul></div>
-  <div class="card"><ul class="tight"><li>Revoking across chains needs one source of truth that every chain reads, or authority that expires by default.</li><li>This demo keeps the Supabase and contract mandates separately, so they can drift. Compiling one mandate into both is the next step.</li></ul></div>
- </div>
-</div></section>
-
-<footer><div class="wrap">Built from scratch in 90 minutes at Supabase Builder Day Austin, 2026-12-10. Testnet only, not audited, no real funds. EIP-712 signing, cross-chain settlement, solvers and Cedar policies are designed but not built. · <a href="https://github.com/alexwykoff/disola">github.com/alexwykoff/disola</a></div></footer>
-</body></html>
+<footer>Built in 90 minutes at Supabase Builder Day, Austin, 10 December 2026. Testnet only, not audited, no real funds. EIP-712 signing, cross-chain settlement, solvers and Cedar policies are designed but not built. <a href="https://github.com/alexwykoff/disola">github.com/alexwykoff/disola</a></footer>
+</div></body></html>
