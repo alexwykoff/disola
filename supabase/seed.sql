@@ -26,3 +26,14 @@ insert into public.mandates (org_id, agent_id, version, per_tx_limit, period_lim
 select org_id, id, 1, 1000, 2500, 86400, array['USDC'],
        array['arc-testnet','monad-testnet'], now() + interval '30 days'
 from a;
+
+-- Second demo agent for the investigator case file (key: demo-fx-key).
+insert into public.agents (id, org_id, name, key_hash)
+values ('00000000-0000-0000-0000-0000000000b2', '00000000-0000-0000-0000-0000000000a1',
+        'FX desk agent', sha256(convert_to('demo-fx-key', 'UTF8')))
+on conflict (id) do nothing;
+insert into public.mandates (org_id, agent_id, version, per_tx_limit, period_limit,
+                             period_seconds, allowed_assets, allowed_chains, expires_at)
+select '00000000-0000-0000-0000-0000000000a1', '00000000-0000-0000-0000-0000000000b2',
+       1, 250, 1000, 86400, array['USDC','EURC'], array['arc-testnet'], now() + interval '30 days'
+where not exists (select 1 from public.mandates where agent_id = '00000000-0000-0000-0000-0000000000b2');

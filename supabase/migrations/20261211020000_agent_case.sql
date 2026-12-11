@@ -1,14 +1,17 @@
 -- Per-agent investigator case file (issue #8). Read-only, keyless, demo org only.
+-- Demo data only; skipped on a fresh database where the demo org is seeded later.
 insert into public.agents (id, org_id, name, key_hash)
-values ('00000000-0000-0000-0000-0000000000b2', '00000000-0000-0000-0000-0000000000a1',
-        'FX desk agent', sha256(convert_to('demo-fx-key', 'UTF8')))
+select '00000000-0000-0000-0000-0000000000b2', '00000000-0000-0000-0000-0000000000a1',
+       'FX desk agent', sha256(convert_to('demo-fx-key', 'UTF8'))
+where exists (select 1 from public.orgs where id = '00000000-0000-0000-0000-0000000000a1')
 on conflict (id) do nothing;
 
 insert into public.mandates (org_id, agent_id, version, per_tx_limit, period_limit,
                              period_seconds, allowed_assets, allowed_chains, expires_at)
 select '00000000-0000-0000-0000-0000000000a1', '00000000-0000-0000-0000-0000000000b2',
        1, 250, 1000, 86400, array['USDC','EURC'], array['arc-testnet'], now() + interval '30 days'
-where not exists (select 1 from public.mandates where agent_id = '00000000-0000-0000-0000-0000000000b2');
+where exists (select 1 from public.agents where id = '00000000-0000-0000-0000-0000000000b2')
+  and not exists (select 1 from public.mandates where agent_id = '00000000-0000-0000-0000-0000000000b2');
 
 create or replace function public.agent_case(p_agent_id uuid)
 returns jsonb

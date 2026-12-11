@@ -1,0 +1,16 @@
+{
+  "name": "disola",
+  "private": true,
+  "scripts": {
+    "test:contracts": "hardhat test",
+    "coverage:contracts": "hardhat coverage",
+    "coverage:web": "node tests/web/coverage.mjs"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^5.0.0",
+    "hardhat": "^2.22.0",
+    "pg": "^8.23.1",
+    "solc": "^0.8.28",
+    "solidity-coverage": "^0.8.13"
+  }
+}
