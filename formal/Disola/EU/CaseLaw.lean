@@ -70,4 +70,141 @@ def authorisedPerC409 (consentViaAgreedProcedure : Determination Bool) (_mandate
 theorem formal_regularity_irrelevant (c : Determination Bool) :
     authorisedPerC409 c true = authorisedPerC409 c false := rfl
 
+/-! ## More holdings (batch 3: all 41 judgments' operative parts read) -/
+
+def src_616 : Source :=
+  { corpusId := "eu-cj-2011-616", file := "regulations/eu/case-law/eu-cj-2011-616.xhtml"
+    sha256 := "4a65794db3a07a4ff76fbaaa751360319d14ecbc8327ead9e4101e663c73e74d"
+    locator := "CJEU C-616/11 T-Mobile Austria (2014-04-09), operative part 2"
+    quote := "the procedure for ordering transfers through online banking constitute payment instruments within the meaning of that provision" }
+
+def src_337 : Source :=
+  { corpusId := "eu-cj-2020-337", file := "regulations/eu/case-law/eu-cj-2020-337.xhtml"
+    sha256 := "8a69f4e350c6c82b72b8163165a770adf8415bed9146d048056a7445c530b3d1"
+    locator := "CJEU C-337/20 Crédit agricole (2021-09-02), operative part 1"
+    quote := "precluding a payment service user from being able to trigger the liability of the provider of those services on the basis of a liability regime other than that provided for by those provisions, in the case where that user has failed to fulfil his or her obligation to notify" }
+
+def src_287_4 : Source :=
+  { corpusId := "eu-cj-2019-287", file := "regulations/eu/case-law/eu-cj-2019-287.xhtml"
+    sha256 := "f54028ccaf4aebae83adff6b07fa3bbc68d7deb14fd6fa8f3a96075dc47d7f6c"
+    locator := "CJEU C-287/19 DenizBank (2020-11-11), operative part 4"
+    quote := "may not simply assert that it is impossible to block the payment instrument concerned or to prevent its continued use, where, in the light of the objective state of available technical knowledge, that impossibility cannot be established" }
+
+def src_psd2_63 : Source :=
+  { corpusId := "eu-psd2", file := "regulations/eu/eu-psd2.xhtml"
+    sha256 := "9ca1d7e9a83b9165c453d0731dd9b1405ba3629676b9f60660dbd7c69b37d767"
+    locator := "Directive 2015/2366 Art 63(1)"
+    quote := "solely concern individual payment transactions not exceeding EUR 30 or which either have a spending limit of EUR 150, or store funds which do not exceed EUR 150 at any time" }
+
+def src_428 : Source :=
+  { corpusId := "eu-cj-2024-428", file := "regulations/eu/case-law/eu-cj-2024-428.html"
+    sha256 := "d645135b2c289a16fdca8d6dde892158a2c454cf31132a6d0b33ec6ddb027c2a"
+    locator := "CJEU C-428/24 FZ AR (2026-05-21), operative part"
+    quote := "even though the law applicable to the trust and the clauses of the instrument setting up the trust prohibit that beneficiary from performing any act of enjoyment or disposal of those funds and economic resources" }
+
+def src_375 : Source :=
+  { corpusId := "eu-cj-2015-375", file := "regulations/eu/case-law/eu-cj-2015-375.xhtml"
+    sha256 := "0db3a24e0d484f8ec97b28d67398897235f42fae2286eb3affbb980378e0e1cf"
+    locator := "CJEU C-375/15 BAWAG (2017-01-25), operative part"
+    quote := "may not be considered to have been provided on a durable medium within the meaning of those provisions, unless these two conditions are met" }
+
+def src_351 : Source :=
+  { corpusId := "eu-cj-2021-351", file := "regulations/eu/case-law/eu-cj-2021-351.xhtml"
+    sha256 := "3caa721f211cd379386ec7b9b540bd9e8ee654ccf062a05bae269487e951720f"
+    locator := "CJEU C-351/21 Beobank (2023-03-16), operative part"
+    quote := "a payer’s payment service provider is required to provide that payer with information enabling the natural or legal person who benefited from a payment transaction debited from that payer’s account to be identified" }
+
+/-! C-616/11: an online-banking ordering procedure is a payment instrument.
+With C-409/22 this makes it likely, though not decided, that an API-key or
+delegated-credential procedure agreed with the PSP for an AI agent is one
+too. -/
+
+/-! ### C-337/20 with *Veracash*: no fallback regime -/
+
+/-- Whether any claim against the PSP survives, by regime. -/
+structure Claims where
+  psdRegime : Bool
+  otherRegime : Bool
+
+/-- C-337/20: when notification failed, the PSD regime is lost (Art 71 /
+*Veracash*) and no other liability regime (e.g. general contract or tort) is
+available to the user either. -/
+def claims (notificationFailed : Bool) : Claims :=
+  if notificationFailed then ⟨false, false⟩ else ⟨true, true⟩
+
+theorem late_notice_no_fallback : claims true = ⟨false, false⟩ := rfl
+
+/-! ### PSD2 Art 63 with C-287/19: low-value instruments -/
+
+/-- EUR cents. -/
+structure Instrument where
+  perTxCap : Option Nat
+  spendingLimit : Option Nat
+  storedMax : Option Nat
+  /-- Objectively impossible to block (C-287/19 op. 4: not mere assertion). -/
+  objectivelyUnblockable : Determination Bool
+  /-- Used anonymously, or PSP intrinsically unable to prove authorisation. -/
+  anonymousOrUnprovable : Determination Bool
+
+def lowValue (i : Instrument) : Bool :=
+  (match i.perTxCap with | some c => decide (c ≤ 3000) | none => false)
+  || (match i.spendingLimit with | some c => decide (c ≤ 15000) | none => false)
+  || (match i.storedMax with | some c => decide (c ≤ 15000) | none => false)
+
+/-- Art 63(1)(b): the PSP may contract out of Arts 72, 73, 74(1), (3)
+(refund and liability caps) for a low-value instrument used anonymously or
+where it cannot intrinsically prove authorisation. -/
+def mayDisapplyRefundRights (i : Instrument) : Bool :=
+  lowValue i && i.anonymousOrUnprovable.value
+
+/-- **For disola.** An agent credential with a EUR 150 spending limit (a
+typical small mandate) is a low-value instrument. If, in addition, the PSP
+cannot intrinsically prove which transactions were authorised, it may agree
+with the principal that refund rights do not apply. Small mandates can make
+the principal *less* protected, not more. Whether a disola-style credential
+is an "instrument" at all depends on C-409/22 (above). -/
+theorem small_mandate_can_lose_refund_rights :
+    mayDisapplyRefundRights
+      { perTxCap := none, spendingLimit := some 15000, storedMax := none,
+        objectivelyUnblockable := ⟨false, "x"⟩, anonymousOrUnprovable := ⟨true, "x"⟩ } = true := by
+  decide
+
+theorem over_150_not_low_value :
+    lowValue { perTxCap := none, spendingLimit := some 15001, storedMax := none,
+               objectivelyUnblockable := ⟨false, "x"⟩, anonymousOrUnprovable := ⟨true, "x"⟩ } = false := by
+  decide
+
+/-- Art 63(1)(a) needs objective impossibility of blocking, not the PSP's word
+(C-287/19). disola's `revoke()` is a block, so (a) cannot be used against a
+disola-style instrument. -/
+def mayDisapplyNotificationDuties (i : Instrument) : Bool :=
+  lowValue i && i.objectivelyUnblockable.value
+
+/-! ### C-483/23 and C-428/24: sanctions "control" -/
+
+/-- EU Reg 269/2014 Art 2(1) as interpreted in 2026: funds are "controlled"
+by a listed person who is *able* to use, benefit from, dispose of or
+influence them; a contractual or trust-law prohibition on doing so does not
+change that (C-428/24). -/
+def controlledByListed (ableToUseBenefitDisposeOrInfluence : Determination Bool)
+    (_legallyProhibitedFromActing : Bool) : Bool :=
+  ableToUseBenefitDisposeOrInfluence.value
+
+/-- **For disola.** A mandate that forbids paying a listed person does not by
+that fact stop the funds counting as controlled by a listed principal who can
+still influence them. -/
+theorem prohibition_does_not_negate_control (d : Determination Bool) :
+    controlledByListed d true = controlledByListed d false := rfl
+
+/-! ### C-375/15: durable medium for contract changes -/
+
+/-- Changes sent to an online mailbox count as on a durable medium only if
+both: the user can store and reproduce them unchanged, and, where the user
+must visit the site to see them, the provider actively draws attention. -/
+def durableMedium (storableUnchanged : Bool) (mustVisitSite : Bool) (activeAlert : Bool) : Bool :=
+  storableUnchanged && (!mustVisitSite || activeAlert)
+
+/-- A dashboard-only notice of a mandate or fee change, with no alert, fails. -/
+theorem dashboard_only_fails : durableMedium true true false = false := rfl
+
 end Disola.EU.CaseLaw
