@@ -3025,7 +3025,7 @@
   },
   "us-fr-2010-28303": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T21:02:28+00:00",
+    "retrieved_at": "2026-12-12T19:28:30+00:00",
     "version": {
       "type": "Rule",
       "publication_date": "2010-11-15",
@@ -3039,17 +3039,17 @@
     },
     "files": [
       {
-        "path": "regulations/us/us-fr-2010-28303.xml",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2010-11-15/xml/2010-28303.xml",
+        "path": "regulations/us/us-fr-2010-28303.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2010-11-15/html/2010-28303.htm",
         "content_type": "text/html",
-        "bytes": 44172,
-        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+        "bytes": 299144,
+        "sha256": "60c63c52df5c877596c6f9d6cc19657bbeb9ed2f7d9293141e2a387ad07a84b7"
       }
     ]
   },
   "us-fr-2022-22670": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T21:02:27+00:00",
+    "retrieved_at": "2026-12-12T19:28:30+00:00",
     "version": {
       "type": "Rule",
       "publication_date": "2022-11-03",
@@ -3063,17 +3063,17 @@
     },
     "files": [
       {
-        "path": "regulations/us/us-fr-2022-22670.xml",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2022-11-03/xml/2022-22670.xml",
+        "path": "regulations/us/us-fr-2022-22670.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2022-11-03/html/2022-22670.htm",
         "content_type": "text/html",
-        "bytes": 44172,
-        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+        "bytes": 339837,
+        "sha256": "5cda2c9320129ab5252c60bf40d1ad134ee593c5a5f52b5ff963c2514c7d2314"
       }
     ]
   },
   "us-fr-2024-25079": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T21:02:27+00:00",
+    "retrieved_at": "2026-12-12T19:28:30+00:00",
     "version": {
       "type": "Rule",
       "publication_date": "2024-11-18",
@@ -3087,17 +3087,17 @@
     },
     "files": [
       {
-        "path": "regulations/us/us-fr-2024-25079.xml",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2024-11-18/xml/2024-25079.xml",
+        "path": "regulations/us/us-fr-2024-25079.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2024-11-18/html/2024-25079.htm",
         "content_type": "text/html",
-        "bytes": 44172,
-        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+        "bytes": 1265122,
+        "sha256": "9024afba5d2bdb1573c0ecbbbc01daaf61d0bf5eef0dd02b115a77f43d53e78b"
       }
     ]
   },
   "us-fr-2025-00565": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T21:02:27+00:00",
+    "retrieved_at": "2026-12-12T19:28:30+00:00",
     "version": {
       "type": "Proposed Rule",
       "publication_date": "2025-01-15",
@@ -3111,17 +3111,17 @@
     },
     "files": [
       {
-        "path": "regulations/us/us-fr-2025-00565.xml",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-15/xml/2025-00565.xml",
+        "path": "regulations/us/us-fr-2025-00565.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-15/html/2025-00565.htm",
         "content_type": "text/html",
-        "bytes": 44172,
-        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+        "bytes": 47672,
+        "sha256": "588ebce490ddb316ba38fd507c04c1adeb401380eddd86a991a0dc49b3964738"
       }
     ]
   },
   "us-fr-2025-08646": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T21:02:27+00:00",
+    "retrieved_at": "2026-12-12T19:28:30+00:00",
     "version": {
       "type": "Proposed Rule",
       "publication_date": "2025-05-15",
@@ -3135,17 +3135,17 @@
     },
     "files": [
       {
-        "path": "regulations/us/us-fr-2025-08646.xml",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2025-05-15/xml/2025-08646.xml",
+        "path": "regulations/us/us-fr-2025-08646.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2025-05-15/html/2025-08646.htm",
         "content_type": "text/html",
-        "bytes": 44172,
-        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+        "bytes": 4644,
+        "sha256": "b825d213be6c1333d203a2fafe087053718aaa6cf02b5ec576d6e9b3902c94f8"
       }
     ]
   },
   "us-fr-2025-16139": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T21:02:27+00:00",
+    "retrieved_at": "2026-12-12T19:28:30+00:00",
     "version": {
       "type": "Proposed Rule",
       "publication_date": "2025-08-22",
@@ -3159,17 +3159,17 @@
     },
     "files": [
       {
-        "path": "regulations/us/us-fr-2025-16139.xml",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2025-08-22/xml/2025-16139.xml",
+        "path": "regulations/us/us-fr-2025-16139.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2025-08-22/html/2025-16139.htm",
         "content_type": "text/html",
-        "bytes": 44172,
-        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+        "bytes": 28816,
+        "sha256": "d03a4d6ece4c4da82a383d759d5f27c85feebe28175815591ac99cc039ffc909"
       }
     ]
   },
   "us-fr-2026-06489": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:27+00:00",
+    "retrieved_at": "2026-12-12T19:28:29+00:00",
     "version": {
       "type": "Proposed Rule",
       "publication_date": "2026-04-03",
@@ -3183,17 +3183,17 @@
     },
     "files": [
       {
-        "path": "regulations/us/us-fr-2026-06489.xml",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-03/xml/2026-06489.xml",
+        "path": "regulations/us/us-fr-2026-06489.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-03/html/2026-06489.htm",
         "content_type": "text/html",
-        "bytes": 44172,
-        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+        "bytes": 184586,
+        "sha256": "8ed841ff0dcdadcc71edd80c69ff67799f99b500036002c631dcb444336d9df9"
       }
     ]
   },
   "us-fr-2026-06963": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:27+00:00",
+    "retrieved_at": "2026-12-12T19:28:29+00:00",
     "version": {
       "type": "Proposed Rule",
       "publication_date": "2026-04-10",
@@ -3209,17 +3209,17 @@
     },
     "files": [
       {
-        "path": "regulations/us/us-fr-2026-06963.xml",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-10/xml/2026-06963.xml",
+        "path": "regulations/us/us-fr-2026-06963.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-10/html/2026-06963.htm",
         "content_type": "text/html",
-        "bytes": 44172,
-        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+        "bytes": 712054,
+        "sha256": "34243b1b547a921efbf10ffab2cee57d714d0222f50164212b0ed65485e60ec6"
       }
     ]
   },
   "us-fr-2026-06974": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:26+00:00",
+    "retrieved_at": "2026-12-12T19:28:29+00:00",
     "version": {
       "type": "Proposed Rule",
       "publication_date": "2026-04-10",
@@ -3233,17 +3233,17 @@
     },
     "files": [
       {
-        "path": "regulations/us/us-fr-2026-06974.xml",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-10/xml/2026-06974.xml",
+        "path": "regulations/us/us-fr-2026-06974.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-04-10/html/2026-06974.htm",
         "content_type": "text/html",
-        "bytes": 44172,
-        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+        "bytes": 352322,
+        "sha256": "b5dab170680d667a1221140ef2e1c743252a653f55533b3a409e839439680fab"
       }
     ]
   },
   "us-fr-2026-09915": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:26+00:00",
+    "retrieved_at": "2026-12-12T19:28:29+00:00",
     "version": {
       "type": "Proposed Rule",
       "publication_date": "2026-05-18",
@@ -3257,17 +3257,17 @@
     },
     "files": [
       {
-        "path": "regulations/us/us-fr-2026-09915.xml",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-18/xml/2026-09915.xml",
+        "path": "regulations/us/us-fr-2026-09915.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-05-18/html/2026-09915.htm",
         "content_type": "text/html",
-        "bytes": 44172,
-        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+        "bytes": 634750,
+        "sha256": "78ad341b7a6d6c3952633eb3c448e73d28438d491a8dbbc7a60b5879ce861732"
       }
     ]
   },
   "us-fr-2026-11342": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:25+00:00",
+    "retrieved_at": "2026-12-12T19:28:29+00:00",
     "version": {
       "type": "Proposed Rule",
       "publication_date": "2026-06-05",
@@ -3281,17 +3281,17 @@
     },
     "files": [
       {
-        "path": "regulations/us/us-fr-2026-11342.xml",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-05/xml/2026-11342.xml",
+        "path": "regulations/us/us-fr-2026-11342.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-05/html/2026-11342.htm",
         "content_type": "text/html",
-        "bytes": 44172,
-        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+        "bytes": 61251,
+        "sha256": "0b24efde6a256bed28e5c3ef6c13421f6fc8b4f6baef5d8a7d435534006cafc5"
       }
     ]
   },
   "us-fr-2026-12460": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:25+00:00",
+    "retrieved_at": "2026-12-12T19:28:29+00:00",
     "version": {
       "type": "Proposed Rule",
       "publication_date": "2026-06-22",
@@ -3306,17 +3306,17 @@
     },
     "files": [
       {
-        "path": "regulations/us/us-fr-2026-12460.xml",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-22/xml/2026-12460.xml",
+        "path": "regulations/us/us-fr-2026-12460.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-22/html/2026-12460.htm",
         "content_type": "text/html",
-        "bytes": 44172,
-        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+        "bytes": 310677,
+        "sha256": "b8abfe24267d4af90ad8f3e8800d557692477b88480109107c1faf891c2aad69"
       }
     ]
   },
   "us-fr-2026-12692": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:24+00:00",
+    "retrieved_at": "2026-12-12T19:28:29+00:00",
     "version": {
       "type": "Proposed Rule",
       "publication_date": "2026-06-24",
@@ -3331,17 +3331,17 @@
     },
     "files": [
       {
-        "path": "regulations/us/us-fr-2026-12692.xml",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-24/xml/2026-12692.xml",
+        "path": "regulations/us/us-fr-2026-12692.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-06-24/html/2026-12692.htm",
         "content_type": "text/html",
-        "bytes": 44172,
-        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+        "bytes": 61332,
+        "sha256": "11ba978c8d75f2eba39519fd51281b907fbb65e77b13dac4909398474441d2f2"
       }
     ]
   },
   "us-fr-2026-16796": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:24+00:00",
+    "retrieved_at": "2026-12-12T19:28:28+00:00",
     "version": {
       "type": "Proposed Rule",
       "publication_date": "2026-08-18",
@@ -3355,17 +3355,17 @@
     },
     "files": [
       {
-        "path": "regulations/us/us-fr-2026-16796.xml",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-18/xml/2026-16796.xml",
+        "path": "regulations/us/us-fr-2026-16796.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-08-18/html/2026-16796.htm",
         "content_type": "text/html",
-        "bytes": 44172,
-        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+        "bytes": 193098,
+        "sha256": "d23afae7dbd339c95b68f511d29de03e806b0ba0a5010adb14aaf9025c7eef36"
       }
     ]
   },
   "us-fr-2026-19860": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:24+00:00",
+    "retrieved_at": "2026-12-12T19:28:28+00:00",
     "version": {
       "type": "Proposed Rule",
       "publication_date": "2026-09-29",
@@ -3379,17 +3379,17 @@
     },
     "files": [
       {
-        "path": "regulations/us/us-fr-2026-19860.xml",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-29/xml/2026-19860.xml",
+        "path": "regulations/us/us-fr-2026-19860.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-29/html/2026-19860.htm",
         "content_type": "text/html",
-        "bytes": 44172,
-        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+        "bytes": 826660,
+        "sha256": "b68c0b9747a276bdbd59d54b44f8772906ec29c45215622feabc60887bfc7c7d"
       }
     ]
   },
   "us-fr-2026-19966": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:23+00:00",
+    "retrieved_at": "2026-12-12T19:28:28+00:00",
     "version": {
       "type": "Rule",
       "publication_date": "2026-09-30",
@@ -3403,17 +3403,17 @@
     },
     "files": [
       {
-        "path": "regulations/us/us-fr-2026-19966.xml",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/xml/2026-19966.xml",
+        "path": "regulations/us/us-fr-2026-19966.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-19966.htm",
         "content_type": "text/html",
-        "bytes": 44172,
-        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+        "bytes": 121086,
+        "sha256": "4ff35bb247c1b9874fa56f9cbc212e4eb8cceb76bdcfcbeb8e34ed2d0cc5434a"
       }
     ]
   },
   "us-fr-2026-21706": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:23+00:00",
+    "retrieved_at": "2026-12-12T19:28:28+00:00",
     "version": {
       "type": "Rule",
       "publication_date": "2026-10-23",
@@ -3428,17 +3428,17 @@
     },
     "files": [
       {
-        "path": "regulations/us/us-fr-2026-21706.xml",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-23/xml/2026-21706.xml",
+        "path": "regulations/us/us-fr-2026-21706.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-23/html/2026-21706.htm",
         "content_type": "text/html",
-        "bytes": 44172,
-        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+        "bytes": 1530078,
+        "sha256": "d067c2a5231b64fea56a1c0917e20ffe0b878bcaeb3d4dd7e09a64e82de1da6f"
       }
     ]
   },
   "us-fr-2026-22809": {
     "status": "fetched",
-    "retrieved_at": "2026-12-11T19:40:28+00:00",
+    "retrieved_at": "2026-12-12T19:28:29+00:00",
     "version": {
       "type": "Proposed Rule",
       "publication_date": "2026-11-09",
@@ -3453,11 +3453,11 @@
     },
     "files": [
       {
-        "path": "regulations/us/us-fr-2026-22809.xml",
-        "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/xml/2026-22809.xml",
+        "path": "regulations/us/us-fr-2026-22809.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-11-09/html/2026-22809.htm",
         "content_type": "text/html",
-        "bytes": 44172,
-        "sha256": "ab214ce9f7a706cc4ee93703502f950222090c2547e47fafd75a299545919743"
+        "bytes": 10973,
+        "sha256": "613dbeeddfba4e6617caa9db777f5ed306e9c1294b1c0b03a718e57e4814a5d8"
       }
     ]
   },
