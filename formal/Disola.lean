@@ -29,3 +29,4 @@ import Disola.EU.SCAExemptions
 import Disola.EU.DORAMajor
 import Disola.EU.MiCARecords
 import Disola.US.OCCStablecoin
+import Disola.US.RegEErrors

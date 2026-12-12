@@ -134,4 +134,53 @@ def deNovoMinCapital (licensingCondition : Nat) : Nat := max licensingCondition 
 theorem floor_five_million (c : Nat) : 5000000 ≤ deNovoMinCapital c := by
   simp [deNovoMinCapital]; omega
 
+/-! ## §15.11: reserve assets -/
+
+def src_11a1iii : Source :=
+  { corpusId := "us-fr-2026-21706", file := "regulations/us/us-fr-2026-21706.htm"
+    sha256 := "d067c2a5231b64fea56a1c0917e20ffe0b878bcaeb3d4dd7e09a64e82de1da6f"
+    locator := "12 CFR 15.11(a)(1)(iii)"
+    quote := "At all times have a reserve asset value that equals or exceeds the outstanding issuance value of the permitted payment stablecoin issuer" }
+
+def src_11a4 : Source :=
+  { corpusId := "us-fr-2026-21706", file := "regulations/us/us-fr-2026-21706.htm"
+    sha256 := "d067c2a5231b64fea56a1c0917e20ffe0b878bcaeb3d4dd7e09a64e82de1da6f"
+    locator := "12 CFR 15.11(a)(4)"
+    quote := "Only withdraw reserve assets in excess of outstanding issuance value after appropriate due diligence and confirmation that the withdrawal would not cause the reserve asset value to fall below outstanding issuance value" }
+
+def src_11b3 : Source :=
+  { corpusId := "us-fr-2026-21706", file := "regulations/us/us-fr-2026-21706.htm"
+    sha256 := "d067c2a5231b64fea56a1c0917e20ffe0b878bcaeb3d4dd7e09a64e82de1da6f"
+    locator := "12 CFR 15.11(b)(3)"
+    quote := "Treasury bills, Treasury notes, or Treasury bonds with a remaining maturity of 93 days or less" }
+
+/-- A subset of (b): the categories with a hard numeric test. MMF shares
+(b)(6), OCC-approved assets (b)(7) and tokenized forms (b)(8) are inputs. -/
+inductive Reserve where
+  | cashOrFedAccount
+  | demandDeposit
+  | treasury (remainingMaturityDays : Nat)
+  | repoBorrowedOvernight (collateralTbillMaturityDays : Nat) (overnight : Bool)
+  | reverseRepo (overnight : Bool)
+  | other (approvedOrEligible : Determination Bool)
+
+def eligible : Reserve → Bool
+  | .cashOrFedAccount => true
+  | .demandDeposit => true
+  | .treasury d => decide (d ≤ 93)
+  | .repoBorrowedOvernight d o => o && decide (d ≤ 93)
+  | .reverseRepo o => o
+  | .other a => a.value
+
+theorem ninety_four_day_bill_ineligible : eligible (.treasury 94) = false := by decide
+
+/-- (a)(4) as a guard: a withdrawal is allowed only if the post-withdrawal
+reserve value is still ≥ outstanding issuance (cents). -/
+def mayWithdraw (reserveValue outstanding amount : Nat) : Bool :=
+  decide (amount ≤ reserveValue) && decide (reserveValue - amount ≥ outstanding)
+
+/-- Any withdrawal the guard allows keeps the (a)(1)(iii) floor. -/
+theorem withdrawal_keeps_floor (r o a : Nat) (h : mayWithdraw r o a = true) : r - a ≥ o := by
+  simp [mayWithdraw] at h; omega
+
 end Disola.US.OCCStablecoin

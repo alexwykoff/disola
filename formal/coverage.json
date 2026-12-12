@@ -1,7 +1,7 @@
 {
   "_note": "Hand-written reasons for corpus items that are not formalized, or only partly. Items cited by a Source anchor in formal/Disola are marked formalized automatically. Edit this file, then run scripts/formal_coverage.py.",
   "partial": {
-    "us-reg-e": "§1005.2(m), §1005.6(b) only. Error resolution (§1005.11), disclosures, remittance subpart B not done.",
+    "us-reg-e": "§1005.2(m), §1005.6(b), §1005.11 (error definition for agent transfers, 60-day notice, investigation deadlines, provisional-credit condition). Disclosures, remittance subpart B, prepaid accounts not done.",
     "us-bsa-general": "1010.100(ff)(1) FX dealer and (ff)(5) money transmitter definitions, 1010.410(f), 1010.430(d) only. CIP, SAR, CTR not done.",
     "us-genius-act": "Definitions, reserves ratio, interest, $10B threshold, dates. Reserve eligibility, capital, §4(a)(12), foreign issuers not done.",
     "us-ofac-procedures": "Recordkeeping and report deadlines. When to block vs reject is program law outside the corpus.",
@@ -41,7 +41,7 @@
     "eu-ai-act": "Art 113 application dates (original vs consolidated after 2026/1744) and Annex III 5(b) quoted. Obligations are standards; not formalized.",
     "eu-l2-2024-1772": "Arts 8-9 (major incident: critical-service gate, Art 9(5)(b) alone, or two thresholds). Arts 10-12 (cyber threats, cross-border relevance) not done.",
     "eu-l2-2025-1140": "Art 2(1)(b)-(c) immutability conditions and Art 4 agreement retention (5 years, up to 7). The Annex record catalogue is not done.",
-    "us-fr-2026-21706": "12 CFR 15.10(c)(4) interest/yield, 15.12 redemption start and 2 business days, 15.12(d)(1) 10 % run notice, 15.23 self-custody exclusion, 15.41(a)(1) $5M de novo capital. Reserve assets (15.11), custody subpart C, foreign issuers, approval procedures not done.",
+    "us-fr-2026-21706": "12 CFR 15.10(c)(4) interest/yield, 15.11(a)(1)(iii), (a)(4), (b) reserve floor, withdrawal guard and eligibility, 15.12 redemption start and 2 business days, 15.12(d)(1) 10 % run notice, 15.23 self-custody exclusion, 15.41(a)(1) $5M de novo capital. Diversification (15.11(c)), custody subpart C, foreign issuers, approval procedures not done.",
     "us-fr-2026-22809": "Withdrawal notice; anchored in US/TravelRule as evidence that the $3,000 threshold stands and that the CVC clarification was not adopted. Not a rule itself."
   },
   "not_formalized": {
