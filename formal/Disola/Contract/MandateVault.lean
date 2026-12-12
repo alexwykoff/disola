@@ -138,4 +138,60 @@ theorem onchain_revoke_is_not_regE_notice (i : Disola.US.RegE.Initiation)
     Disola.US.RegE.unauthorized i = false :=
   Disola.US.RegE.furnished_not_notified_not_unauthorized i hf hn
 
+/-! ## No way out after revocation
+
+`MandateVault.sol` has exactly three state-changing entry points:
+`approvePayee`, `revoke`, `pay` (plus `receive`, inflow only). There is no
+withdraw for the principal and no un-revoke. So after `revoke()` the
+balance can never leave the contract. -/
+
+inductive Call where
+  | approvePayee (sender payee lei : Nat)
+  | revokeC (sender : Nat)
+  | payC (sender payee amount now : Nat)
+
+/-- Run one call, accumulating the amount paid out. `principal` is fixed. -/
+def step (principal : Nat) (st : Vault × Nat) : Call → Vault × Nat
+  | .approvePayee s p l =>
+      if s = principal then ({ st.1 with payeeLei := fun q => if q = p then l else st.1.payeeLei q }, st.2) else st
+  | .revokeC s => if s = principal then (revoke st.1, st.2) else st
+  | .payC s p a t =>
+      match pay st.1 s p a t with
+      | .ok v' => (v', st.2 + a)
+      | .error _ => st
+
+def run (principal : Nat) (st : Vault × Nat) (cs : List Call) : Vault × Nat := cs.foldl (step principal) st
+
+theorem step_keeps_revoked (pr : Nat) (st : Vault × Nat) (c : Call) (h : st.1.revoked = true) :
+    (step pr st c).1.revoked = true ∧ (step pr st c).2 = st.2 := by
+  cases c with
+  | approvePayee s p l => by_cases hs : s = pr <;> simp [step, hs, h]
+  | revokeC s => by_cases hs : s = pr <;> simp [step, hs, h, revoke]
+  | payC s p a t =>
+    unfold step
+    have : ∃ e, pay st.1 s p a t = .error e := by
+      unfold pay
+      by_cases h1 : s ≠ st.1.agent
+      · exact ⟨.notAgent, by simp [h1]⟩
+      · exact ⟨.revoked, by simp [h1, h]⟩
+    obtain ⟨e, he⟩ := this
+    simp [he, h]
+
+/-- After revocation, no sequence of calls by anyone moves any value out. If
+the principal revokes to stop a compromised agent, the remaining balance is
+locked in the contract permanently. That is a defect in the contract, not a
+legal finding; it also means the principal cannot move the funds without the
+agent at any time, which bears on who "controls" them (see the OCC custody
+control test in `Disola.US.OCCStablecoin`). -/
+theorem funds_locked_after_revoke (pr : Nat) (st : Vault × Nat) (cs : List Call)
+    (h : st.1.revoked = true) : (run pr st cs).2 = st.2 := by
+  induction cs generalizing st with
+  | nil => rfl
+  | cons c rest ih =>
+    simp only [run, List.foldl_cons]
+    have ⟨h1, h2⟩ := step_keeps_revoked pr st c h
+    have := ih (step pr st c) h1
+    simp only [run] at this
+    rw [this, h2]
+
 end Disola.Contract

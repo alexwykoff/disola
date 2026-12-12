@@ -161,4 +161,67 @@ def offerProhibitionStart : Date := enactment.addMonths 36
 
 theorem offer_prohibition_2028_07_18 : offerProhibitionStart = ⟨2028, 7, 18⟩ := by decide
 
+/-! ## §4(a)(1)(A)(iii): Treasury maturity, statute vs OCC rule -/
+
+def src_tbill : Source :=
+  { corpusId := "us-genius-act", file := "regulations/us/us-genius-act.xml"
+    sha256 := "9c7bf33496c2f65085234dbf7f5cecaa72919520912c43f9f7769264e261d282"
+    locator := "GENIUS Act §4(a)(1)(A)(iii)"
+    quote := "with a remaining maturity of 93 days or less; or (II) issued with a maturity of 93 days or less" }
+
+/-- Statute: remaining ≤ 93 OR issued ≤ 93. The OCC rule (12 CFR 15.11(b)(3))
+keeps only "remaining". Since remaining maturity never exceeds original
+maturity, limb (II) adds nothing, and the two tests agree on every real
+instrument. -/
+def statuteOk (remaining issued : Nat) : Bool := decide (remaining ≤ 93) || decide (issued ≤ 93)
+def occOk (remaining : Nat) : Bool := decide (remaining ≤ 93)
+
+theorem statute_occ_agree (remaining issued : Nat) (h : remaining ≤ issued) :
+    statuteOk remaining issued = occOk remaining := by
+  unfold statuteOk occOk
+  by_cases h1 : remaining ≤ 93
+  · simp [h1]
+  · have : ¬ issued ≤ 93 := by omega
+    simp [h1, this]
+
+/-! ## §4(a)(12): non-financial public companies -/
+
+def src_4a12 : Source :=
+  { corpusId := "us-genius-act", file := "regulations/us/us-genius-act.xml"
+    sha256 := "9c7bf33496c2f65085234dbf7f5cecaa72919520912c43f9f7769264e261d282"
+    locator := "GENIUS Act §4(a)(12)(B)(i)"
+    quote := "may not issue a payment stablecoin unless the public company obtains a unanimous vote of the Stablecoin Certification Review Committee" }
+
+/-- Whether the company is "predominantly engaged" in financial activities
+is a determination. -/
+def publicCoMayIssue (isPublic : Bool) (predominantlyFinancial : Determination Bool) (unanimous : Bool) : Bool :=
+  !isPublic || predominantlyFinancial.value || unanimous
+
+/-! ## §18(a): foreign issuers -/
+
+def src_18a3 : Source :=
+  { corpusId := "us-genius-act", file := "regulations/us/us-genius-act.xml"
+    sha256 := "9c7bf33496c2f65085234dbf7f5cecaa72919520912c43f9f7769264e261d282"
+    locator := "GENIUS Act §18(a)(3)"
+    quote := "holds reserves in a United States financial institution sufficient to meet liquidity demands of United States customers" }
+
+structure ForeignFacts where
+  comparableRegime : Bool        -- (1) Treasury comparability determination exists
+  registeredWithOCC : Bool       -- (2)
+  usReservesSufficient : Determination Bool  -- (3) "sufficient": a determination
+  reciprocalArrangement : Bool   -- (3) exception
+  sanctionedOrPMLC : Bool        -- (4)
+
+/-- §3 prohibitions do not apply only if all four limbs hold. -/
+def foreignExempt (f : ForeignFacts) : Bool :=
+  f.comparableRegime && f.registeredWithOCC
+    && (f.usReservesSufficient.value || f.reciprocalArrangement) && !f.sanctionedOrPMLC
+
+/-- No Treasury comparability determination, no exemption: everything else
+can be perfect. As of the corpus date there is no such determination in
+the corpus (unverified whether any exists). -/
+theorem no_comparability_no_exemption (f : ForeignFacts) (h : f.comparableRegime = false) :
+    foreignExempt f = false := by
+  simp [foreignExempt, h]
+
 end Disola.US.Genius

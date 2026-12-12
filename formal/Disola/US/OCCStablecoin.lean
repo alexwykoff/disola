@@ -69,16 +69,17 @@ quoted text: an affiliate is modelled as outside it, and flagged. -/
 def banned (p : Payer) (solelyForHoldUseRetain : Determination Bool) : Bool :=
   p == .issuer && solelyForHoldUseRetain.value
 
-/-- Same shape as the statute (see `Disola.US.Genius`): a third party paying
-for holding is outside this section. The rule widened "holding" to
-"holding, use, or retention" and named tokens as consideration, but did
-not widen who is bound. -/
+/-- Same shape and same words as the statute, §4(a)(11) (see
+`Disola.US.Genius`): "holding, use, or retention" and "cash, tokens, or
+other consideration" are already in the Act. (An earlier version of this
+comment said the rule had widened the statute; that was wrong.) A third
+party paying for holding is outside this section. -/
 theorem third_party_still_outside (d : Determination Bool) :
     banned .walletOrAgent d = false ∧ banned .exchange d = false := by
   constructor <;> rfl
 
-/-- "use" is now inside: a per-payment reward paid by the issuer for using
-the coin is banned (given the "solely" determination). -/
+/-- A per-payment reward paid by the issuer for using the coin is banned
+(given the "solely" determination). -/
 theorem usage_reward_by_issuer_banned : banned .issuer ⟨true, "x"⟩ = true := rfl
 
 /-! ## §15.12: redemption -/
@@ -182,5 +183,42 @@ def mayWithdraw (reserveValue outstanding amount : Nat) : Bool :=
 /-- Any withdrawal the guard allows keeps the (a)(1)(iii) floor. -/
 theorem withdrawal_keeps_floor (r o a : Nat) (h : mayWithdraw r o a = true) : r - a ≥ o := by
   simp [mayWithdraw] at h; omega
+
+/-! ## §15.21(b)(2)(ii): what "control" means for a custodian -/
+
+def src_21b2ii : Source :=
+  { corpusId := "us-fr-2026-21706", file := "regulations/us/us-fr-2026-21706.htm"
+    sha256 := "d067c2a5231b64fea56a1c0917e20ffe0b878bcaeb3d4dd7e09a64e82de1da6f"
+    locator := "12 CFR 15.21(b)(2)(ii)"
+    quote := "that no other party, including the covered customer, can transfer the payment stablecoin or tokenized asset without the consent of the custodian or sub-custodian, as applicable" }
+
+/-- A party has custody-style control iff every transfer path needs its
+consent. Paths are modelled as the set of parties who can move funds
+alone; control = no one else can. -/
+def hasControl (party : Nat) (canMoveAlone : List Nat) : Bool :=
+  canMoveAlone.all (· == party)
+
+/-- `MandateVault`: only the agent key can move funds (the principal can
+only approve payees and revoke; see `Disola.Contract.funds_locked_after_revoke`).
+Whoever holds the agent key meets this control test for the vault's
+balance. If disola (or a solver) operates that key, the self-custody
+exclusion (§15.23) is unavailable on these facts and the custody subpart
+is in play. This applies the test by analogy: §15.21 binds OCC-regulated
+custodians, and whether the vault's native-token balance is a "covered
+asset" is a determination. -/
+theorem vault_agent_key_controls : hasControl 1 [1] = true ∧ hasControl 0 [1] = false := by decide
+
+/-! ## §15.30: approval timing -/
+
+def src_30b5 : Source :=
+  { corpusId := "us-fr-2026-21706", file := "regulations/us/us-fr-2026-21706.htm"
+    sha256 := "d067c2a5231b64fea56a1c0917e20ffe0b878bcaeb3d4dd7e09a64e82de1da6f"
+    locator := "12 CFR 15.30(b)(5)"
+    quote := "is deemed approved by the OCC as of the 120th day after the substantially complete application is received by the OCC" }
+
+/-- Days after the application became substantially complete; approved by
+default at day 120 unless denied before it. -/
+def deemedApproved (daysSinceComplete : Nat) (deniedBefore : Bool) : Bool :=
+  decide (daysSinceComplete ≥ 120) && !deniedBefore
 
 end Disola.US.OCCStablecoin

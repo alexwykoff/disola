@@ -1,12 +1,12 @@
 {
-  "_note": "Hand-written reasons for corpus items that are not formalized, or only partly. Items cited by a Source anchor in formal/Disola are marked formalized automatically. Edit this file, then run scripts/formal_coverage.py.",
+  "_note": "Hand-written reasons for corpus items that are not formalized, or only partly. Items cited by a Source anchor in formal/Disola are marked formalized automatically. Edit this file, then run scripts/formal_coverage.py. \"read\" overrides the default read-depth label for an item.",
   "partial": {
-    "us-reg-e": "§1005.2(m), §1005.6(b), §1005.11 (error definition for agent transfers, 60-day notice, investigation deadlines, provisional-credit condition). Disclosures, remittance subpart B, prepaid accounts not done.",
-    "us-bsa-general": "1010.100(ff)(1) FX dealer and (ff)(5) money transmitter definitions, 1010.410(f), 1010.430(d) only. CIP, SAR, CTR not done.",
-    "us-genius-act": "Definitions, reserves ratio, interest, $10B threshold, dates. Reserve eligibility, capital, §4(a)(12), foreign issuers not done.",
-    "us-ofac-procedures": "Recordkeeping and report deadlines. When to block vs reject is program law outside the corpus.",
-    "us-sec-17a-4": "Retention periods and the append-only alternative. Third-party undertaking, audit-trail alternative in detail not done.",
-    "us-cfpb-1033": "One-year authorization and compliance tiers. Data provider duties, interface standards not done.",
+    "us-reg-e": "Done: 1005.2(m), 1005.6(b), 1005.10(b)-(d) preauthorized transfers, 1005.11 error resolution, subpart B remittances (1005.30(e)-(f), 33(b), 34(a), 35). Not done, with reason: disclosure content (1005.7, 1005.31(b)) is form content, not a rule to model; prepaid accounts (1005.18) out of scope unless disola issues prepaid access; remittance estimate rules (1005.32) are exceptions for specific institutions.",
+    "us-bsa-general": "Done: 1010.100(m) currency, (ff)(1), (ff)(5), 1010.311 CTR threshold, 1010.410(f), 1010.430(d). Not done, with reason: CIP (1020.220) binds banks, not MSBs; bank SAR rule is part 1020, not this item.",
+    "us-genius-act": "Done: definitions, reserve ratio, §4(a)(1)(A)(iii) Treasury maturity (agrees with OCC rule), interest, §4(a)(12) public-company bar, §18(a) foreign-issuer conditions, $10B threshold, dates. Not done, with reason: capital and liquidity are set by regulators (see OCC rule); §18(b)-(d) comparability and reciprocity are Treasury determinations with no rule content.",
+    "us-ofac-procedures": "Done: recordkeeping and report deadlines. Not done, with reason: when to block vs reject is program law (sanctions programs and the SDN list), not in the corpus.",
+    "us-sec-17a-4": "Done: retention periods, append-only (non-rewriteable) alternative, audit-trail alternative (original recoverable), undertaking signer. Not done, with reason: the third-party undertaking text is fixed boilerplate; verification and indexing duties ((f)(2)(ii)-(iv)) are standards.",
+    "us-cfpb-1033": "Done: one-year authorization, compliance tiers, 1033.311(c)(1) 99.5 % response floor with scheduled-downtime exclusion, 1033.421(i) post-revocation collection and retention. Not done, with reason: interface standards and access caps are \"reasonable\"/consensus-standard tests; the rule is under reconsideration (us-fr-2025-16139).",
     "eu-mica": "EMT definition, Arts 23, 49(4), 50, 58(3). Authorisation, reserves, CASP conduct (Title V) not done.",
     "eu-tfr": "Art 14 only. Beneficiary-side Arts 16-17, intermediaries not done.",
     "eu-psd2": "Arts 64, 71, 73, 74 (with Veracash). Arts 69-70, 72, 88-89, access to accounts not done.",
@@ -31,7 +31,7 @@
     "eu-cj-2024-428": "Control test modelled (prohibition does not negate control).",
     "eu-cj-2015-375": "Durable-medium two-condition test modelled.",
     "eu-cj-2021-351": "Holding anchored (payer PSP must identify the beneficiary); stated in prose, not modelled.",
-    "us-bsa-msb": "1022.380(a)(3) agent exemption and (b)(3) 180-day initial registration only. Renewal, agent lists, SAR/CTR/recordkeeping in 1022.3xx not done.",
+    "us-bsa-msb": "Done: 1022.320 SAR ($2,000, 30 days), 1022.380 agent exemption, initial and renewal registration, agent-list revision date. Not done, with reason: AML program content (1022.210) is a standard (\"reasonably designed\").",
     "uk-emrs-2011": "Regs 39 (issue/redeem at par) and 45 (interest ban, issuer-only) only. Safeguarding (regs 20-24), authorisation thresholds not done.",
     "uk-crypto-regs-2026": "Commencement (25 Oct 2027), RAO art 9AZA and art 9M \"issues\" test only. Other new activities (dealing, arranging, safeguarding, staking), offer regime in the Schedules, and FCA rules (not in corpus) not done.",
     "hk-cap656": "s.4, s.5(1)(a), s.8, s.9 offering exceptions, Sch. 2 s.4(2) capital and s.5(2) reserve ≥ par. Redemption, HKMA guidelines and Gazette notices (not in corpus) not done.",
@@ -41,7 +41,7 @@
     "eu-ai-act": "Art 113 application dates (original vs consolidated after 2026/1744) and Annex III 5(b) quoted. Obligations are standards; not formalized.",
     "eu-l2-2024-1772": "Arts 8-9 (major incident: critical-service gate, Art 9(5)(b) alone, or two thresholds). Arts 10-12 (cyber threats, cross-border relevance) not done.",
     "eu-l2-2025-1140": "Art 2(1)(b)-(c) immutability conditions and Art 4 agreement retention (5 years, up to 7). The Annex record catalogue is not done.",
-    "us-fr-2026-21706": "12 CFR 15.10(c)(4) interest/yield, 15.11(a)(1)(iii), (a)(4), (b) reserve floor, withdrawal guard and eligibility, 15.12 redemption start and 2 business days, 15.12(d)(1) 10 % run notice, 15.23 self-custody exclusion, 15.41(a)(1) $5M de novo capital. Diversification (15.11(c)), custody subpart C, foreign issuers, approval procedures not done.",
+    "us-fr-2026-21706": "Done: 15.10(c)(4), 15.11(a)(1)(iii), (a)(4), (b), 15.12, 15.21(b)(2)(ii) control test (applied to MandateVault), 15.23, 15.30(b)(5) deemed approval, 15.41(a)(1). Not done, with reason: diversification (15.11(c)), risk management (15.13) and ongoing capital (15.41(a)(2)) are standards; foreign-issuer registration (15.31-32) is procedure.",
     "us-fr-2026-22809": "Withdrawal notice; anchored in US/TravelRule as evidence that the $3,000 threshold stands and that the CVC clarification was not adopted. Not a rule itself."
   },
   "not_formalized": {
@@ -53,7 +53,7 @@
     "eu-mifid2": "Investment-firm rules; out of disola's scope unless trading.",
     "eu-rts6": "Algorithmic-trading controls; mostly standards. Out of scope unless trading.",
     "eu-amld4": "Directive, binds via national law (not collected); superseded by AMLR from 2027-07-10.",
-    "hk-cap584": "Stored value facilities licensing perimeter. Read; same shape as Cap 656 s.8/s.9 (licence or exemption), and SVF definitions turn on \"stored value\" determinations. Low marginal value over the Cap 656 module; not formalized.",
+    "hk-cap584": "Stored value facilities licensing perimeter. Not read in detail; by its structure the same shape as Cap 656 s.8/s.9 (licence or exemption), and SVF definitions turn on \"stored value\" determinations. Low marginal value over the Cap 656 module; not formalized.",
     "jp-324AC0000000228": "Foreign exchange and sanctions framework; operative lists are in notices not in the corpus.",
     "jp-505M60000002048": "Read. Mostly pre-contract disclosure and conduct items for electronic payment instrument intermediaries (e.g. Art 62 fee disclosure). Descriptive, no thresholds; not formalized.",
     "jp-422M60000002004": "Cabinet Office Order on funds transfer providers. Procedural/disclosure; the type I/II/III caps are already modelled from the Act (jp-421). Not formalized.",
@@ -140,5 +140,11 @@
     "us-fr-2024-25079": "Adopting release for 12 CFR 1033; the codified text (us-cfpb-1033, eCFR) is what is modelled. Note: the CFPB opened a reconsideration (us-fr-2025-16139, ANPR, 2025-08-22); its outcome is not in the corpus.",
     "us-fr-2022-22670": "Adopting release for the 17a-4 amendments; the codified text (us-sec-17a-4) is what is modelled.",
     "us-fr-2010-28303": "Adopting release for 15c3-5; the codified rule (us-sec-15c3-5) is the item, and it is out of scope (see there)."
+  },
+  "read": {
+    "hk-cap584": "title",
+    "jp-505M60000002048": "headings",
+    "jp-422M60000002004": "title",
+    "jp-429M60000002007": "title"
   }
 }

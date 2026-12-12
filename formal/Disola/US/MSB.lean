@@ -140,4 +140,73 @@ def initialDeadline (established : Date) : Int := established.addDays 180
 theorem deadline_example :
     initialDeadline ⟨2027, 1, 18⟩ = (Date.mk 2027 7 17).toDays := by decide
 
+/-! ## Reporting: CTR (1010.311) and MSB SAR (1022.320) -/
+
+def src_currency : Source :=
+  { corpusId := "us-bsa-general", file := "regulations/us/us-bsa-general.xml"
+    sha256 := "4586f5963633a7698c42e66aeb0e0b8eb09f9c1bcb50cefcb9edd041ea6d67c8"
+    locator := "31 CFR 1010.100(m)"
+    quote := "The coin and paper money of the United States or of any other country that is designated as legal tender" }
+
+def src_ctr : Source :=
+  { corpusId := "us-bsa-general", file := "regulations/us/us-bsa-general.xml"
+    sha256 := "4586f5963633a7698c42e66aeb0e0b8eb09f9c1bcb50cefcb9edd041ea6d67c8"
+    locator := "31 CFR 1010.311"
+    quote := "which involves a transaction in currency of more than $10,000" }
+
+def src_sar_2000 : Source :=
+  { corpusId := "us-bsa-msb", file := "regulations/us/us-bsa-msb.xml"
+    sha256 := "fcd9c98d465b17ab3d88435373f0552b82d3bc6d9719a24702a892de27bfe627"
+    locator := "31 CFR 1022.320(a)(2)"
+    quote := "involves or aggregates funds or other assets of at least $2,000" }
+
+def src_sar_30 : Source :=
+  { corpusId := "us-bsa-msb", file := "regulations/us/us-bsa-msb.xml"
+    sha256 := "fcd9c98d465b17ab3d88435373f0552b82d3bc6d9719a24702a892de27bfe627"
+    locator := "31 CFR 1022.320(b)(3)"
+    quote := "no later than 30 calendar days after the date of the initial detection by the money services business of facts that may constitute a basis for filing a SAR" }
+
+def src_renewal : Source :=
+  { corpusId := "us-bsa-msb", file := "regulations/us/us-bsa-msb.xml"
+    sha256 := "fcd9c98d465b17ab3d88435373f0552b82d3bc6d9719a24702a892de27bfe627"
+    locator := "31 CFR 1022.380(b)(3)"
+    quote := "The registration form for a renewal period must be filed on or before the last day of the calendar year preceding the renewal period." }
+
+def src_agent_list : Source :=
+  { corpusId := "us-bsa-msb", file := "regulations/us/us-bsa-msb.xml"
+    sha256 := "fcd9c98d465b17ab3d88435373f0552b82d3bc6d9719a24702a892de27bfe627"
+    locator := "31 CFR 1022.380(d)(1)"
+    quote := "must be revised each January 1 for the immediately preceding 12-month period" }
+
+inductive Medium where
+  | cash | stablecoin | bankTransfer
+  deriving DecidableEq, Repr
+
+/-- CTR: only "currency" (coin and paper money). Cents. -/
+def ctrRequired (m : Medium) (cents : Nat) : Bool := m == .cash && decide (cents > 1000000)
+
+/-- A stablecoin is not "currency" in the 1010.100(m) sense, so a non-cash
+service never files CTRs, at any size. SARs are the reporting duty that
+bites. -/
+theorem no_ctr_for_stablecoin (c : Nat) : ctrRequired .stablecoin c = false := by
+  simp [ctrRequired]
+
+/-- MSB SAR: ≥ $2,000 involved or aggregated AND knows/suspects/has reason
+to suspect one of the listed grounds (a determination). Note: "at least",
+inclusive, unlike the CTR's "more than". -/
+def sarRequired (aggregateCents : Nat) (suspicion : Determination Bool) : Bool :=
+  decide (aggregateCents ≥ 200000) && suspicion.value
+
+theorem sar_boundary_inclusive : sarRequired 200000 ⟨true, "x"⟩ = true := by decide
+
+/-- An agent that splits a suspicious $2,500 payment into five $500 legs is
+still at the threshold: the test is "involves or aggregates". -/
+theorem split_legs_aggregate : sarRequired (5 * 50000) ⟨true, "x"⟩ = true := by decide
+
+/-- SAR filing deadline, days after initial detection. Unlike the bank SAR
+rule, the MSB text has no extension for an unidentified suspect (checked
+in 1022.320(b)(3)); violations needing immediate attention also require a
+phone call to law enforcement, not modelled. -/
+def sarDeadline (detectedDay : Nat) : Nat := detectedDay + 30
+
 end Disola.US.MSB

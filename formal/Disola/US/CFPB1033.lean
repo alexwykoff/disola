@@ -73,4 +73,52 @@ theorem literal_reading_overlaps :
 theorem neither_reading_is_complement (r : Receipts) : tier2Neither r = !tier1 r := by
   simp [tier2Neither, tier1]
 
+/-! ## Data provider interface performance (1033.311(c)(1)) -/
+
+def src_311c1 : Source :=
+  { corpusId := "us-cfpb-1033", file := "regulations/us/us-cfpb-1033.xml"
+    sha256 := "d1b862b5b26b8b391a8a0d2249eee91172d305199adf62ab7b7e1cf0fd30942d"
+    locator := "12 CFR 1033.311(c)(1)"
+    quote := "must be equal to or greater than 99.5 percent in each calendar month" }
+
+def src_311c1i : Source :=
+  { corpusId := "us-cfpb-1033", file := "regulations/us/us-cfpb-1033.xml"
+    sha256 := "d1b862b5b26b8b391a8a0d2249eee91172d305199adf62ab7b7e1cf0fd30942d"
+    locator := "12 CFR 1033.311(c)(1)(i)"
+    quote := "Any responses by and requests to the interface during scheduled downtime for the interface must be excluded respectively from the numerator and the denominator of the calculation." }
+
+/-- Monthly counts. Proper responses / requests ≥ 99.5 %, after excluding
+scheduled downtime (whose notice must be "reasonable": a determination). -/
+structure Month where
+  requests : Nat
+  proper : Nat
+  scheduledRequests : Nat
+  scheduledProper : Nat
+
+def rateOk (m : Month) (noticeReasonable : Determination Bool) : Bool :=
+  let req := if noticeReasonable.value then m.requests - m.scheduledRequests else m.requests
+  let ok := if noticeReasonable.value then m.proper - m.scheduledProper else m.proper
+  decide (1000 * ok ≥ 995 * req)
+
+/-- An outage that fails 1 % of a month's requests fails the floor if
+unscheduled, and passes if it was announced as scheduled downtime. For an
+agent relying on bank data, the floor says nothing about announced
+outages. -/
+theorem scheduled_downtime_rescues :
+    rateOk ⟨1000, 990, 10, 0⟩ ⟨false, "x"⟩ = false ∧ rateOk ⟨1000, 990, 10, 0⟩ ⟨true, "x"⟩ = true := by
+  decide
+
+/-! ## After revocation (1033.421(i)) -/
+
+def src_421i : Source :=
+  { corpusId := "us-cfpb-1033", file := "regulations/us/us-cfpb-1033.xml"
+    sha256 := "d1b862b5b26b8b391a8a0d2249eee91172d305199adf62ab7b7e1cf0fd30942d"
+    locator := "12 CFR 1033.421(i)(2)"
+    quote := "No longer use or retain covered data that was previously collected pursuant to the most recent authorization unless use or retention of that covered data remains reasonably necessary to provide the consumer's requested product or service" }
+
+/-- After revocation or lapse: collection must stop; retention survives only
+under the "reasonably necessary" determination. -/
+def mayCollectAfterRevocation : Bool := false
+def mayRetainAfterRevocation (reasonablyNecessary : Determination Bool) : Bool := reasonablyNecessary.value
+
 end Disola.US.CFPB1033

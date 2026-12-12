@@ -50,6 +50,7 @@ that is not formalized has a stated reason there.
 |---|---|---|
 | `US/RegE` | 12 CFR 1005.2(m), 1005.6(b) | agent given access never makes an "unauthorized" transfer until the bank is told; no fixed cap after the 60-day statement rule |
 | `US/RegEErrors` | 12 CFR 1005.11 | an agent overspend is an "error" only if the bank decides it is "incorrect"; no provisional credit, no 45-day extension |
+| `US/RegERecurring` | 12 CFR 1005.10, 1005.30-35 | recurring authorization needs the consumer's own authentication; variable amounts need 10 days' notice unless a range was chosen; remittance safe harbor needs ≤ 500 in both years; instant delivery empties the 30-minute cancellation right |
 | `US/TravelRule` | 31 CFR 1010.410(f), .430(d) | $3,000 inclusive threshold |
 | `US/Genius` | GENIUS Act §§2(22), 3(b), 4(a), 4(c)-(d), 20 | effective 2027-01-18 given the corpus; offer ban from 2028-07-18; $10B thresholds partition cleanly; interest ban binds issuers only |
 | `US/OFAC` | 31 CFR 501.601-.604 | 10-year records; reject-only enforcement cannot satisfy a blocking obligation |
@@ -76,7 +77,7 @@ that is not formalized has a stated reason there.
 | `Cross/Thresholds` | HK, CH, EU identification; US/UK retention | 10-year retention needed because of OFAC |
 | `EU/DORAMajor` | Delegated Reg 2024/1772 Arts 8-9 | malicious unauthorised access to a critical service is major on its own; otherwise two thresholds; one is never enough; boundaries strict |
 | `EU/MiCARecords` | Delegated Reg 2025/1140 Arts 2, 4 | append-only corrections keep prior content (same log design as 17a-4); agreement records 5 years, at most 7 |
-| `US/OCCStablecoin` | 12 CFR part 15 (OCC final rule, 91 FR 67000, effective 2027-01-18) | interest/yield ban still binds issuers only but now covers "use"; no 2-business-day clock for a holder who is not onboarded; self-custody exclusion lost by key control; $5M de novo floor; reserve withdrawals that pass the (a)(4) guard keep the 1:1 floor; T-bills over 93 days ineligible |
+| `US/OCCStablecoin` | 12 CFR part 15 (OCC final rule, 91 FR 67000, effective 2027-01-18) | interest/yield ban binds issuers only, in the statute's words; no 2-business-day clock for a holder who is not onboarded; self-custody exclusion lost by key control; $5M de novo floor; reserve withdrawals that pass the (a)(4) guard keep the 1:1 floor; T-bills over 93 days ineligible |
 | `Contract/MandateVault` | `contracts/MandateVault.sol` | tumbling window; disagrees with the SQL rule |
 
 ## Findings worth acting on
@@ -150,6 +151,17 @@ Each depends on the interpretation and assumptions in its module.
     not "unauthorized" (1005.2(m)), so the consumer's dispute right under
     1005.11 depends on the bank deciding it was an "incorrect" transfer, which
     the regulation does not define for this case.
+22. **MandateVault locks funds forever on revocation.** The contract has no
+    withdraw and no un-revoke; after `revoke()` no sequence of calls moves
+    value out (`funds_locked_after_revoke`). It also means only the agent key
+    can move funds, which meets the OCC rule's custody "control" test
+    (§15.21(b)(2)(ii)) for whoever holds that key.
+23. **Stablecoin payments never trigger a CTR; SARs do.** "Currency" is coin
+    and paper money; the MSB SAR threshold is $2,000 *aggregated* and
+    inclusive, so splitting into small legs does not avoid it.
+24. **An agent paying variable recurring bills on a US account** needs the
+    consumer's own authenticated authorization and, absent a range option,
+    10 days' written notice of each changed amount (1005.10(b), (d)).
 
 ## What is left out, and why
 
