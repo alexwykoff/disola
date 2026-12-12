@@ -42,7 +42,7 @@ There are three layers. Only the first two are machine-checked.
 ## What is covered
 
 Per-item status for all 191 corpus items is in [`COVERAGE.md`](COVERAGE.md):
-38 partly formalized, 126 not, 24 not in the corpus (links only or failed),
+40 partly formalized, 124 not, 24 not in the corpus (links only or failed),
 3 not applicable (licence terms). No item is formalized in full. Every item
 that is not formalized has a stated reason there.
 
@@ -73,6 +73,8 @@ that is not formalized has a stated reason there.
 | `TravelRule/Compare` | US, EU, UK, HK, JP, CH | no single threshold works; "send full always" is the only uniform policy; EU obliges, UK permits, others silent on self-hosted |
 | `JP/FundsTransfer` | PSA Art 36-2, Order Art 12-2 | type I/II/III caps ¥1,000,000 / ¥50,000 inclusive |
 | `Cross/Thresholds` | HK, CH, EU identification; US/UK retention | 10-year retention needed because of OFAC |
+| `EU/DORAMajor` | Delegated Reg 2024/1772 Arts 8-9 | malicious unauthorised access to a critical service is major on its own; otherwise two thresholds; one is never enough; boundaries strict |
+| `EU/MiCARecords` | Delegated Reg 2025/1140 Arts 2, 4 | append-only corrections keep prior content (same log design as 17a-4); agreement records 5 years, at most 7 |
 | `Contract/MandateVault` | `contracts/MandateVault.sol` | tumbling window; disagrees with the SQL rule |
 
 ## Findings worth acting on
@@ -129,6 +131,12 @@ Each depends on the interpretation and assumptions in its module.
 17. **AI Act dates moved.** Regulation 2026/1744 pushed Annex III high-risk
     obligations from 2026-08-02 to 2027-12-02; pre-July-2026 commentary is
     wrong on this.
+18. **A mandate bypass is a DORA major incident by itself.** Under 2024/1772
+    Art 8(1)(a), successful malicious unauthorised access to systems behind a
+    critical service, where it may result in data losses, is major with no
+    client, money or duration threshold.
+    For an EU financial entity using disola, a compromised agent getting past
+    the mandate check starts the 4-hour clock.
 
 ## What is left out, and why
 

@@ -26,3 +26,5 @@ import Disola.CH.Perimeter
 import Disola.JP.EPAgency
 import Disola.EU.AIAct
 import Disola.EU.SCAExemptions
+import Disola.EU.DORAMajor
+import Disola.EU.MiCARecords
