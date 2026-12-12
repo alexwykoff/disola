@@ -22,7 +22,7 @@ def norm(s):
 def main():
     lock = json.load(open(os.path.join(ROOT, "regulations", "lock.json")))
     lock_sha = {f["path"]: f["sha256"] for v in lock.values() for f in v.get("files", [])}
-    texts, failures, n = {}, [], 0
+    texts, failures, skipped, n = {}, [], [], 0
     for lean in sorted(glob.glob(os.path.join(ROOT, "formal", "Disola", "**", "*.lean"), recursive=True)):
         src = open(lean, encoding="utf-8").read()
         for m in re.finditer(r"def (\w+) : Source :=\s*\{(.*?)\}", src, re.S):
@@ -36,7 +36,11 @@ def main():
             quote = quote.replace('\\"', '"')
             full = os.path.join(ROOT, path)
             if not os.path.exists(full):
-                failures.append(f"{where}: {path} not found (UK texts are fetch-on-demand)"); continue
+                if path.startswith("regulations/uk/") and lock_sha.get(path) == sha:
+                    skipped.append(f"{where}: {path} is fetch-on-demand and not present; "
+                                   "run scripts/fetch_regulations.py --jur UK to check it")
+                    continue
+                failures.append(f"{where}: {path} not found"); continue
             actual = hashlib.sha256(open(full, "rb").read()).hexdigest()
             if actual != sha:
                 failures.append(f"{where}: sha256 in Lean {sha[:12]} != file {actual[:12]}")
@@ -44,11 +48,17 @@ def main():
                 failures.append(f"{where}: sha256 in lock.json {str(lock_sha.get(path))[:12]} != file {actual[:12]}")
             if path not in texts:
                 texts[path] = norm(open(full, encoding="utf-8").read())
-            if norm(quote) not in texts[path]:
+            q = norm(quote)
+            # Fallback for CJK texts, where markup boundaries split sentences:
+            # compare with all whitespace removed.
+            if q not in texts[path] and re.sub(r"\s", "", q) not in re.sub(r"\s", "", texts[path]):
                 failures.append(f"{where}: quote not found in {path}: {quote[:80]}...")
+    for f in skipped:
+        print("SKIP", f)
     for f in failures:
         print("FAIL", f)
-    print(f"{n} source anchors checked, {len(failures)} failures")
+    print(f"{n} source anchors, {n - len(skipped) - len(failures)} verified, "
+          f"{len(skipped)} skipped (file not present), {len(failures)} failures")
     sys.exit(1 if failures or n == 0 else 0)
 
 if __name__ == "__main__":

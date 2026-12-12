@@ -15,7 +15,7 @@ lake build          # needs elan; lean-toolchain pins Lean v4.36.0
 python3 ../scripts/check_formal_sources.py
 ```
 
-Core Lean only, no Mathlib. Builds in about a second. CI runs both steps (`lean`
+Core Lean only, no Mathlib. Builds in a few seconds. CI runs both steps (`lean`
 job in `.github/workflows/ci.yml`) and fails on any `sorry`, `axiom` or
 `native_decide`. The checked theorems use only Lean's standard axioms
 (`propext`, `Quot.sound`) or none.
@@ -27,7 +27,9 @@ There are three layers. Only the first two are machine-checked.
 1. **Quote → corpus.** Each clause carries a `Source` with a verbatim quote,
    the file and its SHA-256. `scripts/check_formal_sources.py` checks that the
    hash matches the file and `regulations/lock.json` and that the quote occurs
-   in the text. 17 anchors, 0 failures as of this commit.
+   in the text. 65 anchors, 0 failures as of this commit (5 UK anchors are
+   skipped in CI; see below). For Japanese text, where markup splits
+   sentences, the quote is also tried with all whitespace removed.
 2. **Theorems → definitions.** Lean checks every theorem against the
    definitions. That is real proof, but only *about the model*.
 3. **Definition → law. Not checked by anything.** Whether `unauthorized`
@@ -39,58 +41,80 @@ There are three layers. Only the first two are machine-checked.
 
 ## What is covered
 
-| Module | Source (corpus id, version) | Formalized | Main theorems |
-|---|---|---|---|
-| `US/RegE.lean` | `us-reg-e`, eCFR as of 2026-12-09 | §1005.2(m) "unauthorized EFT" and exclusions; comment 2(m)-2; §1005.6(b)(1)-(3),(6) liability caps | furnished-and-not-notified ⇒ never "unauthorized"; $50 / $500 caps; **no fixed cap once the 60-day statement rule is missed**; state/contract cap respected |
-| `US/TravelRule.lean` | `us-bsa-general`, eCFR as of 2026-12-09 | 31 CFR 1010.410(f)(1) fields, $3,000 threshold; 1010.430(d) 5-year retention | below $3,000 nothing required; boundary at exactly $3,000.00 |
-| `EU/TFR.lean` | `eu-tfr`, OJ original (authentic) | Reg 2023/1113 Art 14(1)-(2), 14(5) | info at any amount; EUR 1,000 is "exceeding", so exactly 1,000.00 does not trigger; **EU/US gap: a 1-cent transfer needs originator info in the EU model and nothing in the US model** |
-| `EU/PSD2.lean` | `eu-psd2`, OJ original; quotes also in consolidated 2025-01-17 | Art 64 consent, 71(1) 13 months, 73(1) refund deadline, 74 payer liability | without fraud, nothing after notice; without fraud or gross negligence ≤ EUR 50; no SCA ⇒ payer bears nothing |
-| `EU/SCALowValue.lean` | `eu-sca-rts`, OJ original; quote also in consolidated 2023-09-12 | Delegated Reg 2018/389 Art 16 | **the "(a) and (b) or (c)" text has two readings that give different answers** (EUR 10,000 first payment is exempt under one); EUR 30 ceiling under the other |
-| `Contract/MandateVault.lean` | `contracts/MandateVault.sol` (hand translation) | `pay`, `revoke` | successful pay ⇒ agent, approved payee, ≤ per-tx limit, not revoked; `spentInPeriod ≤ periodLimit` preserved; revoke blocks all pays; **tumbling window: 2× the period limit in 2 seconds**; **contract accepts a trace the SQL sliding-window rule rejects** |
+Per-item status for all 191 corpus items is in [`COVERAGE.md`](COVERAGE.md):
+24 partly formalized, 140 not, 24 not in the corpus (links only or failed),
+3 not applicable (licence terms). No item is formalized in full.
+
+| Module | Source | Main results |
+|---|---|---|
+| `US/RegE` | 12 CFR 1005.2(m), 1005.6(b) | agent given access never makes an "unauthorized" transfer until the bank is told; no fixed cap after the 60-day statement rule |
+| `US/TravelRule` | 31 CFR 1010.410(f), .430(d) | $3,000 inclusive threshold |
+| `US/Genius` | GENIUS Act §§2(22), 3(b), 4(a), 4(c)-(d), 20 | effective 2027-01-18 given the corpus; offer ban from 2028-07-18; $10B thresholds partition cleanly; interest ban binds issuers only |
+| `US/OFAC` | 31 CFR 501.601-.604 | 10-year records; reject-only enforcement cannot satisfy a blocking obligation |
+| `US/SEC17a4` | 17 CFR 240.17a-4(a), (f)(2) | append-only log preserves every prefix |
+| `US/CFPB1033` | 12 CFR 1033.421(b), .121(b) | one-year authorization cap; literal compliance tiers overlap |
+| `EU/TFR` | Reg 2023/1113 Art 14 | info at any amount; EUR 1,000 "exceeding" |
+| `EU/PSD2` | Directive 2015/2366 Arts 64, 71, 73, 74 + *Veracash* | **my first notification model overstated payer rights**; corrected per C-665/23 |
+| `EU/SCALowValue` | Delegated Reg 2018/389 Arts 16, 18 | Art 16 ambiguous; TRA ETV monotone, never above EUR 500, any risk flag blocks |
+| `EU/MiCA` | Reg 2023/1114 Arts 3, 23, 49, 50, 58(3) | USD EMTs fall under the means-of-exchange cap; gap between trigger and plan target; interest ban reaches CASPs |
+| `EU/AMLR` | Reg 2024/1624 Art 19 (from 2027-07-10) | CASPs always identify; doubt about who is acting triggers full CDD |
+| `EU/Incidents` | Delegated Reg 2025/301 Art 5; GDPR Art 33 | classifying later can leave more time to file |
+| `EU/VerificationOfPayee` | Reg 260/2012 Art 5c (via Reg 2024/886) | once the PSP verified, the payer bears a wrong-payee loss whatever the agent did |
+| `EU/CaseLaw` | C-409/22, C-245/18 | a private mandate is not a payment instrument; formal regularity of a mandate does not prove consent |
+| `UK/PSRs` | SI 2017/752 reg 77 | distance-contract limb: payer bears nothing absent fraud; diverges from PSD2 on same facts |
+| `TravelRule/Compare` | US, EU, UK, HK, JP, CH | no single threshold works; "send full always" is the only uniform policy; EU obliges, UK permits, others silent on self-hosted |
+| `JP/FundsTransfer` | PSA Art 36-2, Order Art 12-2 | type I/II/III caps ¥1,000,000 / ¥50,000 inclusive |
+| `Cross/Thresholds` | HK, CH, EU identification; US/UK retention | 10-year retention needed because of OFAC |
+| `Contract/MandateVault` | `contracts/MandateVault.sol` | tumbling window; disagrees with the SQL rule |
 
 ## Findings worth acting on
 
-These are consequences of the models. Each depends on the interpretation and
-assumptions stated in its module.
+Each depends on the interpretation and assumptions in its module.
 
-1. **MandateVault's period limit is a tumbling window, not "rolling" as its
-   comment says.** An agent can spend `periodLimit` just before the window
-   ends and `periodLimit` again just after. The Supabase rule is a true
-   sliding window, so the two enforcement layers disagree. Proved on a
-   concrete trace (`contract_trace_violates_sql_rule`).
-2. **Under Reg E, an agent the consumer furnished with access never makes an
-   "unauthorized" transfer until the consumer notifies the financial
-   institution.** Comment 2(m)-2: the consumer "is fully liable" when the
-   person exceeds the authority given. An on-chain `revoke()` is not that
-   notice. Only matters if Reg E applies to the flow at all; the corpus thread
-   found the CFPB withdrew its proposal to extend Reg E to stablecoin wallets.
-3. **The EU text has no equivalent answer.** PSD2 Art 64 makes "authorised"
-   turn on consent to *this* transaction, and says nothing on whether a
-   mandate given to an agent is consent to out-of-mandate transactions. That
-   is left as a `Determination`, not resolved.
-4. **US and EU travel-rule triggers differ in threshold and in boundary
-   (≥ $3,000 vs > EUR 1,000 for the self-hosted check vs no threshold for
-   CASP info).** One switch cannot serve both.
-5. **SCA Art 16 is ambiguous as written.** I used (a) ∧ ((b) ∨ (c)); I did not
-   verify which reading supervisors take.
+1. **MandateVault's period limit is a tumbling window**, not "rolling" as its
+   comment says, and disagrees with the Supabase sliding window.
+2. **Reg E puts an agent's overspend on the consumer** until the bank is told;
+   an on-chain revoke is not that notice. Only if Reg E applies at all.
+3. **The EU leans the same way by a different route.** C-409/22 says a mandate
+   is not itself a payment instrument and its formal validity does not prove
+   consent. A disola mandate the PSP never agreed to sits outside the PSD2
+   lost/stolen-instrument regime.
+4. **Wrong-payee losses fall on the payer once the PSP verified the payee**
+   (IPR Art 5c(8)). The agent is the one reading the mismatch warning, so
+   disola's own payee checks are the only protection left.
+5. **Sanctions: refusing is not always enough.** If a target has an interest,
+   OFAC requires blocking and a report in 10 business days. disola can only
+   revert. Program law decides; not in the corpus.
+6. **Records: 10 years, not 5**, because of OFAC §501.601.
+7. **Travel rule: there is no common threshold.** One-cent transfers need full
+   information in the EU, Japan and (unverified) Switzerland, basic in the UK
+   and Hong Kong, nothing in the US.
+8. **Stablecoin interest: US and EU diverge.** GENIUS binds issuers only; MiCA
+   Art 50(2) binds CASPs too.
+9. **MiCA's means-of-exchange cap reaches USD stablecoins** in the EU (Art
+   58(3)), with a gap between when it triggers and what the remediation plan
+   must reach.
+10. **DORA's initial-notification clock rewards slower classification**: classify
+    at hour 23 and you have one hour; at hour 25, four.
+11. **Drafting defects surfaced by formalizing:** SCA Art 16 "and ... or",
+    CFPB 1033.121(b)(2)(ii) "both", MiCA Art 23 "higher than" vs "below".
+12. **My own error, caught by reading case law:** the first PSD2 model let a
+    payer claim any time within 13 months. *Veracash* (C-665/23, 2025) says
+    undue delay alone can cost the right. Case law is where the formal models
+    are most likely to be wrong: 3 of 41 judgments are formalized, and the rest were screened by keyword in their operative parts only.
 
 ## What is left out, and why
 
-- **Everything else in the corpus** (~185 items). This is a start, chosen for
-  what bears directly on disola and is rule-shaped.
-- **MiCA, GENIUS Act definitions and reserve rules.** Definitions such as
-  "payment stablecoin" are classification tests with open terms; worth doing
-  next as `Determination`-heavy predicates, but not first.
-- **UK texts.** Fetch-on-demand, not committed, so quotes could not be anchored
-  in CI.
-- **Singapore.** No primary text in the corpus.
-- **Standards-based rules** (best execution, "reasonable" supervision, FINRA
-  3110, SEC 15c3-5 "reasonably designed"): little to formalize beyond naming
-  the judgment.
-- **Member-state transpositions of PSD2.** A directive binds through national
-  law, which this does not read.
-- **Valuation.** Every threshold assumes the caller supplies the fiat value of
-  a token transfer.
+See `COVERAGE.md` for the item-by-item reasons. In short: level 2 acts on forms
+and fees have nothing to formalize; proposed US rules are not law; most court
+judgments were screened by keyword only; open standards ("reasonably
+designed", "appropriate") are named as `Determination`s rather than
+formalized; national transpositions of EU directives, Singapore's statute, and
+guidance and private rulebooks are not in the corpus.
+
+**UK anchors (5) are checked only where the UK texts have been fetched**
+(`python3 scripts/fetch_regulations.py --jur UK`). CI does not fetch them and
+reports them as skipped.
 
 ## Unverified
 
@@ -99,5 +123,8 @@ assumptions stated in its module.
 - Which SCA Art 16 reading the EBA takes.
 - That FinCEN treats stablecoin transfers as "transmittals of funds" under
   1010.410 (FinCEN guidance is link-only in the corpus).
-- That the CI `lean` job passes on GitHub: it was written here but has not run
-  yet. `lake build` and the anchor check were run locally with Lean 4.36.0.
+- Whether the CFPB 1033 compliance dates still stand (the eCFR text is what
+  is modelled).
+- That no GENIUS Act final implementing rule predates 2026-09-20 outside the
+  corpus.
+- That OFAC's 10-year period replaced a 5-year one.

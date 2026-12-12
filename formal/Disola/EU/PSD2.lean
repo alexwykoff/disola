@@ -89,8 +89,46 @@ theorem withdrawn_series_unauthorised (c : Consent) (h : c.seriesConsentWithdraw
 unless the PSP failed to provide the Title III information. -/
 def notificationLimitMonths : Nat := 13
 
+/-- **Superseded; kept to show the error.** This first version checked only
+the 13-month outer limit. It ignores "without undue delay", which the Court
+of Justice held in *Veracash* (below) is a separate condition. -/
 def rectificationAvailable (monthsSinceDebit : Nat) (pspFailedTitleIIIInfo : Bool) : Bool :=
   pspFailedTitleIIIInfo || decide (monthsSinceDebit ≤ notificationLimitMonths)
+
+def src_veracash : Source :=
+  { corpusId := "eu-cj-2023-665", file := "regulations/eu/case-law/eu-cj-2023-665.xhtml"
+    sha256 := "0a2d603863f11db380b5842c73c20cf813133c085948c63c6421446c50593182"
+    locator := "CJEU C-665/23 Veracash, judgment of 2025-08-01, operative part 1-2"
+    quote := "that payer is – in principle and except where that payer has acted fraudulently – to be deprived of his or her right to obtain actual rectification of that transaction only if he or she delayed in notifying it to his or her payment service provider with intent or gross negligence" }
+
+/-- Art 71(1) as read by *Veracash* (C-665/23, 2025-08-01). The judgment
+interprets PSD1 Art 58; PSD2 Art 71(1) has the same two conditions, so
+applying it to PSD2 is my inference, not the Court's holding.
+
+* Outside 13 months (and the PSP gave the Title III information): no right.
+* Within 13 months, lost/stolen/misappropriated instrument: lost only if the
+  delay was intentional or grossly negligent (operative part 2), or fraud.
+* Within 13 months, other cases: lost if notification was not "without undue
+  delay" (operative part 1, "in principle"). -/
+def rectificationVeracash (monthsSinceDebit : Nat) (pspFailedTitleIIIInfo : Bool)
+    (lostStolenMisappropriated : Bool) (undueDelay : Determination Bool)
+    (delayIntentOrGrossNegligence : Determination Bool) (fraud : Determination Bool) : Bool :=
+  if !pspFailedTitleIIIInfo && monthsSinceDebit > notificationLimitMonths then false
+  else if fraud.value then false
+  else if lostStolenMisappropriated then !(undueDelay.value && delayIntentOrGrossNegligence.value)
+  else !undueDelay.value
+
+/-- **The first model overstated the payer's rights.** Notified at month 2,
+with undue delay, not a lost/stolen instrument: the 13-month-only model says
+rectification is available; *Veracash* says it is not. -/
+theorem first_model_overstated :
+    rectificationAvailable 2 false = true ∧
+    rectificationVeracash 2 false false ⟨true, "x"⟩ ⟨false, "x"⟩ ⟨false, "x"⟩ = false := by decide
+
+/-- For a lost or stolen instrument, mere (non-negligent) delay inside 13
+months does not cost the payer the right. -/
+theorem lost_stolen_mere_delay_ok :
+    rectificationVeracash 6 false true ⟨true, "x"⟩ ⟨false, "x"⟩ ⟨false, "x"⟩ = true := by decide
 
 /-- Latest refund: end of the next business day after noting or notification,
 counting business days from 0 = the day of noting. Fraud-suspicion carve-out:
