@@ -2789,6 +2789,44 @@
       }
     ]
   },
+  "sg-fsma-2022-pt9-thirdparty": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-12T21:37:41+00:00",
+    "version": {
+      "provenance": "third-party, unverified",
+      "repo": "dacheah/digital-asset-law-corpus",
+      "commit": "ea7b7ad38d92c7d9a6e29903631069769398964a",
+      "upstream_claims": {
+        "source_url": "https://sso.agc.gov.sg/Act/FSMA2022",
+        "retrieval_date": "2026-07-10",
+        "retrieved_by": "upstream maintainer, official SSO PDF scoped to Part 9",
+        "original_sha256": "6ac69f471b29eed02591b89502a9a82cfefdf88814e49806d3a1c5507f13f8fc"
+      }
+    },
+    "files": [
+      {
+        "path": "regulations/third-party/sg/sg-fsma-2022-pt9-thirdparty.original.pdf",
+        "url": "https://raw.githubusercontent.com/dacheah/digital-asset-law-corpus/ea7b7ad38d92c7d9a6e29903631069769398964a/authoritative/sg/act/fsma-2022-dtsp/2025-06-30/original.pdf",
+        "content_type": "application/octet-stream",
+        "bytes": 212019,
+        "sha256": "6ac69f471b29eed02591b89502a9a82cfefdf88814e49806d3a1c5507f13f8fc"
+      },
+      {
+        "path": "regulations/third-party/sg/sg-fsma-2022-pt9-thirdparty.text.txt",
+        "url": "https://raw.githubusercontent.com/dacheah/digital-asset-law-corpus/ea7b7ad38d92c7d9a6e29903631069769398964a/authoritative/sg/act/fsma-2022-dtsp/2025-06-30/text.txt",
+        "content_type": "text/plain",
+        "bytes": 100783,
+        "sha256": "de7ddacd78acbd0ecf9aad4228a28c19fabaa92980c857c11b4dc116f378eac9"
+      },
+      {
+        "path": "regulations/third-party/sg/sg-fsma-2022-pt9-thirdparty.metadata.yaml",
+        "url": "https://raw.githubusercontent.com/dacheah/digital-asset-law-corpus/ea7b7ad38d92c7d9a6e29903631069769398964a/authoritative/sg/act/fsma-2022-dtsp/2025-06-30/metadata.yaml",
+        "content_type": "text/plain",
+        "bytes": 3099,
+        "sha256": "b7ddf712fe76df9e378e3aa5875b9fefe2a36d10b9f7d5727d3df08cb4549117"
+      }
+    ]
+  },
   "sg-mas-epug": {
     "status": "index-only",
     "checked_at": "2026-12-11T19:40:45+00:00",
@@ -2813,6 +2851,45 @@
     "status": "failed",
     "attempted_at": "2026-12-11T21:05:50+00:00",
     "error": "GET https://sso.agc.gov.sg/Act/PSA2019 failed: curl=0 http=403 "
+  },
+  "sg-psa-2019-thirdparty": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-12T21:37:41+00:00",
+    "version": {
+      "provenance": "third-party, unverified",
+      "repo": "dacheah/digital-asset-law-corpus",
+      "commit": "ea7b7ad38d92c7d9a6e29903631069769398964a",
+      "upstream_claims": {
+        "source_url": "https://sso.agc.gov.sg/Act/PSA2019",
+        "retrieval_date": "2026-07-09",
+        "retrieved_by": "upstream maintainer, manual SSO download",
+        "original_sha256": "ff3594e4389a9baf617b966a6a35c8dc716b6e9479e75c0a5c4f8873838a0efa",
+        "upstream_verification": "verified by upstream maintainer (pdftotext subset check)"
+      }
+    },
+    "files": [
+      {
+        "path": "regulations/third-party/sg/sg-psa-2019-thirdparty.original.pdf",
+        "url": "https://raw.githubusercontent.com/dacheah/digital-asset-law-corpus/ea7b7ad38d92c7d9a6e29903631069769398964a/authoritative/sg/act/payment-services-2019/2026-07-09/original.pdf",
+        "content_type": "application/octet-stream",
+        "bytes": 601413,
+        "sha256": "ff3594e4389a9baf617b966a6a35c8dc716b6e9479e75c0a5c4f8873838a0efa"
+      },
+      {
+        "path": "regulations/third-party/sg/sg-psa-2019-thirdparty.text.txt",
+        "url": "https://raw.githubusercontent.com/dacheah/digital-asset-law-corpus/ea7b7ad38d92c7d9a6e29903631069769398964a/authoritative/sg/act/payment-services-2019/2026-07-09/text.txt",
+        "content_type": "text/plain",
+        "bytes": 345365,
+        "sha256": "8eedd2cf46b2b72a75b960d5711096faae6bf337a723cb10b97049ed09badc21"
+      },
+      {
+        "path": "regulations/third-party/sg/sg-psa-2019-thirdparty.metadata.yaml",
+        "url": "https://raw.githubusercontent.com/dacheah/digital-asset-law-corpus/ea7b7ad38d92c7d9a6e29903631069769398964a/authoritative/sg/act/payment-services-2019/2026-07-09/metadata.yaml",
+        "content_type": "text/plain",
+        "bytes": 4640,
+        "sha256": "5c0c5f496c17d3d2e4e9e88776fb961d21c1f08886cc2e66bcf3793e9bddafce"
+      }
+    ]
   },
   "uk-crypto-regs-2026": {
     "status": "fetched",

@@ -13,7 +13,8 @@
     "unverified": "Reuse terms not verified. Link only until checked.",
     "hkma-noncommercial": "HKMA Terms and Conditions of Use: reproduction only for non-commercial purposes, unmodified, with attribution (checked 2026-12-11). disola is commercial, so link only.",
     "finma-consent": "FINMA terms and conditions: 'Any reproduction requires the prior written consent of the copyright holder' (checked 2026-12-11). Link only.",
-    "cjeu-reproduction": "CJEU copyright page: 'You may reproduce the judicial decisions found in the case-law database', noting they may contain third-party works (checked 2026-12-11). No statement on commercial use."
+    "cjeu-reproduction": "CJEU copyright page: 'You may reproduce the judicial decisions found in the case-law database', noting they may contain third-party works (checked 2026-12-11). No statement on commercial use.",
+    "sg-sso-terms-via-third-party": "SSO Terms of Use cl. 13: reproduction permitted with the notice 'Singapore legislation is subject to copyright of the Singapore Government'; automated extraction only 05:00-07:00 Singapore time; permission revocable (cl. 14). Copy obtained from a third-party repository, not from SSO; the SSO terms still govern reuse."
   },
   "items": [
     {
@@ -3196,6 +3197,74 @@
       "licence": "sg-sso-terms",
       "notes": "SSO returned HTTP 403 to a plain request on 2026-12-11 19:17 UTC (03:17 SGT, outside the 05:00-07:00 SGT automated-access window). Retry inside the window.",
       "redistribute": true
+    },
+    {
+      "id": "sg-psa-2019-thirdparty",
+      "jurisdiction": "SG",
+      "title": "Payment Services Act 2019 (third-party copy)",
+      "citation": "Act 2 of 2019, SSO current version as at 2026-07-09 (per upstream)",
+      "topics": [
+        "licensing",
+        "stablecoin",
+        "aml"
+      ],
+      "status": "UNVERIFIED third-party copy",
+      "kind": "thirdparty",
+      "dir": "third-party/sg",
+      "params": {
+        "repo": "dacheah/digital-asset-law-corpus",
+        "commit": "ea7b7ad38d92c7d9a6e29903631069769398964a",
+        "files": [
+          "authoritative/sg/act/payment-services-2019/2026-07-09/original.pdf",
+          "authoritative/sg/act/payment-services-2019/2026-07-09/text.txt",
+          "authoritative/sg/act/payment-services-2019/2026-07-09/metadata.yaml"
+        ],
+        "upstream_claims": {
+          "source_url": "https://sso.agc.gov.sg/Act/PSA2019",
+          "retrieval_date": "2026-07-09",
+          "retrieved_by": "upstream maintainer, manual SSO download",
+          "original_sha256": "ff3594e4389a9baf617b966a6a35c8dc716b6e9479e75c0a5c4f8873838a0efa",
+          "upstream_verification": "verified by upstream maintainer (pdftotext subset check)"
+        }
+      },
+      "official_url": "https://sso.agc.gov.sg/Act/PSA2019",
+      "licence": "sg-sso-terms-via-third-party",
+      "redistribute": true,
+      "provenance": "third-party-unverified",
+      "notes": "From dacheah/digital-asset-law-corpus (CC BY 4.0 compilation; source text keeps SSO terms). The PDF's metadata (Aspose.Words, 184 pages, created 2026-07-09) matches SSO's PDF generator. Not compared with SSO by disola: SSO refuses this environment. Five months old: amendments after 2026-07-09 are missing."
+    },
+    {
+      "id": "sg-fsma-2022-pt9-thirdparty",
+      "jurisdiction": "SG",
+      "title": "Financial Services and Markets Act 2022, Part 9: Digital Token Service Providers (third-party copy)",
+      "citation": "Act 18 of 2022, Part 9 (ss. 136-167), commenced 2025-06-30 (per upstream)",
+      "topics": [
+        "licensing",
+        "aml"
+      ],
+      "status": "UNVERIFIED third-party copy",
+      "kind": "thirdparty",
+      "dir": "third-party/sg",
+      "params": {
+        "repo": "dacheah/digital-asset-law-corpus",
+        "commit": "ea7b7ad38d92c7d9a6e29903631069769398964a",
+        "files": [
+          "authoritative/sg/act/fsma-2022-dtsp/2025-06-30/original.pdf",
+          "authoritative/sg/act/fsma-2022-dtsp/2025-06-30/text.txt",
+          "authoritative/sg/act/fsma-2022-dtsp/2025-06-30/metadata.yaml"
+        ],
+        "upstream_claims": {
+          "source_url": "https://sso.agc.gov.sg/Act/FSMA2022",
+          "retrieval_date": "2026-07-10",
+          "retrieved_by": "upstream maintainer, official SSO PDF scoped to Part 9",
+          "original_sha256": "6ac69f471b29eed02591b89502a9a82cfefdf88814e49806d3a1c5507f13f8fc"
+        }
+      },
+      "official_url": "https://sso.agc.gov.sg/Act/FSMA2022",
+      "licence": "sg-sso-terms-via-third-party",
+      "redistribute": true,
+      "provenance": "third-party-unverified",
+      "notes": "Part 9 only. Licenses digital token service providers, including Singapore-based firms serving only overseas customers. Same provenance caveats as sg-psa-2019-thirdparty."
     },
     {
       "id": "sg-mas-psn02",
