@@ -119,4 +119,51 @@ theorem distributor_not_issuing (f : IssueFacts)
 def isDepositCarveOut (immediatelyExchanged : Determination Bool) : Bool :=
   immediatelyExchanged.value
 
+/-! ## EMRs reg 13 (small EMI) and reg 21 (safeguarding option 1) -/
+
+def src_emr_13_3 : Source :=
+  { corpusId := "uk-emrs-2011", file := "regulations/uk/uk-emrs-2011.xml"
+    sha256 := "1b28d13ad7ef759f2484131d37168e5d822ae0994eb77d1078755138906c5c36"
+    locator := "EMRs 2011 reg 13(3)"
+    quote := "must not generate average outstanding electronic money that exceeds 5,000,000 euro" }
+
+def src_emr_13_4 : Source :=
+  { corpusId := "uk-emrs-2011", file := "regulations/uk/uk-emrs-2011.xml"
+    sha256 := "1b28d13ad7ef759f2484131d37168e5d822ae0994eb77d1078755138906c5c36"
+    locator := "EMRs 2011 reg 13(4)"
+    quote := "The monthly average over the period of 12 months preceding the application of the total amount of relevant payment transactions must not exceed 3,000,000 euro." }
+
+def src_emr_13_4A : Source :=
+  { corpusId := "uk-emrs-2011", file := "regulations/uk/uk-emrs-2011.xml"
+    sha256 := "1b28d13ad7ef759f2484131d37168e5d822ae0994eb77d1078755138906c5c36"
+    locator := "EMRs 2011 reg 13(4A)"
+    quote := "The business to which the application relates must not include the provision of account information services or payment initiation services." }
+
+def src_emr_21_2 : Source :=
+  { corpusId := "uk-emrs-2011", file := "regulations/uk/uk-emrs-2011.xml"
+    sha256 := "1b28d13ad7ef759f2484131d37168e5d822ae0994eb77d1078755138906c5c36"
+    locator := "EMRs 2011 reg 21(2)"
+    quote := "Where the institution continues to hold the relevant funds at the end of the business day following the day on which they were received it must" }
+
+/-- Reg 13(3)-(4A) small EMI registration conditions (euro, whole units).
+Governance and capital conditions in 13(5)-(10) are inputs collapsed into
+`otherConditions`. -/
+def smallEmiEligible (avgOutstandingEmoney avgMonthlyPayments : Nat) (aisOrPis : Bool)
+    (otherConditions : Determination Bool) : Bool :=
+  decide (avgOutstandingEmoney ≤ 5000000) && decide (avgMonthlyPayments ≤ 3000000) && !aisOrPis
+    && otherConditions.value
+
+/-- An e-money business that also offers payment initiation (an agent
+initiating payments from users' bank accounts) cannot be a small EMI, at
+any size. -/
+theorem payment_initiation_excludes_small_emi (a b : Nat) (o : Determination Bool) :
+    smallEmiEligible a b true o = false := by
+  simp [smallEmiEligible]
+
+/-- Reg 21(2): business days after receipt for which funds may sit
+unprotected but segregated; after the end of the next business day they
+must be in a safeguarding account or relevant assets. -/
+def safeguardingPlacementOk (businessDaysHeld : Nat) (placed : Bool) : Bool :=
+  decide (businessDaysHeld ≤ 1) || placed
+
 end Disola.UK.Stablecoin

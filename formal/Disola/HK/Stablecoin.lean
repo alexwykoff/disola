@@ -143,4 +143,20 @@ def capitalOk (isAuthorizedInstitution : Bool) (paidUpHkdCents : Nat)
 theorem capital_boundary :
     capitalOk false 2500000000 ⟨false, "x"⟩ = true ∧ capitalOk false 2499999999 ⟨false, "x"⟩ = false := by decide
 
+/-! ## Sch. 2 s. 6: redemption -/
+
+def src_red_2 : Source :=
+  { corpusId := "hk-cap656", file := "regulations/hk/hk-cap656.en.xml"
+    sha256 := "d31629f86cf475d5a835646dd7dfe0f75e6ae2f4eaffe171ebe9ecb593f9dd4f"
+    locator := "Cap. 656 Sch. 2 s. 6(2)"
+    quote := "honour the request as soon as practicable by paying the holder the par value of the specified stablecoin, after deducting any fees mentioned in subsection (1)(c)" }
+
+/-- Amount paid on a valid request (cents of the reference asset): par less
+a fee that must be "reasonable" (a determination). An unreasonable fee
+is a breach; the model returns `none` for that case. Timing is "as soon
+as practicable": no fixed clock, unlike the OCC rule's 2 business days
+(`Disola.US.OCCStablecoin`). -/
+def redemptionPayout (par fee : Nat) (feeReasonable : Determination Bool) : Option Nat :=
+  if feeReasonable.value then some (par - fee) else none
+
 end Disola.HK.Stablecoin

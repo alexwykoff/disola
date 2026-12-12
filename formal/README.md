@@ -80,6 +80,7 @@ that is not formalized has a stated reason there.
 | `US/OCCStablecoin` | 12 CFR part 15 (OCC final rule, 91 FR 67000, effective 2027-01-18) | interest/yield ban binds issuers only, in the statute's words; no 2-business-day clock for a holder who is not onboarded; self-custody exclusion lost by key control; $5M de novo floor; reserve withdrawals that pass the (a)(4) guard keep the 1:1 floor; T-bills over 93 days ineligible |
 | `EU/MiCACasp` | MiCA Arts 3(1)(17), 54, 70(3), 75(8), 143(3) | controlling the means of access is custody; liability capped at value at loss; no transitional cover left |
 | `EU/PSD2Execution` | PSD2 Arts 69(2), 70(1)(e), 72, 83(1), 88 | the payer never bears the burden of proof; a log entry alone proves nothing; wrong IBAN supplied by the agent removes Art 89 liability |
+| `JP/EPI` | PSA Art 2(10), 62-3 | buying a stablecoin as agent (代理) for users needs registration even without custody |
 | `Contract/MandateVault` | `contracts/MandateVault.sol` | tumbling window; disagrees with the SQL rule |
 
 ## Findings worth acting on
@@ -175,6 +176,17 @@ Each depends on the interpretation and assumptions in its module.
 27. **Holding the agent key can be MiCA custody** (Art 3(1)(17): "controlling
     ... the means of access"), whether or not the operator ever holds the
     assets in its own wallet.
+28. **UK: exact-amount pull mandates give up the 8-week refund right**
+    (PSRs regs 79-80); open "up to" mandates keep it when a pull surprises.
+    And at exactly £800 a crypto transfer triggers CDD while a fiat transfer
+    does not (MLRs reg 27(1)(b) vs (7E)).
+29. **Japan needs a contract with every bank an agent touches** (Banking Act
+    Art 52-61-10), allocating liability for user losses; the EU forbids
+    making PIS/AIS depend on such a contract (PSD2 Art 66(5), 67(4)).
+30. **A UK small EMI cannot offer payment initiation or account information**
+    (EMRs reg 13(4A)), so an agent product built on PIS needs full
+    authorisation or a separate registration, whatever its size.
+
 
 ## What is left out, and why
 

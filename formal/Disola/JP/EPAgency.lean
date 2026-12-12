@@ -72,4 +72,36 @@ theorem read_only_agent_needs_registration :
              obtainsAccountInfo := true, excludedByOrdinance := ⟨false, "x"⟩,
              asBusiness := ⟨true, "x"⟩ } false = false := by decide
 
+/-! ## Art 52-61-10: a contract with each bank, first -/
+
+def src_52_61_10 : Source :=
+  { corpusId := "jp-356AC0000000059", file := "regulations/jp/jp-356AC0000000059.xml"
+    sha256 := "afd5d7a085de6bb6b486854ac77bad427ffa7e54686248727bf52952aa4bcdfc"
+    locator := "銀行法 第五十二条の六十一の十第一項"
+    quote := "それぞれ当該各号の銀行との間で、電子決済等代行業に係る契約を締結し、これに従つて当該銀行に係る電子決済等代行業を営まなければならない。" }
+
+def src_52_61_10_2 : Source :=
+  { corpusId := "jp-356AC0000000059", file := "regulations/jp/jp-356AC0000000059.xml"
+    sha256 := "afd5d7a085de6bb6b486854ac77bad427ffa7e54686248727bf52952aa4bcdfc"
+    locator := "銀行法 第五十二条の六十一の十第二項第一号"
+    quote := "利用者に損害が生じた場合における当該損害についての当該銀行と当該電子決済等代行業者との賠償責任の分担に関する事項" }
+
+/-- Before acting against a given bank, a registered agent needs a contract
+with *that* bank, and the contract must allocate liability for user losses
+between bank and agent (and be published, 52-61-10(3)). -/
+def mayActAgainstBank (registered : Bool) (contractWithThisBank : Bool) (allocatesLiability : Bool) : Bool :=
+  registered && contractWithThisBank && allocatesLiability
+
+def src_psd2_66_5 : Source :=
+  { corpusId := "eu-psd2", file := "regulations/eu/eu-psd2.xhtml"
+    sha256 := "9ca1d7e9a83b9165c453d0731dd9b1405ba3629676b9f60660dbd7c69b37d767"
+    locator := "PSD2 Art 66(5) (contrast)"
+    quote := "The provision of payment initiation services shall not be dependent on the existence of a contractual relationship between the payment initiation service providers" }
+
+/-- Registration is necessary, not sufficient: each bank the agent touches
+needs its own contract. In Japan, unlike the EU (PSD2 Art 66(5), 67(4):
+no contract required between PISP/AISP and the bank), the bank can decline
+to contract. -/
+theorem registration_not_enough : mayActAgainstBank true false true = false := rfl
+
 end Disola.JP.EPAgency

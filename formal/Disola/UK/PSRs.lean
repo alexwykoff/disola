@@ -87,4 +87,48 @@ theorem uk_eu_diverge :
                pspRequiredSca := true, pspNoNotificationMeans := false,
                lossBeforeNotice := 100000, lossAfterNotice := 0 } = 100000 := by decide
 
+/-! ## Regs 79-80: refunds for payee-initiated transactions -/
+
+def src_79_2 : Source :=
+  { corpusId := "uk-psrs-2017", file := "regulations/uk/uk-psrs-2017.xml"
+    sha256 := "9ef120575c8c6f1ff1bd3570fe2ee04acbb1debef2375cdfe6feb3174a6506a7"
+    locator := "SI 2017/752 reg 79(2)"
+    quote := "the amount of the payment transaction exceeded the amount that the payer could reasonably have expected taking into account the payer's previous spending pattern" }
+
+def src_80_1 : Source :=
+  { corpusId := "uk-psrs-2017", file := "regulations/uk/uk-psrs-2017.xml"
+    sha256 := "9ef120575c8c6f1ff1bd3570fe2ee04acbb1debef2375cdfe6feb3174a6506a7"
+    locator := "SI 2017/752 reg 80(1)"
+    quote := "within 8 weeks from the date on which the funds were debited" }
+
+def src_80_4 : Source :=
+  { corpusId := "uk-psrs-2017", file := "regulations/uk/uk-psrs-2017.xml"
+    sha256 := "9ef120575c8c6f1ff1bd3570fe2ee04acbb1debef2375cdfe6feb3174a6506a7"
+    locator := "SI 2017/752 reg 80(4)"
+    quote := "Any refund or justification for refusing a refund must be provided within 10 business days of receiving a request for a refund" }
+
+def src_100_2 : Source :=
+  { corpusId := "uk-psrs-2017", file := "regulations/uk/uk-psrs-2017.xml"
+    sha256 := "9ef120575c8c6f1ff1bd3570fe2ee04acbb1debef2375cdfe6feb3174a6506a7"
+    locator := "SI 2017/752 reg 100(2)"
+    quote := "must apply strong customer authentication that includes elements which dynamically link the transaction to a specific amount and a specific payee" }
+
+/-- Reg 79(1)-(2) + 80(1): refund of an *authorised* payee-initiated payment.
+"reasonably have expected" is a determination. Weeks since debit. Reg
+79(6) contractual carve-out (consent given directly to the PSP plus 4
+weeks' notice) is an input. -/
+def payeeInitiatedRefund (exactAmountInAuth : Bool) (exceededExpectation : Determination Bool)
+    (weeksSinceDebit : Nat) (carveOut79_6 : Bool) : Bool :=
+  !exactAmountInAuth && exceededExpectation.value && decide (weeksSinceDebit ≤ 8) && !carveOut79_6
+
+/-- A mandate that lets a payee pull "up to" an amount (not an exact amount)
+keeps the payer's 8-week refund right when a pull surprises; a mandate that
+fixes the exact amount gives it up. For agents: open-ended pull
+authorisations preserve the refund right, exact-amount ones do not. -/
+theorem exact_amount_forfeits (e : Determination Bool) (w : Nat) (c : Bool) :
+    payeeInitiatedRefund true e w c = false := by
+  simp [payeeInitiatedRefund]
+
+theorem nine_weeks_too_late : payeeInitiatedRefund false ⟨true, "x"⟩ 9 false = false := by decide
+
 end Disola.UK.PSRs

@@ -83,4 +83,27 @@ theorem ten_years_needed (r : Rule) : years r ≤ 10 := by cases r <;> decide
 
 theorem five_years_insufficient : years .ofac > 5 := by decide
 
+/-! ## UK MLRs reg 27: CDD triggers in pounds -/
+
+def src_uk_27_1b : Source :=
+  { corpusId := "uk-mlrs-2017", file := "regulations/uk/uk-mlrs-2017.xml"
+    sha256 := "e773d159697db8c848cf24b37521462bde7ec37708cbc900b204284b0f2174ba"
+    locator := "SI 2017/692 reg 27(1)(b)"
+    quote := "carries out an occasional transaction that amounts to a transfer of funds within the meaning of Article 3.9 of the funds transfer regulation exceeding £800" }
+
+def src_uk_27_7E : Source :=
+  { corpusId := "uk-mlrs-2017", file := "regulations/uk/uk-mlrs-2017.xml"
+    sha256 := "e773d159697db8c848cf24b37521462bde7ec37708cbc900b204284b0f2174ba"
+    locator := "SI 2017/692 reg 27(7E)"
+    quote := "in relation to a cryptoasset transfer which is equal to or exceeds the equivalent in cryptoassets of £800 in value" }
+
+/-- Pence. A fiat transfer of funds triggers CDD strictly above £800; a
+cryptoasset transfer by a cryptoasset exchange provider or custodian
+wallet provider at £800 or more (linked transfers aggregated). -/
+def ukFiatTransferCdd (pence : Nat) : Bool := decide (pence > 80000)
+def ukCryptoTransferCdd (pence : Nat) : Bool := decide (pence ≥ 80000)
+
+/-- Exactly £800.00: CDD for the crypto transfer, not for the fiat one. -/
+theorem uk_800_asymmetry : ukCryptoTransferCdd 80000 = true ∧ ukFiatTransferCdd 80000 = false := by decide
+
 end Disola.Cross
