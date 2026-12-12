@@ -42,8 +42,9 @@ There are three layers. Only the first two are machine-checked.
 ## What is covered
 
 Per-item status for all 191 corpus items is in [`COVERAGE.md`](COVERAGE.md):
-24 partly formalized, 140 not, 24 not in the corpus (links only or failed),
-3 not applicable (licence terms). No item is formalized in full.
+38 partly formalized, 126 not, 24 not in the corpus (links only or failed),
+3 not applicable (licence terms). No item is formalized in full. Every item
+that is not formalized has a stated reason there.
 
 | Module | Source | Main results |
 |---|---|---|
@@ -60,7 +61,14 @@ Per-item status for all 191 corpus items is in [`COVERAGE.md`](COVERAGE.md):
 | `EU/AMLR` | Reg 2024/1624 Art 19 (from 2027-07-10) | CASPs always identify; doubt about who is acting triggers full CDD |
 | `EU/Incidents` | Delegated Reg 2025/301 Art 5; GDPR Art 33 | classifying later can leave more time to file |
 | `EU/VerificationOfPayee` | Reg 260/2012 Art 5c (via Reg 2024/886) | once the PSP verified, the payer bears a wrong-payee loss whatever the agent did |
-| `EU/CaseLaw` | C-409/22, C-245/18 | a private mandate is not a payment instrument; formal regularity of a mandate does not prove consent |
+| `EU/CaseLaw` | C-409/22, C-245/18, C-616/11, C-337/20, C-287/19 (+ PSD2 Art 63), C-428/24, C-375/15, C-351/21 | a private mandate is not a payment instrument; formal regularity does not prove consent; late notice has no fallback claim; low-value instruments (≤ EUR 30 / 150) can lose refund rights by contract; a dashboard is not a durable medium |
+| `EU/SCAExemptions` | Delegated Reg 2018/389 Arts 10, 10a, 13-15 | every payment exemption is at the PSP's option; only AIS read access within 180 days is a mandatory waiver; variable-amount agent payments are not "recurring" |
+| `EU/AIAct` | Reg 2024/1689 Art 113, original and as amended by 2026/1744 | Annex III high-risk obligations moved 487 days to 2027-12-02; not yet applicable today |
+| `US/MSB` | 31 CFR 1010.100(ff)(1), (5); 1022.380 | not taking custody does not by itself exclude money transmission (limb (B)); FX dealer strictly over $1,000/day; 180-day registration |
+| `UK/Stablecoin` | EMRs regs 39, 45; SI 2026/102 (RAO arts 9AZA, 9M) | 9M "issues" needs offer, own creation and both redemption and reserves from a UK establishment; e-money interest ban binds issuers only |
+| `HK/Stablecoin` | Cap. 656 ss. 4, 5, 8, 9, Sch. 2 | a licensed platform may offer an unlicensed offshore USD coin only to Gazette-specified classes; reserve ≥ par at all times, one dip breaks it |
+| `CH/Perimeter` | GwV Arts 4(2), 7, 9; BankG Art 1b | value transfer is professional from the first franc; paying interest rules out the fintech licence |
+| `JP/EPAgency` | Banking Act Art 2(21), 52-61-2 | an agent relaying payment instructions or reading account data for a depositor, even through a chain of mandates, must register |
 | `UK/PSRs` | SI 2017/752 reg 77 | distance-contract limb: payer bears nothing absent fraud; diverges from PSD2 on same facts |
 | `TravelRule/Compare` | US, EU, UK, HK, JP, CH | no single threshold works; "send full always" is the only uniform policy; EU obliges, UK permits, others silent on self-hosted |
 | `JP/FundsTransfer` | PSA Art 36-2, Order Art 12-2 | type I/II/III caps ¥1,000,000 / ¥50,000 inclusive |
@@ -101,7 +109,26 @@ Each depends on the interpretation and assumptions in its module.
 12. **My own error, caught by reading case law:** the first PSD2 model let a
     payer claim any time within 13 months. *Veracash* (C-665/23, 2025) says
     undue delay alone can cost the right. Case law is where the formal models
-    are most likely to be wrong: 3 of 41 judgments are formalized, and the rest were screened by keyword in their operative parts only.
+    are most likely to be wrong. The operative parts of all 41 judgments in
+    the corpus were read; 9 are modelled or anchored, and each of the other
+    32 has a one-line reason in `COVERAGE.md`. Full reasoning sections were
+    not read for most of them.
+13. **"We don't hold funds" is not a US MSB defence on its own.** 31 CFR
+    1010.100(ff)(5)(i)(B) catches "any other person engaged in the transfer of
+    funds"; a non-custodial position has to win on that limb or on a
+    limitation, and the guidance that would decide it is not in the corpus.
+14. **Japan registers agents by function.** Relaying a depositor's payment
+    instruction to a bank, or just reading account data, through any chain of
+    mandates, is electronic payment agency business and needs registration.
+15. **Hong Kong restricts the distributor, not only the issuer.** Offering a
+    non-HKMA-licensed USD stablecoin to the general public is an offence even
+    for a licensed platform, unless the offeree is in a Gazette class.
+16. **SCA exemptions are the bank's choice.** An agent cannot design around
+    SCA with Arts 13-18; the account-servicing PSP decides. The only mandatory
+    waiver is AIS read access (Art 10a).
+17. **AI Act dates moved.** Regulation 2026/1744 pushed Annex III high-risk
+    obligations from 2026-08-02 to 2027-12-02; pre-July-2026 commentary is
+    wrong on this.
 
 ## What is left out, and why
 
@@ -112,7 +139,7 @@ designed", "appropriate") are named as `Determination`s rather than
 formalized; national transpositions of EU directives, Singapore's statute, and
 guidance and private rulebooks are not in the corpus.
 
-**UK anchors (5) are checked only where the UK texts have been fetched**
+**UK anchors (11) are checked only where the UK texts have been fetched**
 (`python3 scripts/fetch_regulations.py --jur UK`). CI does not fetch them and
 reports them as skipped.
 
@@ -128,3 +155,10 @@ reports them as skipped.
 - That no GENIUS Act final implementing rule predates 2026-09-20 outside the
   corpus.
 - That OFAC's 10-year period replaced a 5-year one.
+- FinCEN's CVC guidance (FIN-2019-G001), which is where the US non-custodial
+  position actually lives; it is not in the corpus.
+- The FCA's stablecoin rules (backing assets, redemption, any interest
+  restriction for qualifying stablecoin issuers); not in the corpus.
+- HK Gazette notices under Cap. 656 s. 4(2) and s. 9(3); none in the corpus.
+- The JP Banking Act ordinance that excludes low-risk acts from electronic
+  payment agency business; not in the corpus.
