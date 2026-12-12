@@ -42,7 +42,7 @@ There are three layers. Only the first two are machine-checked.
 ## What is covered
 
 Per-item status for all 191 corpus items is in [`COVERAGE.md`](COVERAGE.md):
-40 partly formalized, 124 not, 24 not in the corpus (links only or failed),
+42 partly formalized, 122 not, 24 not in the corpus (links only or failed),
 3 not applicable (licence terms). No item is formalized in full. Every item
 that is not formalized has a stated reason there.
 
@@ -75,6 +75,7 @@ that is not formalized has a stated reason there.
 | `Cross/Thresholds` | HK, CH, EU identification; US/UK retention | 10-year retention needed because of OFAC |
 | `EU/DORAMajor` | Delegated Reg 2024/1772 Arts 8-9 | malicious unauthorised access to a critical service is major on its own; otherwise two thresholds; one is never enough; boundaries strict |
 | `EU/MiCARecords` | Delegated Reg 2025/1140 Arts 2, 4 | append-only corrections keep prior content (same log design as 17a-4); agreement records 5 years, at most 7 |
+| `US/OCCStablecoin` | 12 CFR part 15 (OCC final rule, 91 FR 67000, effective 2027-01-18) | interest/yield ban still binds issuers only but now covers "use"; no 2-business-day clock for a holder who is not onboarded; self-custody exclusion lost by key control; $5M de novo floor |
 | `Contract/MandateVault` | `contracts/MandateVault.sol` | tumbling window; disagrees with the SQL rule |
 
 ## Findings worth acting on
@@ -137,6 +138,13 @@ Each depends on the interpretation and assumptions in its module.
     client, money or duration threshold.
     For an EU financial entity using disola, a compromised agent getting past
     the mandate check starts the 4-hour clock.
+19. **US stablecoin redemption rights stop at onboarding.** Under the OCC
+    rule the 2-business-day clock starts only once the customer is
+    onboarded. An agent holding coins for an un-onboarded principal cannot
+    promise that window.
+20. **The corpus held 18 empty US rulemakings.** Every Federal Register file
+    was a govinfo "Page Not Found" page (HTTP 200) saved as XML. Fixed in
+    batch 6: the fetcher now rejects that page and stores GPO's HTML text.
 
 ## What is left out, and why
 
@@ -157,9 +165,12 @@ reports them as skipped.
   hand translation, not extracted.
 - Which SCA Art 16 reading the EBA takes.
 - That FinCEN treats stablecoin transfers as "transmittals of funds" under
-  1010.410 (FinCEN guidance is link-only in the corpus).
+  1010.410 (FinCEN guidance is link-only in the corpus). The 2020 proposal
+  that would have said so in the rule was withdrawn on 2026-11-09
+  (`us-fr-2026-22809`), so the rule text still does not.
 - Whether the CFPB 1033 compliance dates still stand (the eCFR text is what
-  is modelled).
+  is modelled; the CFPB opened a reconsideration in August 2025,
+  `us-fr-2025-16139`, whose outcome is not in the corpus).
 - That no GENIUS Act final implementing rule predates 2026-09-20 outside the
   corpus.
 - That OFAC's 10-year period replaced a 5-year one.

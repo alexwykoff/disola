@@ -53,6 +53,10 @@ def get(url, retries=3, **kw):
             import time; time.sleep(20 * (n + 1))
     if code in (202, 204) or not data:
         raise RuntimeError(f"GET {url}: HTTP {code} with empty body (likely a bot challenge)")
+    # govinfo answers a missing document with HTTP 200 and an HTML "Page Not
+    # Found" page; treat that as a failure, not as the document.
+    if b"Page Not Found | GovInfo" in data[:2000]:
+        raise RuntimeError(f"GET {url}: govinfo 'Page Not Found' page served with HTTP {code}")
     return final, ctype, data
 
 
@@ -99,9 +103,11 @@ def f_fr(it):
     m = json.loads(data)
     # federalregister.gov serves document text behind a bot check, so take the
     # same document from GPO's govinfo, the official publisher of the Register.
-    url = f"https://www.govinfo.gov/content/pkg/FR-{m['publication_date']}/xml/{dn}.xml"
+    # govinfo has no per-document XML at content/pkg/FR-<date>/xml/<dn>.xml (it
+    # returns a 200 "Page Not Found" page); the per-document text is at html/.
+    url = f"https://www.govinfo.gov/content/pkg/FR-{m['publication_date']}/html/{dn}.htm"
     final, ctype, x = get(url)
-    files = [save(it, it["id"] + ".xml", x, url, ctype)]
+    files = [save(it, it["id"] + ".htm", x, url, ctype)]
     ver = {k: m.get(k) for k in ("type", "publication_date", "effective_on", "citation", "title", "comments_close_on")}
     ver["agencies"] = [a.get("name") for a in m.get("agencies", [])]
     return files, ver

@@ -142,7 +142,8 @@ def effectiveDays (firstFinalReg : Option Date) : Int :=
   | some r => min eighteenMonths.toDays (r.toDays + 120)
 
 /-- The earliest final rule in the corpus is Treasury's of 2026-09-30
-(`us-fr-2026-19966`). 120 days after it is later than 2027-01-18, so the Act
+(`us-fr-2026-19966`, an interim final rule; whether that counts as a "final
+regulation" does not matter here). 120 days after it is later than 2027-01-18, so the Act
 takes effect on 2027-01-18. This holds for any first final rule on or after
 2026-09-20; whether an earlier one exists outside the corpus is **unverified**. -/
 theorem effective_2027_01_18_given_corpus :

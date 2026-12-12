@@ -40,7 +40,9 @@
     "jp-356AC0000000059": "Art 2(21) electronic payment agency definition and Art 52-61-2 registration only. Bank-contract duties (52-61-10 et seq.) and the exclusion ordinance (not in corpus) not done.",
     "eu-ai-act": "Art 113 application dates (original vs consolidated after 2026/1744) and Annex III 5(b) quoted. Obligations are standards; not formalized.",
     "eu-l2-2024-1772": "Arts 8-9 (major incident: critical-service gate, Art 9(5)(b) alone, or two thresholds). Arts 10-12 (cyber threats, cross-border relevance) not done.",
-    "eu-l2-2025-1140": "Art 2(1)(b)-(c) immutability conditions and Art 4 agreement retention (5 years, up to 7). The Annex record catalogue is not done."
+    "eu-l2-2025-1140": "Art 2(1)(b)-(c) immutability conditions and Art 4 agreement retention (5 years, up to 7). The Annex record catalogue is not done.",
+    "us-fr-2026-21706": "12 CFR 15.10(c)(4) interest/yield, 15.12 redemption start and 2 business days, 15.12(d)(1) 10 % run notice, 15.23 self-custody exclusion, 15.41(a)(1) $5M de novo capital. Reserve assets (15.11), custody subpart C, foreign issuers, approval procedures not done.",
+    "us-fr-2026-22809": "Withdrawal notice; anchored in US/TravelRule as evidence that the $3,000 threshold stands and that the CVC clarification was not adopted. Not a rule itself."
   },
   "not_formalized": {
     "us-sec-15c3-5": "Mostly 'reasonably designed' standards; the rule-shaped parts (pre-trade, exclusive control, annual certification) are thin. Low value for disola unless a broker-dealer customer.",
@@ -133,6 +135,10 @@
     "eu-l2-2020-1423": "Screened by article headings only. Central contact points for PSPs operating via agents; procedural.",
     "eu-l2-2021-1722": "Screened by article headings only. Supervisory cooperation framework; procedural.",
     "eu-l2-2022-2360": "Screened by article headings only. Amends SCA RTS (Art 10a, 180 days). Its substance is modelled through the consolidated SCA RTS in EU/SCAExemptions.",
-    "eu-l2-2025-212": "Screened by article headings only. Amends an annex of a cooperation RTS; procedural."
+    "eu-l2-2025-212": "Screened by article headings only. Amends an annex of a cooperation RTS; procedural.",
+    "us-fr-2026-19966": "Read (summary and section headings, 31 CFR 1522). Interim final rule: forms and procedures for the Stablecoin Certification Review Committee to review state certifications. Binds states and Treasury, not firms. Its date matters only to the GENIUS effective-date theorem, where it changes nothing (120 days after 2026-09-30 is later than 2027-01-18).",
+    "us-fr-2024-25079": "Adopting release for 12 CFR 1033; the codified text (us-cfpb-1033, eCFR) is what is modelled. Note: the CFPB opened a reconsideration (us-fr-2025-16139, ANPR, 2025-08-22); its outcome is not in the corpus.",
+    "us-fr-2022-22670": "Adopting release for the 17a-4 amendments; the codified text (us-sec-17a-4) is what is modelled.",
+    "us-fr-2010-28303": "Adopting release for 15c3-5; the codified rule (us-sec-15c3-5) is the item, and it is out of scope (see there)."
   }
 }

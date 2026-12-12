@@ -68,4 +68,17 @@ theorem just_below_not_covered : requiredFields 299999 false = [] := by decide
 /-- Retention, in years. -/
 def retentionYears : Nat := 5
 
+/-- FinCEN and the Federal Reserve withdrew, as of 2026-11-09, the 2020
+proposal to cut the threshold to $250 for cross-border transfers and to
+state in the rule that "money" covers convertible virtual currency. So the
+$3,000 threshold modelled here stands, and the rule text still does not say
+on its face that it reaches stablecoin transfers; that position rests on
+FinCEN guidance (not in corpus). Withdrawal of a proposal is not a ruling
+either way. -/
+def src_withdrawal : Source :=
+  { corpusId := "us-fr-2026-22809", file := "regulations/us/us-fr-2026-22809.htm"
+    sha256 := "613dbeeddfba4e6617caa9db777f5ed306e9c1294b1c0b03a718e57e4814a5d8"
+    locator := "91 FR (2026-11-09), FinCEN/Board withdrawal of 85 FR 68005"
+    quote := "The NPRM would have reduced this threshold from $3,000 to $250 for funds transfers and transmittals of funds that begin or end outside the United States." }
+
 end Disola.US.TravelRule
