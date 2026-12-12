@@ -2,7 +2,7 @@
 
 Primary legal texts for the seven jurisdictions in the coordinator's ranking (US, UK, EU, Singapore, Hong Kong, Japan, Switzerland), plus international codes, gathered as raw material for formalising mandate rules. Retrieved 2026-12-11.
 
-**At a glance:** 191 items in `manifest.json`. 167 fetched from official sources (161 committed, 6 UK texts fetched on demand), 23 kept as links only, 1 not retrievable (Singapore PSA 2019). Layers: statutes and regulations, rules made under them (EU level 2, US rulemakings, Japanese ordinances), regulators' adopting releases, 41 EU court judgments, an index of 1,822 national measures transposing four EU directives, and a list of pending UK amendments.
+**At a glance:** 193 items in `manifest.json`. 167 fetched from official sources (161 committed, 6 UK texts fetched on demand), 2 **unverified third-party copies** (Singapore PSA 2019 and FSMA 2022 Part 9, in `third-party/`), 23 kept as links only, and 1 not retrievable from its official source (Singapore PSA 2019, covered by the third-party copy). Layers: statutes and regulations, rules made under them (EU level 2, US rulemakings, Japanese ordinances), regulators' adopting releases, 41 EU court judgments, an index of 1,822 national measures transposing four EU directives, and a list of pending UK amendments.
 
 **This is a reading corpus, not legal advice and not a determination of which rules apply to disola.** Deciding applicability is the legal work no database does.
 
@@ -43,6 +43,25 @@ Out of scope: securities and derivatives law generally, tax, consumer credit, da
 | Japan | e-Gov Law API v2 (`laws.e-gov.go.jp`) | Japanese Standard Law XML | Current enforced revision. Japanese only |
 | Switzerland | Fedlex linked data (`fedlex.data.admin.ch`) | Akoma Ntoso XML in DE, FR and EN where available | Latest consolidation in force. DE/FR/IT are official, EN is not |
 
+## Third-party copies (unverified)
+`third-party/` holds copies of texts this environment could not get from the official source, taken from other people's repositories. **They are not authoritative and have not been compared with the official text.** Each file is pinned to a repository commit (`params` in `manifest.json`, `version` in `lock.json`). The `*.metadata.yaml` next to each one is the upstream project's own provenance record, kept as received.
+
+| Item | From | Upstream claims | What disola checked |
+|---|---|---|---|
+| Singapore Payment Services Act 2019 | [dacheah/digital-asset-law-corpus](https://github.com/dacheah/digital-asset-law-corpus) @ `ea7b7ad` (CC BY 4.0 compilation; the text keeps SSO's terms) | SSO PDF, current version as at 2026-07-09, downloaded by hand | The PDF's sha256 matches the upstream record. The PDF metadata (Aspose.Words, 184 pages, created 2026-07-09) matches SSO's PDF generator. **Not compared with SSO**, which refuses this environment. Amendments after 2026-07-09 are missing |
+| Singapore FSMA 2022, Part 9 (digital token service providers) | same | SSO PDF scoped to Part 9, retrieved 2026-07-10 | The sha256 matches the upstream record. Not compared with SSO |
+
+To confirm a copy later, fetch the official text and compare the operative wording, not the bytes: the upstream `text.txt` is a cleaned extraction. Until then, Lean source-quote checks should not treat `third-party/` as an authoritative source.
+
+Searched on 2026-12-12 and found nothing usable:
+- **MAS notices and guidelines.**
+- **Japanese Law Translation English texts.** Only a 2014 TMX generator and a dictionary of terms exist.
+- **FATF, FinCEN and EBA guidance.**
+- **EU national transposition texts.** [OpenAcquis](https://github.com/JerryWoof/OpenAcquis) covers other directives in four countries. Its adapters do show that official national portals such as gesetze-im-internet.de publish bulk XML.
+- **The `@ansvar/japan-law-mcp` npm package.** It holds 13 Japanese laws, none of ours, and some titles are mislabelled: 特許法, the Patent Act, is labelled "Copyright Act".
+
+Not taken from third parties on purpose: FINRA rules, UCC Article 4A, the FCA Handbook, Pay.UK and card-scheme rules, PSR directions, and HKMA and FINMA guidance. They stay as links because their owners' terms forbid copying or limit it to non-commercial use, and a mirror doesn't change that.
+
 ## Licence policy
 The repo is **public**, so only texts whose reuse terms were checked are committed. Everything else is a link in `manifest.json`.
 
@@ -59,6 +78,7 @@ The repo is **public**, so only texts whose reuse terms were checked are committ
 | `hkma-noncommercial` | HKMA terms: reproduction for non-commercial purposes only. disola is commercial, so link only |
 | `finma-consent` | FINMA terms: any reproduction needs prior written consent. Link only. FINMA *ordinances* are on Fedlex and are enactments, so they are committed |
 | `cjeu-reproduction` | CJEU copyright page: "You may reproduce the judicial decisions found in the case-law database"; may contain third-party works; silent on commercial use |
+| `sg-sso-terms-via-third-party` | SSO terms as above; copy obtained from a third-party repository. Attribution: Singapore legislation is subject to copyright of the Singapore Government |
 | `copyrighted` | FINRA rules, UCC model text (ALI/ULC), PSR directions. Link only |
 | `unverified` | Terms not checked. Link only |
 
@@ -66,7 +86,7 @@ Attribution: Hong Kong texts © HKSAR Government, from DATA.GOV.HK. UK texts con
 
 ## What is not here, and why
 - **UK texts (6 items) are fetch-on-demand by decision.** GitHub push protection flags them as Mailgun API keys. They aren't: legislation.gov.uk names each amendment record `key-` plus 32 hex characters (2,554 such ids across the six files), which matches Mailgun's pattern. Run `python3 scripts/fetch_regulations.py --jur UK` to get them locally; `regulations/uk/*.xml` is gitignored. `lock.json` holds the sha256 of the copies retrieved on 2026-12-11.
-- **Singapore Payment Services Act 2019.** Singapore Statutes Online's CloudFront returned HTTP 403 at 03:17 SGT and again at 05:00 to 05:05 SGT, inside the window its terms allow for automated extraction. The block looks like bot or network filtering, not the time window. It was not circumvented. The fetcher refuses to run outside the window. **Singapore has no committed primary text.**
+- **Singapore Payment Services Act 2019.** Singapore Statutes Online's CloudFront returned HTTP 403 at 03:17 SGT and again at 05:00 to 05:05 SGT, inside the window its terms allow for automated extraction. The block looks like bot or network filtering, not the time window. It was not circumvented. The fetcher refuses to run outside the window. **Singapore has no officially sourced text.** An unverified third-party copy of the PSA and FSMA 2022 Part 9 is in `third-party/sg/` (see above).
 - **MAS notices and guidelines (PSN02, stablecoin framework, E-Payments User Protection Guidelines, TRM).** `www.mas.gov.sg` served a maintenance page at 19:20 and again at 20:10 UTC on 2026-12-11, and MAS's reuse terms were not checked.
 - **FATF Recommendations and VA guidance.** The PDF returned HTTP 403, and reuse terms were not checked. Linked.
 - **FINRA rules, FCA Handbook, PSR Specific Direction 20, UCC Article 4A, FINMA Guidance 06/2024, HKMA stablecoin guideline.** Copyrighted, non-commercial only, or terms unverified. Linked only.
@@ -237,6 +257,8 @@ Generated by `scripts/render_regulations_readme.py`. UK files are fetched on dem
 | EU | [CJEU C-684/24 Across Fiduciaria SpA and Others v Presidenza del Consiglio dei ministri and Others.](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62024CJ0684) | Judgment of 2026-05-21, Case C-684/24 (CELEX 62024CJ0684) | fetched | original OJ only (no consolidation listed) | cjeu-reproduction |
 | EU | [CJEU C-65/25 IFIS NPL INVESTING SpA v JM and Others.](https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62025CJ0065) | Judgment of 2026-06-11, Case C-65/25 (CELEX 62025CJ0065) | fetched | original OJ only (no consolidation listed) | cjeu-reproduction |
 | SG | [Payment Services Act 2019](https://sso.agc.gov.sg/Act/PSA2019) | Act 2 of 2019 | **not retrieved** |  | sg-sso-terms |
+| SG | [Payment Services Act 2019 (third-party copy)](https://sso.agc.gov.sg/Act/PSA2019) | Act 2 of 2019, SSO current version as at 2026-07-09 (per upstream) | **third-party copy, unverified** | dacheah/digital-asset-law-corpus@ea7b7ad; upstream says retrieved 2026-07-09 | sg-sso-terms-via-third-party |
+| SG | [Financial Services and Markets Act 2022, Part 9: Digital Token Service Providers (third-party copy)](https://sso.agc.gov.sg/Act/FSMA2022) | Act 18 of 2022, Part 9 (ss. 136-167), commenced 2025-06-30 (per upstream) | **third-party copy, unverified** | dacheah/digital-asset-law-corpus@ea7b7ad; upstream says retrieved 2026-07-10 | sg-sso-terms-via-third-party |
 | SG | [MAS Notice PSN02: AML/CFT for digital payment token services](https://www.mas.gov.sg/regulation/notices/psn02-aml-cft-notice---digital-payment-token-service) | MAS Notice PSN02 | link only |  | unverified |
 | SG | [MAS stablecoin regulatory framework (single-currency stablecoins)](https://www.mas.gov.sg/) | MAS response to consultation, Aug 2023 | link only |  | unverified |
 | SG | [MAS E-Payments User Protection Guidelines](https://www.mas.gov.sg/regulation/guidelines/e-payments-user-protection-guidelines) | MAS EUPG | link only |  | unverified |

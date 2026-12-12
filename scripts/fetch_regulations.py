@@ -274,7 +274,21 @@ def f_sso(it):
     return [save(it, it["id"] + ".html", data, final, ctype)], {}
 
 
-FETCH = {"ecfr": f_ecfr, "govinfo": f_govinfo, "fr": f_fr, "ukleg": f_ukleg, "cellar": f_cellar,
+def f_thirdparty(it):
+    """Unverified copy from a third-party Git repository, pinned to a commit.
+    Never treat these as official: they await comparison with the official source."""
+    p = it["params"]
+    files = []
+    for path in p["files"]:
+        url = f"https://raw.githubusercontent.com/{p['repo']}/{p['commit']}/{path}"
+        _, ctype, data = get(url, compressed=False)
+        name = it["id"] + "." + os.path.basename(path)
+        files.append(save(it, name, data, url, ctype))
+    return files, {"provenance": "third-party, unverified", "repo": p["repo"], "commit": p["commit"],
+                   "upstream_claims": p.get("upstream_claims", {})}
+
+
+FETCH = {"thirdparty": f_thirdparty, "ecfr": f_ecfr, "govinfo": f_govinfo, "fr": f_fr, "ukleg": f_ukleg, "cellar": f_cellar,
          "egov": f_egov, "fedlex": f_fedlex, "hkzip": f_hkzip, "url": f_url, "sso": f_sso}
 
 

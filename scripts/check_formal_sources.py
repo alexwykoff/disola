@@ -21,6 +21,8 @@ def norm(s):
 
 def main():
     lock = json.load(open(os.path.join(ROOT, "regulations", "lock.json")))
+    third_party = {f["path"] for v in lock.values() for f in v.get("files", [])
+                   if "third-party" in str((v.get("version") or {}).get("provenance", ""))}
     lock_sha = {f["path"]: f["sha256"] for v in lock.values() for f in v.get("files", [])}
     texts, failures, skipped, n = {}, [], [], 0
     for lean in sorted(glob.glob(os.path.join(ROOT, "formal", "Disola", "**", "*.lean"), recursive=True)):
@@ -33,6 +35,9 @@ def main():
             n += 1
             if not all([path, sha, quote]):
                 failures.append(f"{where}: missing file, sha256 or quote"); continue
+            if path.startswith("regulations/third-party/") or path in third_party:
+                failures.append(f"{where}: {path} is a third-party unverified copy; "
+                                "anchors must cite an official source"); continue
             quote = quote.replace('\\"', '"')
             full = os.path.join(ROOT, path)
             if not os.path.exists(full):

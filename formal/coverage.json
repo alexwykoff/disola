@@ -139,7 +139,9 @@
     "us-fr-2026-19966": "Read (summary and section headings, 31 CFR 1522). Interim final rule: forms and procedures for the Stablecoin Certification Review Committee to review state certifications. Binds states and Treasury, not firms. Its date matters only to the GENIUS effective-date theorem, where it changes nothing (120 days after 2026-09-30 is later than 2027-01-18).",
     "us-fr-2024-25079": "Adopting release for 12 CFR 1033; the codified text (us-cfpb-1033, eCFR) is what is modelled. Note: the CFPB opened a reconsideration (us-fr-2025-16139, ANPR, 2025-08-22); its outcome is not in the corpus.",
     "us-fr-2022-22670": "Adopting release for the 17a-4 amendments; the codified text (us-sec-17a-4) is what is modelled.",
-    "us-fr-2010-28303": "Adopting release for 15c3-5; the codified rule (us-sec-15c3-5) is the item, and it is out of scope (see there)."
+    "us-fr-2010-28303": "Adopting release for 15c3-5; the codified rule (us-sec-15c3-5) is the item, and it is out of scope (see there).",
+    "sg-psa-2019-thirdparty": "Not formalized by rule: this is an unverified third-party copy, and anchors must cite an official text (scripts/check_formal_sources.py rejects third-party paths). The official text is not in the corpus.",
+    "sg-fsma-2022-pt9-thirdparty": "Not formalized by rule: this is an unverified third-party copy, and anchors must cite an official text (scripts/check_formal_sources.py rejects third-party paths). The official text is not in the corpus."
   },
   "read": {
     "hk-cap584": "title",

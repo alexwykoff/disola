@@ -12,6 +12,9 @@ def d8(s):
 
 
 def version(v):
+    if v.get("provenance"):
+        c = v.get("upstream_claims", {})
+        return f"{v['repo']}@{v['commit'][:7]}; upstream says retrieved {c.get('retrieval_date')}"
     if v.get("celex"):
         c = v.get("consolidated_celex")
         if not c:
@@ -40,6 +43,8 @@ rows = []
 for it in m["items"]:
     e = l.get(it["id"], {})
     st = {"fetched": "fetched", "index-only": "link only", "failed": "**not retrieved**"}.get(e.get("status"), "not run")
+    if it.get("provenance") == "third-party-unverified" and e.get("status") == "fetched":
+        st = "**third-party copy, unverified**"
     if it["jurisdiction"] == "UK" and e.get("status") == "fetched":
         st = "fetch on demand"
     rows.append(f"| {it['jurisdiction']} | [{it['title']}]({it['official_url']}) | {it['citation']} | {st} | {version(e.get('version', {}))} | {it['licence']} |")
