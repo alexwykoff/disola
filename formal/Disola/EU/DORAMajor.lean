@@ -156,4 +156,35 @@ def recurringMajor (occurrencesIn6Months : Nat) (sameRootCause : Determination B
     (collective : Incident) (exempt : Bool) : Bool :=
   !exempt && decide (occurrencesIn6Months ≥ 2) && sameRootCause.value && isMajor collective
 
+/-! ## Art 10: significant cyber threats (voluntary notification) -/
+
+def src_10 : Source :=
+  { corpusId := "eu-l2-2024-1772", file := "regulations/eu/level2/eu-l2-2024-1772.xhtml"
+    sha256 := "ff97c2c669031563bfe256ae39a06f9d07b9136267577e447f1ac339265816c0"
+    locator := "Delegated Reg 2024/1772 Art 10"
+    quote := "a cyber threat shall be considered significant where all of the following conditions are fulfilled" }
+
+/-- All three: (a) could affect critical functions or others, (b) high
+probability, (c) could meet Art 6 criticality or the 9(1) or 9(4)
+thresholds. (a) and (b) are judgments. Reporting is voluntary (DORA Art
+19(2)), so this classifies; it imposes nothing. -/
+def significantThreat (couldAffectCritical highProbability : Determination Bool)
+    (wouldMeetCriticality wouldMeet91 wouldMeet94 : Bool) : Bool :=
+  couldAffectCritical.value && highProbability.value && (wouldMeetCriticality || wouldMeet91 || wouldMeet94)
+
+/-! ## Art 11: relevance to other Member States' authorities -/
+
+def src_11 : Source :=
+  { corpusId := "eu-l2-2024-1772", file := "regulations/eu/level2/eu-l2-2024-1772.xhtml"
+    sha256 := "ff97c2c669031563bfe256ae39a06f9d07b9136267577e447f1ac339265816c0"
+    locator := "Delegated Reg 2024/1772 Art 11"
+    quote := "whether the incident has a root cause originating from another Member State or whether the incident has or has had a significant impact in another Member State" }
+
+/-- For a vendor serving entities in several Member States (e.g. disola as
+an ICT third party), an incident whose root cause sits in disola's home
+Member State is "relevant" to every other Member State's authority whose
+entities report it. -/
+def relevantElsewhere (rootCauseInOtherMS : Bool) (significantImpactInOtherMS : Determination Bool) : Bool :=
+  rootCauseInOtherMS || significantImpactInOtherMS.value
+
 end Disola.EU.DORAMajor

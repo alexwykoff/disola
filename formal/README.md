@@ -78,6 +78,8 @@ that is not formalized has a stated reason there.
 | `EU/DORAMajor` | Delegated Reg 2024/1772 Arts 8-9 | malicious unauthorised access to a critical service is major on its own; otherwise two thresholds; one is never enough; boundaries strict |
 | `EU/MiCARecords` | Delegated Reg 2025/1140 Arts 2, 4 | append-only corrections keep prior content (same log design as 17a-4); agreement records 5 years, at most 7 |
 | `US/OCCStablecoin` | 12 CFR part 15 (OCC final rule, 91 FR 67000, effective 2027-01-18) | interest/yield ban binds issuers only, in the statute's words; no 2-business-day clock for a holder who is not onboarded; self-custody exclusion lost by key control; $5M de novo floor; reserve withdrawals that pass the (a)(4) guard keep the 1:1 floor; T-bills over 93 days ineligible |
+| `EU/MiCACasp` | MiCA Arts 3(1)(17), 54, 70(3), 75(8), 143(3) | controlling the means of access is custody; liability capped at value at loss; no transitional cover left |
+| `EU/PSD2Execution` | PSD2 Arts 69(2), 70(1)(e), 72, 83(1), 88 | the payer never bears the burden of proof; a log entry alone proves nothing; wrong IBAN supplied by the agent removes Art 89 liability |
 | `Contract/MandateVault` | `contracts/MandateVault.sol` | tumbling window; disagrees with the SQL rule |
 
 ## Findings worth acting on
@@ -162,6 +164,17 @@ Each depends on the interpretation and assumptions in its module.
 24. **An agent paying variable recurring bills on a US account** needs the
     consumer's own authenticated authorization and, absent a range option,
     10 days' written notice of each changed amount (1005.10(b), (d)).
+25. **One SCA, one payment.** SCA RTS Art 5 binds the authentication code to
+    the amount and payees, and Art 4(1) to a single use; an agent cannot
+    reuse a principal's authentication for a different amount, payee, or a
+    second payment.
+26. **EU instant-payment PSPs are forbidden to screen per transaction**
+    (IPR Art 5d(2)); they screen customers daily, and "daily" is per
+    calendar day, so the gap can approach 48 hours. That is the opposite of
+    the US OFAC model.
+27. **Holding the agent key can be MiCA custody** (Art 3(1)(17): "controlling
+    ... the means of access"), whether or not the operator ever holds the
+    assets in its own wallet.
 
 ## What is left out, and why
 

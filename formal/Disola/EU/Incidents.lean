@@ -76,4 +76,72 @@ when classified within 68 hours. -/
 theorem dora_before_gdpr (c : Nat) (h : c ≤ 68) : initialDeadline c ≤ 72 := by
   unfold initialDeadline; split <;> omega
 
+/-! ## 2025/301 Art 5(4)-(6): weekends and bank holidays -/
+
+def src_dora_5_4 : Source :=
+  { corpusId := "eu-l2-2025-301", file := "regulations/eu/level2/eu-l2-2025-301.xhtml"
+    sha256 := "052c6f97988fc7e0753c2fc64d7b9aa985b3aab309e4e6d7bfc54f11c4b83554"
+    locator := "Delegated Reg (EU) 2025/301 Art 5(4)"
+    quote := "the financial entity may submit the initial notification, intermediate or final reports by noon of the next working day" }
+
+def src_dora_5_5 : Source :=
+  { corpusId := "eu-l2-2025-301", file := "regulations/eu/level2/eu-l2-2025-301.xhtml"
+    sha256 := "052c6f97988fc7e0753c2fc64d7b9aa985b3aab309e4e6d7bfc54f11c4b83554"
+    locator := "Delegated Reg (EU) 2025/301 Art 5(5)"
+    quote := "Paragraph 4 shall not apply for the submission of an initial notification or an intermediate report by credit institutions, central counterparties, operators of trading venues, and other financial entities identified as essential or important entities" }
+
+inductive Report where
+  | initial | intermediate | final
+  deriving DecidableEq, Repr
+
+/-- Effective deadline (an absolute hour index). `deadline` is the Art 5(1)
+deadline; `onNonWorkingDay` whether it falls on a weekend or national bank
+holiday; `nextWorkingNoon` the hour index of noon on the next working day
+(calendar facts are inputs). `excluded` = credit institution, CCP, trading
+venue, NIS2 essential/important entity (5(5)), or designated by the NCA (5(6)). -/
+def effectiveDeadline (r : Report) (deadline : Nat) (onNonWorkingDay : Bool) (nextWorkingNoon : Nat)
+    (excluded : Bool) : Nat :=
+  if onNonWorkingDay && (r == .final || !excluded) then max deadline nextWorkingNoon else deadline
+
+/-- A payment institution whose 4-hour deadline lands at Saturday 03:00
+(hour 3) may file by Monday noon (hour 60); a credit institution may not. -/
+theorem weekend_relief_not_for_banks :
+    effectiveDeadline .initial 3 true 60 false = 60 ∧ effectiveDeadline .initial 3 true 60 true = 3 := by
+  decide
+
+/-- The final report always gets the relief (5(5) names only initial and
+intermediate). -/
+theorem final_always_relieved (d n : Nat) (ex : Bool) :
+    effectiveDeadline .final d true n ex = max d n := by
+  simp [effectiveDeadline]
+
+/-! ## GDPR Art 12(3): data subject requests; Art 34 notifying people -/
+
+def src_gdpr_12_3 : Source :=
+  { corpusId := "eu-gdpr", file := "regulations/eu/eu-gdpr.xhtml"
+    sha256 := "962539af03738bf552319ff4ce42d69e5f95a576307c4dfed7bf87e81b646b9d"
+    locator := "Reg (EU) 2016/679 Art 12(3)"
+    quote := "within one month of receipt of the request. That period may be extended by two further months where necessary, taking into account the complexity and number of the requests" }
+
+def src_gdpr_34 : Source :=
+  { corpusId := "eu-gdpr", file := "regulations/eu/eu-gdpr.xhtml"
+    sha256 := "962539af03738bf552319ff4ce42d69e5f95a576307c4dfed7bf87e81b646b9d"
+    locator := "Reg (EU) 2016/679 Art 34(1)"
+    quote := "When the personal data breach is likely to result in a high risk to the rights and freedoms of natural persons, the controller shall communicate the personal data breach to the data subject without undue delay." }
+
+/-- Months after receipt within which to respond to an access/erasure/etc.
+request. The extension needs (i) necessity (a determination) and (ii)
+telling the person within the first month. -/
+def responseMonths (extensionNecessary : Determination Bool) (toldWithinFirstMonth : Bool) : Nat :=
+  if extensionNecessary.value && toldWithinFirstMonth then 3 else 1
+
+/-- Missing the first-month notice forfeits the extension, however complex
+the request. -/
+theorem late_extension_notice_forfeits : responseMonths ⟨true, "x"⟩ false = 1 := rfl
+
+/-- Art 34: individuals are told only on "likely ... high risk" (a
+determination), with no fixed clock; the authority (Art 33) unless the
+breach is unlikely to result in a risk, within 72 hours. -/
+def notifyIndividuals (highRisk : Determination Bool) : Bool := highRisk.value
+
 end Disola.EU.Incidents

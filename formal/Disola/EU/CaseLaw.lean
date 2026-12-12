@@ -207,4 +207,49 @@ def durableMedium (storableUnchanged : Bool) (mustVisitSite : Bool) (activeAlert
 /-- A dashboard-only notice of a mandate or fee change, with no alert, fails. -/
 theorem dashboard_only_fails : durableMedium true true false = false := rfl
 
+/-! ### C-665/23 *Veracash*, operative part 3: loss split per transaction -/
+
+def src_665_3 : Source :=
+  { corpusId := "eu-cj-2023-665", file := "regulations/eu/case-law/eu-cj-2023-665.xhtml"
+    sha256 := "0a2d603863f11db380b5842c73c20cf813133c085948c63c6421446c50593182"
+    locator := "C-665/23, operative part 3"
+    quote := "deprived of the right to obtain a refund only of the losses resulting from the transactions which he or she delayed in notifying to his or her payment service provider with intent or gross negligence" }
+
+/-- A run of unauthorised transactions (amount, delayed-with-intent-or-gross-
+negligence?). Only the culpably delayed ones are lost; the rest are
+refundable. Not all-or-nothing. (Within 13 months, lost/stolen/misappropriated
+instrument, no fraud: the case's premises.) -/
+def refundable : List (Nat × Bool) → Nat
+  | [] => 0
+  | (a, culpable) :: rest => (if culpable then 0 else a) + refundable rest
+
+/-- A compromised agent drains an account in 3 payments. The payer notified
+payments 1-2 late with gross negligence and payment 3 promptly: only
+payments 1-2 are lost; payment 3 is refundable. -/
+theorem split_not_all_or_nothing : refundable [(100, true), (100, true), (300, false)] = 300 := rfl
+
+theorem refundable_le_total (xs : List (Nat × Bool)) :
+    refundable xs ≤ (xs.map Prod.fst).sum := by
+  induction xs with
+  | nil => simp [refundable]
+  | cons x rest ih =>
+    obtain ⟨a, c⟩ := x
+    cases c <;> simp [refundable] <;> omega
+
+/-! ### C-287/19, operative parts 2-3: contactless is a payment instrument, used anonymously -/
+
+def src_287_3 : Source :=
+  { corpusId := "eu-cj-2019-287", file := "regulations/eu/case-law/eu-cj-2019-287.xhtml"
+    sha256 := "f54028ccaf4aebae83adff6b07fa3bbc68d7deb14fd6fa8f3a96075dc47d7f6c"
+    locator := "C-287/19, operative part 3"
+    quote := "constitutes ‘anonymous’ use of the payment instrument in question, within the meaning of that derogation provision" }
+
+/-- Part 3 fixes one input of `mayDisapplyRefundRights`: a contactless
+low-value card payment is anonymous use. By analogy only (not decided): an
+agent-initiated payment without per-payment authentication of the payer is
+not obviously "anonymous", since the agent is identified; this model does
+not extend the holding. -/
+def anonymousUse (contactlessLowValueCard : Bool) (other : Determination Bool) : Bool :=
+  contactlessLowValueCard || other.value
+
 end Disola.EU.CaseLaw

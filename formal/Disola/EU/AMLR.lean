@@ -82,4 +82,32 @@ amount. -/
 theorem agent_doubt_full (s : Situation) (h : s.doubtsAboutWhoIsActing.value = true) :
     caspCdd s = .full := by simp [caspCdd, h]
 
+/-! ## Art 26(2): how stale customer information may get -/
+
+def src_26_2 : Source :=
+  { corpusId := "eu-amlr", file := "regulations/eu/eu-amlr.xhtml"
+    sha256 := "83a2e2e277276cc26b2b0a980382e38f2beee4b6c06446710e8bf2d4f56f3512"
+    locator := "Reg 2024/1624 Art 26(2)"
+    quote := "for higher risk customers to which measures under Section 4 of this Chapter apply, 1 year; (b) for all other customers, 5 years" }
+
+/-- Maximum months between updates of customer information. Higher risk
+(enhanced due diligence applies) is a determination. -/
+def maxRefreshMonths (higherRisk : Determination Bool) : Nat := if higherRisk.value then 12 else 60
+
+/-! ## Art 79(1): no anonymous crypto-asset accounts -/
+
+def src_79_1 : Source :=
+  { corpusId := "eu-amlr", file := "regulations/eu/eu-amlr.xhtml"
+    sha256 := "83a2e2e277276cc26b2b0a980382e38f2beee4b6c06446710e8bf2d4f56f3512"
+    locator := "Reg 2024/1624 Art 79(1)"
+    quote := "any account otherwise allowing for the anonymisation of the customer account holder or the anonymisation or increased obfuscation of transactions, including through anonymity-enhancing coins" }
+
+/-- Binds credit institutions, financial institutions and CASPs. Recital 160
+says self-hosted wallet hardware/software providers without access or
+control are outside it; the article text itself does not say so (the
+recital is not binding). Whether an account "allows increased
+obfuscation" is a determination. -/
+def accountProhibited (isObligedCaspOrFi : Bool) (allowsObfuscation : Determination Bool) : Bool :=
+  isObligedCaspOrFi && allowsObfuscation.value
+
 end Disola.EU.AMLR

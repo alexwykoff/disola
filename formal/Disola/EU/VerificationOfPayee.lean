@@ -65,4 +65,53 @@ theorem warning_ignored_changes_nothing (f : Facts) :
 theorem psp_failure_psp_bears (f : Facts) (h : f.pspComplied.value = false) :
     bearer f = .payerPsp := by simp [bearer, h]
 
+/-! ## Instant credit transfers: 10 seconds (Art 5a(2)(c), (e)) -/
+
+def src_5a_10s : Source :=
+  { corpusId := "eu-ipr", file := "regulations/eu/eu-ipr.xhtml"
+    sha256 := "eb87077a794a31ec63c5b52c817d1184eed1da9f100ec8d33bc3bf0206bbadd8"
+    locator := "Reg 260/2012 Art 5a(2)(c) (as amended by 2024/886)"
+    quote := "within 10 seconds of the time of receipt of the payment order for an instant credit transfer by the payer’s PSP, make the amount of the payment transaction available on the payee’s payment account" }
+
+/-- Outcome of an instant credit transfer by elapsed milliseconds until the
+payee PSP's confirmation (none = never). Under (e), no confirmation within
+10 s means the payer's PSP must unblock/re-credit the payer. -/
+inductive Outcome where
+  | completed | reversedToPayer
+  deriving DecidableEq, Repr
+
+def outcome (confirmMs : Option Nat) : Outcome :=
+  match confirmMs with
+  | some ms => if ms ≤ 10000 then .completed else .reversedToPayer
+  | none => .reversedToPayer
+
+theorem late_confirmation_reverses : outcome (some 10001) = .reversedToPayer := rfl
+
+/-! ## Sanctions screening for instant transfers (Art 5d) -/
+
+def src_5d_1 : Source :=
+  { corpusId := "eu-ipr", file := "regulations/eu/eu-ipr.xhtml"
+    sha256 := "eb87077a794a31ec63c5b52c817d1184eed1da9f100ec8d33bc3bf0206bbadd8"
+    locator := "Reg 260/2012 Art 5d(1)"
+    quote := "and at least once every calendar day" }
+
+def src_5d_2 : Source :=
+  { corpusId := "eu-ipr", file := "regulations/eu/eu-ipr.xhtml"
+    sha256 := "eb87077a794a31ec63c5b52c817d1184eed1da9f100ec8d33bc3bf0206bbadd8"
+    locator := "Reg 260/2012 Art 5d(2)"
+    quote := "During the execution of an instant credit transfer, the payer’s PSP and the payee’s PSP involved in the execution of that instant credit transfer shall not verify whether the payer or the payee" }
+
+/-- When EU instant-payment PSPs screen their users: on each new or amended
+listing ("immediately") and daily; never per transaction (Art 5d(2)
+forbids it). Contrast OFAC, where the US model (`Disola.US.OFAC`) is
+per-transaction blocking. -/
+def screensDuringExecution : Bool := false
+
+/-- "at least once every calendar day" is per calendar day, not per 24 hours:
+a run at 00:00 on day 1 and the next at 23:59 on day 2 complies. Given
+the hour-of-day of two consecutive daily runs, the gap can approach 48 h. -/
+def gapHours (runHourDay1 runHourDay2 : Nat) : Nat := (24 - runHourDay1) + runHourDay2
+
+theorem daily_is_not_every_24h : gapHours 0 23 = 47 := rfl
+
 end Disola.EU.VoP

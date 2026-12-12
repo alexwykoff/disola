@@ -101,4 +101,80 @@ theorem day_181_needs_sca (v : Bool) (g : Determination Bool) :
     readAccess v true (some 181) g = .must := by
   cases v <;> simp [readAccess]
 
+/-! ## Arts 4-5: the authentication code itself -/
+
+def src_4_1 : Source :=
+  { corpusId := "eu-sca-rts", file := "regulations/eu/eu-sca-rts.consolidated.xhtml"
+    sha256 := "677a8c0df3a02d51665525bacfa17dd41a902230ca34b2391d29203fec31ef55"
+    locator := "2018/389 Art 4(1)"
+    quote := "The authentication code shall be only accepted once by the payment service provider" }
+
+def src_4_3 : Source :=
+  { corpusId := "eu-sca-rts", file := "regulations/eu/eu-sca-rts.consolidated.xhtml"
+    sha256 := "677a8c0df3a02d51665525bacfa17dd41a902230ca34b2391d29203fec31ef55"
+    locator := "2018/389 Art 4(3)(b)"
+    quote := "shall not exceed five within a given period of time" }
+
+def src_4_3d : Source :=
+  { corpusId := "eu-sca-rts", file := "regulations/eu/eu-sca-rts.consolidated.xhtml"
+    sha256 := "677a8c0df3a02d51665525bacfa17dd41a902230ca34b2391d29203fec31ef55"
+    locator := "2018/389 Art 4(3)(d)"
+    quote := "the maximum time without activity by the payer after being authenticated for accessing its payment account online shall not exceed 5 minutes" }
+
+def src_5_1d : Source :=
+  { corpusId := "eu-sca-rts", file := "regulations/eu/eu-sca-rts.consolidated.xhtml"
+    sha256 := "677a8c0df3a02d51665525bacfa17dd41a902230ca34b2391d29203fec31ef55"
+    locator := "2018/389 Art 5(1)(d)"
+    quote := "any change to the amount or the payee results in the invalidation of the authentication code generated" }
+
+def src_5_3b : Source :=
+  { corpusId := "eu-sca-rts", file := "regulations/eu/eu-sca-rts.consolidated.xhtml"
+    sha256 := "677a8c0df3a02d51665525bacfa17dd41a902230ca34b2391d29203fec31ef55"
+    locator := "2018/389 Art 5(3)(b)"
+    quote := "the authentication code shall be specific to the total amount of the batch of payment transactions and to the specified payees" }
+
+def src_17 : Source :=
+  { corpusId := "eu-sca-rts", file := "regulations/eu/eu-sca-rts.consolidated.xhtml"
+    sha256 := "677a8c0df3a02d51665525bacfa17dd41a902230ca34b2391d29203fec31ef55"
+    locator := "2018/389 Art 17"
+    quote := "dedicated payment processes or protocols that are only made available to payers who are not consumers, where the competent authorities are satisfied" }
+
+/-- A code bound to (amount, payees). For a single payment the payee list has
+one element; for a batch, the amount is the batch total. -/
+structure Code where
+  amount : Nat
+  payees : List Nat
+  used : Bool
+
+/-- Art 4(1) + 5(1)(c)-(d): accepted iff unused and exactly the amount and
+payees it was generated for. -/
+def accepts (c : Code) (amount : Nat) (payees : List Nat) : Bool :=
+  !c.used && c.amount == amount && c.payees == payees
+
+/-- An agent cannot take a principal's SCA for one payment and use it for a
+different amount, a different payee, or a second time. Any change in what
+the agent pays needs a fresh SCA by the payer (unless an exemption the
+PSP chooses applies, see above). -/
+theorem code_bound_to_amount (c : Code) (a : Nat) (h : a ≠ c.amount) :
+    accepts c a c.payees = false := by
+  simp [accepts]; intro _; exact fun h' => h h'.symm
+
+theorem code_single_use (c : Code) (h : c.used = true) (a : Nat) (p : List Nat) :
+    accepts c a p = false := by
+  simp [accepts, h]
+
+/-- Batch: a code for a total of 100 to payees [1, 2] cannot authorise
+splitting differently to payees [1, 3]. -/
+theorem batch_payees_fixed : accepts ⟨100, [1, 2], false⟩ 100 [1, 3] = false := by decide
+
+/-- Art 4(3)(b), (d): at most 5 consecutive failures; ≤ 5 minutes idle. -/
+def attemptsOk (consecutiveFailures : Nat) : Bool := decide (consecutiveFailures ≤ 5)
+def sessionAlive (idleSeconds : Nat) : Bool := decide (idleSeconds ≤ 300)
+
+/-- Art 17: corporate exemption only for non-consumer payers, via a
+dedicated protocol, and only where the competent authority is satisfied
+(a determination by the authority, not the PSP). -/
+def corporateExempt (payerIsConsumer : Bool) (dedicatedProtocol : Bool) (ncaSatisfied : Determination Bool) : Sca :=
+  if !payerIsConsumer && dedicatedProtocol && ncaSatisfied.value then .mayWaive else .must
+
 end Disola.EU.SCAx
