@@ -1,0 +1,1138 @@
+{
+ "directive_celex": "32009L0110",
+ "source": "Publications Office Cellar SPARQL (publications.europa.eu/webapi/rdf/sparql)",
+ "retrieved_at": "2026-12-11T20:59:18+00:00",
+ "eur_lex_page": "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32009L0110",
+ "licence": "Commission Decision 2011/833/EU (metadata)",
+ "caveat": "Member states notify measures themselves; the list can be incomplete, and a listed measure may since have been amended or repealed.",
+ "member_states": [
+  "AUT",
+  "BEL",
+  "BGR",
+  "CYP",
+  "CZE",
+  "DEU",
+  "DNK",
+  "ESP",
+  "EST",
+  "FIN",
+  "FRA",
+  "GBR",
+  "GRC",
+  "HRV",
+  "HUN",
+  "IRL",
+  "ITA",
+  "LTU",
+  "LUX",
+  "LVA",
+  "MLT",
+  "NLD",
+  "POL",
+  "PRT",
+  "ROU",
+  "SVK",
+  "SVN",
+  "SWE"
+ ],
+ "measures": [
+  {
+   "member_state": "AUT",
+   "celex": "72009L0110AUT_176337",
+   "date": "2010-12-23",
+   "title": "Bundesgesetz, mit dem ein E-Geldgesetz 2010 erlassen und das Bankwesengesetz, das Zahlungsdienstegesetz, das Versicherungsaufsichtsgesetz, das Finanzmarktaufsichtsbehördengesetz, die Gewerbeordnung 1994, das Konsumentenschutzgesetz, das Kraftfahrzeug-Haftpflichtversicherungsgesetz und das Bundesfinanzierungsgesetz geändert werden"
+  },
+  {
+   "member_state": "BEL",
+   "celex": "72009L0110BEL_198842",
+   "date": "2012-11-30",
+   "title": "Loi modifiant la loi du 21 décembre 2009\nrelative au statut des établissements de paiement, à l’accès à\nl’activité de prestataire de services de paiement et à l’accès aux\nsystèmes de paiement et d’autres législations dans la mesure où\nelles sont relatives au statut des établissements de paiement et des\nétablissements de monnaie électronique et des associations de\ncrédit du réseau du Crédit professionnel"
+  },
+  {
+   "member_state": "BEL",
+   "celex": "72009L0110BEL_198845",
+   "date": "2012-11-30",
+   "title": "Loi modifiant la loi du 22 février 1998\nfixant le statut organique de la Banque Nationale de Belgique"
+  },
+  {
+   "member_state": "BGR",
+   "celex": "72009L0110BGR_176835",
+   "date": "2010-12-28",
+   "title": "Закон за платежните услуги и платежните системи"
+  },
+  {
+   "member_state": "BGR",
+   "celex": "72009L0110BGR_176836",
+   "date": "2010-12-28",
+   "title": "Закон за кредитните институции"
+  },
+  {
+   "member_state": "BGR",
+   "celex": "72009L0110BGR_176837",
+   "date": "2010-12-28",
+   "title": "Закон за мерките срещу изпирането на пари"
+  },
+  {
+   "member_state": "BGR",
+   "celex": "72009L0110BGR_180561",
+   "date": "2011-04-12",
+   "title": "Наредба № 16 от 16 юли 2009 г. за лицензиране на платежните институции и операторите на платежни системи"
+  },
+  {
+   "member_state": "CYP",
+   "celex": "72009L0110CYP_174162",
+   "date": "2010-11-26",
+   "title": "Οδηγία προς τις Τράπεζες για τον υπολογισμό των κεφαλαιακών απαιτήσεων και των μεγάλων χρηματοδοτικών ανοιγμάτων (Τροποποιητική) (Αρ4) του 2010."
+  },
+  {
+   "member_state": "CYP",
+   "celex": "72009L0110CYP_192285",
+   "date": "2012-06-27",
+   "title": "Ο Περί Ηλεκτρονικού Χρήματος Νόμος του 2012."
+  },
+  {
+   "member_state": "CYP",
+   "celex": "72009L0110CYP_192305",
+   "date": "2012-06-27",
+   "title": "Ο περί Παρεμπόδισης και Καταπολέμησης της Νομιμοποίησης Εσόδων από Παράνομες Δραστηριότητες (Τροποποιητικός) Νόμος του 2012."
+  },
+  {
+   "member_state": "CYP",
+   "celex": "72009L0110CYP_192546",
+   "date": "2012-06-29",
+   "title": "Οι Περί Ιδρυμάτων Ηλεκτρονικού Χρήματος Οδηγία της ΥΕΑΣΕ του 2012."
+  },
+  {
+   "member_state": "CYP",
+   "celex": "72009L0110CYP_192552",
+   "date": "2012-06-29",
+   "title": "Οι Περί Ιδρυμάτων Ηλεκτρονικού Χρήματος Οδηγία του 2012."
+  },
+  {
+   "member_state": "CYP",
+   "celex": "72009L0110CYP_193625",
+   "date": "2012-07-13",
+   "title": "Ο Περί Τραπεζικών Εργασιών (Τροποποιητικός) Νόμος του 2012."
+  },
+  {
+   "member_state": "CYP",
+   "celex": "72009L0110CYP_193626",
+   "date": "2012-07-13",
+   "title": "Ο Περί Τραπεζικών Εργασιών (Τροποποιητικός) Νόμος του 2012."
+  },
+  {
+   "member_state": "CYP",
+   "celex": "72009L0110CYP_194848",
+   "date": "2012-08-03",
+   "title": "Ο Περί Συνεργατικών Εταιρειών (Τροποποιητικός) Νόμος του 2012."
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_124997",
+   "date": "2005-09-29",
+   "title": "Zákon č. 377/2005 Sb., o doplňkovém dozoru nad bankami, spořitelními a úvěrními družstvy, institucemi elektronických peněz, pojišťovnami a obchodníky s cennými papíry ve finančních konglomerátech a o změně některých dalších zákonů (zákon o finančních konglomerátech)"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_129633",
+   "date": "2006-03-08",
+   "title": "Zákon č. 57/2006 Sb., o změně zákonů v souvislosti se sjednocením dohledu nad finančním trhem"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_129769",
+   "date": "2006-03-08",
+   "title": "Zákon č. 62/2006 Sb., kterým se mění zákon č. 124/2002 Sb. o převodech peněžních prostředků, elektronických platebních prostředcích a platebních systémech (zákon o platebním styku), ve znění zákona č. 257/2004 Sb., a některé další zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_146029",
+   "date": "2007-05-24",
+   "title": "Zákon č. 120/2007 Sb., o změně některých zákonů v souvislosti se stanovením kapitálových požadavků na banky, spořitelní a úvěrní družstva, obchodníky s cennými papíry a na instituce elektronických peněz"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_153691",
+   "date": "2007-12-21",
+   "title": "Vyhláška č. 349/2007 Sb., kterou se mění vyhláška č. 500/2002 Sb., kterou se provádějí některá ustanovení zákona č. 563/1991 Sb., o účetnictví, ve znění pozdějších předpisů, pro účetní jednotky, které jsou podnikateli účtujícími v soustavě podvojného účetnictví, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_153692",
+   "date": "2007-12-21",
+   "title": "Vyhláška č. 350/2007 Sb., kterou se mění vyhláška č. 501/2002 Sb., kterou se provádějí některá ustanovení zákona č. 563/1991 Sb., o účetnictví, ve znění pozdějších předpisů, pro účetní jednotky, které jsou bankami a jinými finančními institucemi, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_157019",
+   "date": "2008-07-08",
+   "title": "Zákon č. 253/2008 Sb., o některých opatřeních proti legalizaci výnosů z trestné činnosti a financování terorismu"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_163365",
+   "date": "2009-07-30",
+   "title": "Zákon č. 230/2009 Sb., kterým se mění zákon č. 256/2004 Sb., o podnikání na kapitálovém trhu, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_164655",
+   "date": "2009-09-04",
+   "title": "Zákon č. 285/2009 Sb., kterým se mění některé zákony v souvislosti s přijetím zákona o platebním styku"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_175639",
+   "date": "2010-12-29",
+   "title": "Vyhláška č. 419/2010 Sb., kterou se mění vyhláška č. 500/2002 Sb., kterou se provádějí některá ustanovení zákona č. 563/1991 Sb., o účetnictví, ve znění pozdějších předpisů, pro účetní jednotky, které jsou podnikateli účtujícími v soustavě podvojného účetnictví, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_180431",
+   "date": "2011-02-28",
+   "title": "Zákon č. 41/2011 Sb., kterým se mění některé zákony v souvislosti se stanovením kapitálových požadavků a postupů dohledu nad bankami, spořitelními a úvěrními družstvy a obchodníky s cennými papíry"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_182528",
+   "date": "2011-05-27",
+   "title": "Zákon č. 139/2011 Sb., kterým se mění zákon č. 284/2009 Sb., o platebním styku, ve znění zákona č. 156/2010 Sb., a některé další zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_182591",
+   "date": "2011-05-27",
+   "title": "Vyhláška č. 141/2011 Sb., o výkonu činnosti platebních institucí, institucí elektronických peněz, poskytovatelů platebních služeb malého rozsahu a vydavatelů elektronických peněz malého rozsahu"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_182593",
+   "date": "2011-05-27",
+   "title": "Vyhláška č. 142/2011 Sb.,  o předkládání informací platebními institucemi, institucemi elektronických peněz, poskytovateli platebních služeb malého rozsahu a vydavateli elektronických peněz malého rozsahu České národní bance"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_190485",
+   "date": "2011-12-28",
+   "title": "Zákon č. 428/2011 Sb., kterým se mění některé zákony v souvislosti s přijetím zákona o důchodovém spoření a zákona o doplňkovém penzijním spoření"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_202058864",
+   "date": "2020-12-17",
+   "title": "Zákon č. 527/2020 Sb., kterým se mění zákon č. 253/2008 Sb., o některých opatřeních proti legalizaci výnosů z trestné činnosti a financování terorismu, ve znění pozdějších předpisů, a další související zákony, zákony související s přijetím zákona o evidenci skutečných majitelů a zákon č. 186/2016 Sb., o hazardních hrách, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_202107121",
+   "date": "2021-09-30",
+   "title": "Zákon č. 353/2021 Sb., kterým se mění zákon č. 21/1992 Sb., o bankách, ve znění pozdějších předpisů, a některé další zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_202201059",
+   "date": "2022-01-06",
+   "title": "Vyhláška č. 1/2022 Sb., o žádostech a oznámeních k výkonu činnosti podle zákona o platebním styku"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_202201060",
+   "date": "2022-01-06",
+   "title": "Vyhláška č. 2/2022 Sb., kterou se mění vyhláška č. 7/2018 Sb., o některých podmínkách výkonu činnosti platební instituce, správce informací o platebním účtu, poskytovatele platebních služeb malého rozsahu, instituce elektronických peněz a vydavatele elektronických peněz malého rozsahu"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_202882",
+   "date": "2012-03-22",
+   "title": "Zákon č. 89/2012 Sb., občanský zákoník"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_208592",
+   "date": "2013-08-02",
+   "title": "Zákon č. 227/2013 Sb., kterým se mění zákon č. 6/1993 Sb., o České národní bance, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_209347",
+   "date": "2013-09-10",
+   "title": "Zákon č. 278/2013 Sb., kterým se mění některé zákony v souvislosti s přijetím zákona o směnárenské činnosti"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_211450",
+   "date": "2013-09-30",
+   "title": "Zákon č. 303/2013 Sb., kterým se mění některé zákony v souvislosti s přijetím rekodifikace soukromého práva"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_216018",
+   "date": "2012-11-27",
+   "title": "Zákon č. 399/2012 Sb., o změně zákonů v souvislosti s přijetím zákona o pojistném na důchodové spoření"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_216947",
+   "date": "2013-12-31",
+   "title": "Vyhláška č. 467/2013 Sb., kterou se mění vyhláška č. 500/2002 Sb., kterou se provádějí některá ustanovení zákona č. 563/1991 Sb., o účetnictví, ve znění pozdějších předpisů, pro účetní jednotky, které jsou podnikateli účtujícími v soustavě podvojného účetnictví, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_217353",
+   "date": "2013-12-31",
+   "title": "Vyhláška č. 468/2013 Sb., kterou se mění vyhláška č. 501/2002 Sb., kterou se provádějí některá ustanovení zákona č. 563/1991 Sb., o účetnictví, ve znění pozdějších předpisů, pro účetní jednotky, které jsou bankami a jinými finančními institucemi, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_217417",
+   "date": "2014-02-28",
+   "title": "Vyhláška č. 31/2014 Sb., kterou se mění vyhláška č. 141/2011 Sb., o výkonu činnosti platebních institucí, institucí elektronických peněz, poskytovatelů platebních služeb malého rozsahu a vydavatelů elektronických peněz malého rozsahu"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_218874",
+   "date": "2014-07-22",
+   "title": "Zákon č. 135/2014 Sb., kterým se mění některé zákony v souvislosti se stanovením přístupu k činnosti bank, spořitelních a úvěrních družstev a obchodníků s cennými papíry a dohledu nad nimi"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_230730",
+   "date": "2015-10-02",
+   "title": "Vyhláška č. 250/2015 Sb., kterou se mění vyhláška č. 500/2002 Sb., kterou se provádějí některá ustanovení zákona č. 563/1991 Sb., o účetnictví, ve znění pozdějších předpisů, pro účetní jednotky, které jsou podnikateli účtujícími v soustavě podvojného účetnictví, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_230731",
+   "date": "2015-10-02",
+   "title": "Vyhláška č. 251/2015 Sb., kterou se mění vyhláška č. 501/2002 Sb., kterou se provádějí některá ustanovení zákona č. 563/1991 Sb., o účetnictví, ve znění pozdějších předpisů, pro účetní jednotky, které jsou bankami a jinými finančními institucemi, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_234114",
+   "date": "2015-12-28",
+   "title": "Zákon č. 378/2015 Sb., kterým se mění zákon č. 634/1992 Sb., o ochraně spotřebitele, ve znění pozdějších předpisů, a některé další zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_244010",
+   "date": "2016-11-14",
+   "title": "Zákon č. 368/2016 Sb., kterým se mění zákon č. 253/2008 Sb., o některých opatřeních proti legalizaci výnosů z trestné činnosti a financování terorismu, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_244011",
+   "date": "2016-12-29",
+   "title": "Zákon č. 452/2016 Sb., kterým se mění zákon č. 284/2009 Sb., o platebním styku, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_245400",
+   "date": "2015-12-28",
+   "title": "Zákon č. 377/2015 Sb., kterým se mění některé zákony v souvislosti s přijetím zákona o ukončení důchodového spoření"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_254607",
+   "date": "2017-11-13",
+   "title": "Zákon č. 370/2017 Sb., o platebním styku"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_254608",
+   "date": "2018-01-11",
+   "title": "Vyhláška č. 7/2018 Sb., o některých podmínkách výkonu činnosti platební instituce, správce informací o platebním účtu, poskytovatele platebních služeb malého rozsahu, instituce elektronických peněz a vydavatele elektronických peněz malého rozsahu"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_255764",
+   "date": "2017-11-13",
+   "title": "Zákon č. 371/2017 Sb., kterým se mění některé zákony v souvislosti s přijetím zákona o platebním styku"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_256874",
+   "date": "2017-12-20",
+   "title": "Vyhláška č. 454/2017 Sb., o informačních povinnostech některých osob oprávněných poskytovat platební služby nebo vydávat elektronické peníze"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_256875",
+   "date": "2018-01-05",
+   "title": "Vyhláška č. 1/2018 Sb., o žádostech a oznámeních k výkonu činnosti podle zákona o platebním styku"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_26296",
+   "date": "1992-01-20",
+   "title": "Zákon č. 21/1992 Sb., o bankách"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_26297",
+   "date": "1995-05-29",
+   "title": "Zákon č. 87/1995 Sb., o spořitelních a úvěrních družstvech a některých opatřeních s tím souvisejících a o doplnění zákona České národní rady č. 586/1992 Sb., o daních z příjmů, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_26299",
+   "date": "2002-04-12",
+   "title": "Zákon č. 126/2002 Sb., kterým se mění zákon č. 21/1992 Sb., o bankách, ve znění pozdějších předpisů, zákon č. 219/1995 Sb., devizový zákon, ve znění pozdějších předpisů, zákon č. 593/1992 Sb., o rezervách pro zjištění základu daně z příjmů, ve znění pozdějších předpisů, zákon č. 239/2001 Sb., o České konsolidační agentuře a o změně některých zákonů (zákon o České konsolidační agentuře), ve znění zákona č. 15/2002 Sb., zákon č. 513/1991 Sb., obchodní zákoník, ve znění pozdějších předpisů, a zákon č. 363/1999 Sb., o pojišťovnictví a o změně některých souvisejících zákonů (zákon o pojišťovnictví), ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_26311",
+   "date": "1991-12-18",
+   "title": "Zákon č. 509/1991 Sb., kterým se mění, doplňuje a upravuje občanský zákoník"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_263302",
+   "date": "2018-08-16",
+   "title": "Zákon č. 171/2018 Sb., kterým se mění některé zákony v souvislosti s přijetím zákona o distribuci pojištění a zajištění"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_26382",
+   "date": "2002-12-05",
+   "title": "Vyhláška č. 500/2002 Sb., kterou se provádějí některá ustanovení zákona č. 563/1991 Sb., o účetnictví, ve znění pozdějších předpisů, pro účetní jednotky, které jsou podnikateli účtujícími v soustavě podvojného účetnictví"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_26383",
+   "date": "2002-12-05",
+   "title": "Vyhláška č. 501/2002 Sb., kterou se provádějí některá ustanovení zákona č. 563/1991 Sb., o účetnictví, ve znění pozdějších předpisů, pro účetní jednotky, které jsou bankami a jinými finančními institucemi"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_26425",
+   "date": "1964-03-05",
+   "title": "Zákon č. 40/1964 Sb., občanský zákoník"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_26434",
+   "date": "2000-10-23",
+   "title": "Zákon č. 367/2000 Sb., kterým se mění zákon č. 40/1964 Sb., občanský zákoník, ve znění pozdějších předpisů, a některé další zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_26511",
+   "date": "1992-12-31",
+   "title": "Zákon České národní rady č. 6/1993 Sb., o České národní bance"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_26603",
+   "date": "2002-06-04",
+   "title": "Zákon č. 229/2002 Sb., o finančním arbitrovi"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_26866",
+   "date": "1992-12-28",
+   "title": "Ústavní zákon České národní rady č. 1/1993 Sb., Ústava České republiky"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_289091",
+   "date": "2020-08-11",
+   "title": "Zákon č. 338/2020 Sb., kterým se mění zákon č. 21/1992 Sb., o bankách, ve znění pozdějších předpisů, a zákon č. 87/1995 Sb., o spořitelních a úvěrních družstvech a některých opatřeních s tím souvisejících a o doplnění zákona České národní rady č. 586/1992 Sb., o daních z příjmů, ve znění pozdějších předpisů, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_30621",
+   "date": "2004-04-30",
+   "title": "Zákon č. 257/2004 Sb., kterým se mění některé zákony v souvislosti s přijetím zákona o podnikání na kapitálovém trhu, zákona o kolektivním investování a zákona o dluhopisech"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72009L0110CZE_33430",
+   "date": "2004-09-24",
+   "title": "Zákon č. 500/2004 Sb., správní řád"
+  },
+  {
+   "member_state": "DEU",
+   "celex": "72009L0110DEU_179807",
+   "date": "2011-03-08",
+   "title": "Gesetz zur Umsetzung der Zweiten E-Geld-Richtlinie"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72009L0110DNK_179511",
+   "date": "2010-12-22",
+   "title": "Lov om ændring af lov om betalingstjenester, lov om finansiel virksomhed, lov om forebyggende foranstaltninger mod hvidvask af udbytte og finansiering af terrorisme og lov om visse forbrugeraftaler"
+  },
+  {
+   "member_state": "ESP",
+   "celex": "72009L0110ESP_184887",
+   "date": "2011-07-27",
+   "title": "Ley 21/2011, de 26 de julio, de dinero electrónico"
+  },
+  {
+   "member_state": "ESP",
+   "celex": "72009L0110ESP_190548",
+   "date": "2012-05-05",
+   "title": "Real Decreto 778/2012, de 4 de mayo, de régimen jurídico de las entidades de dinero electrónico"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72009L0110EST_184252",
+   "date": "2011-07-08",
+   "title": "Makseasutuste ja e-raha asutuste seadus"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72009L0110EST_184258",
+   "date": "2011-07-08",
+   "title": "Finantsinspektsiooni seadus"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72009L0110EST_184260",
+   "date": "2011-07-08",
+   "title": "Rahapesu ja terrorismi rahastamise tõkestamise seadus1"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72009L0110EST_184261",
+   "date": "2011-07-08",
+   "title": "Krediidiasutuste seadus1"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72009L0110FIN_184950",
+   "date": "2011-07-28",
+   "title": "Laki maksulaitoslain muuttamisesta / Lag om ändring av lagen om betalningsinstitut"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72009L0110FIN_184951",
+   "date": "2011-07-28",
+   "title": "Laki ulkomaisen maksulaitoksen toiminnasta Suomessa annetun lain 12 §:n muuttamisesta / Lag om ändring av 12 § i lagen om utländska betalningsinstituts verksamhet i Finland"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72009L0110FIN_184952",
+   "date": "2011-07-28",
+   "title": "Laki luottolaitostoiminnasta annetun lain muuttamisesta / Lag om ändring av kreditinstitutslagen"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72009L0110FIN_184953",
+   "date": "2011-07-28",
+   "title": "Laki Finanssivalvonnasta annetun lain muuttamisesta / Lag om ändring av lagen om Finansinspektionen"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72009L0110FIN_184955",
+   "date": "2011-07-28",
+   "title": "Laki sijoituspalveluyrityksistä annetun lain 6 §:n muuttamisesta / Lag om ändring av 6 § i lagen om värdepappersföretag"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72009L0110FIN_184956",
+   "date": "2011-07-28",
+   "title": "Laki tietoyhteiskunnan palvelujen tarjoamisesta annetun lain 4 §:n muuttamisesta / Lag om ändring av 4 § i lagen om tillhandahållande av informationssamhällets tjänster"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72009L0110FIN_184957",
+   "date": "2011-07-28",
+   "title": "Laki maksupalvelulain 8 ja 78 §:n muuttamisesta / Lag om ändring av 8 och 78 § i betaltjänstlagen"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72009L0110FIN_184958",
+   "date": "2011-07-28",
+   "title": "Laki rahanpesun ja terrorismin rahoittamisen estämisestä ja selvittämisestä annetun lain 2 ja 16 §:n muuttamisesta / Lag om ändring av 2 och 16 § i lagen om förhindrande och utredning av penningtvätt och av finansiering av terrorism"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72009L0110FIN_184959",
+   "date": "2011-07-28",
+   "title": "Laki Finanssivalvonnan valvontamaksusta annetun lain muuttamisesta / Lag om ändring av lagen om Finansinspektionens tillsynsavgift"
+  },
+  {
+   "member_state": "FRA",
+   "celex": "72009L0110FRA_177295",
+   "date": "2010-10-23",
+   "title": "article 23 de la loi n°2010-1249 du 22 octobre 2010 de régulation bancaire et financière"
+  },
+  {
+   "member_state": "FRA",
+   "celex": "72009L0110FRA_201705",
+   "date": "2013-01-29",
+   "title": "articles 1er à 33 de la LOI n° 2013-100 du 28 janvier 2013 portant diverses dispositions d'adaptation de la législation au droit de l'Union européenne en matière économique et financière"
+  },
+  {
+   "member_state": "FRA",
+   "celex": "72009L0110FRA_203816",
+   "date": "2013-05-04",
+   "title": "Décret no 2013-372 du 2 mai 2013 pris pour l’application de la loi no 2013-100 du 28 janvier 2013 portant diverses dispositions d’adaptation de la législation au droit de l’Union européenne\nen matière économique et financière"
+  },
+  {
+   "member_state": "FRA",
+   "celex": "72009L0110FRA_203818",
+   "date": "2013-05-04",
+   "title": "Arrêté du 2 mai 2013 portant sur la réglementation prudentielle des établissements de monnaie électronique"
+  },
+  {
+   "member_state": "FRA",
+   "celex": "72009L0110FRA_204044",
+   "date": "2013-05-08",
+   "title": "Décret no 2013-383 du 6 mai 2013 pris pour l’application de la loi no 2013-100 du 28 janvier 2013 portant diverses dispositions d’adaptation de la législation au droit de l’Union européenne en matière économique et financière"
+  },
+  {
+   "member_state": "GBR",
+   "celex": "72009L0110GBR_179144",
+   "date": "2011-01-18",
+   "title": "The Electronic Money Regulations 2011"
+  },
+  {
+   "member_state": "GBR",
+   "celex": "72009L0110GBR_186851",
+   "date": "2011-09-29",
+   "title": "FINANCIAL SERVICES (ELECTRONIC MONEY) REGULATIONS\n2011"
+  },
+  {
+   "member_state": "GBR",
+   "celex": "72009L0110GBR_202058610",
+   "date": "2020-12-08",
+   "title": "2020 No. 1275 \nFINANCIAL SERVICES AND MARKETS \nThe Payment Services and Electronic Money (Amendment) Regulations 2020"
+  },
+  {
+   "member_state": "GRC",
+   "celex": "72009L0110GRC_186842",
+   "date": "2011-10-03",
+   "title": "Ενισχυμένα μέτρα εποπτείας και εξυγίανσης των πι−\nστω τικών ιδρυμάτων – Ρύθμιση θεμάτων χρημα τοπι−\nστωτικού χαρακτήρα – Κύρωση της Σύμβασης −\nΠλαίσιο του Ευρωπαϊκού Ταμείου Χρηματοπιστωτικής\nΣταθερότητας και των τροποποιήσεών της και άλλες\nδιατάξεις."
+  },
+  {
+   "member_state": "GRC",
+   "celex": "72009L0110GRC_259127",
+   "date": "2018-05-15",
+   "title": "Eνσωμάτωση στην ελληνική νομοθεσία της Οδηγίας 2015/2366/ΕΕ για τις υπηρεσίες πληρωμών\nκαι άλλες διατάξεις."
+  },
+  {
+   "member_state": "HRV",
+   "celex": "72009L0110HRV_196900",
+   "date": "2012-11-07",
+   "title": "Odluka o registru institucija za platni promet i registrima institucija za elektronički novac"
+  },
+  {
+   "member_state": "HRV",
+   "celex": "72009L0110HRV_196907",
+   "date": "2012-11-07",
+   "title": "Odluka o zaštiti novčanih sredstava imatelja elektroničkog novca"
+  },
+  {
+   "member_state": "HRV",
+   "celex": "72009L0110HRV_197627",
+   "date": "2013-06-18",
+   "title": "Zakon o kreditnim institucijama"
+  },
+  {
+   "member_state": "HRV",
+   "celex": "72009L0110HRV_197628",
+   "date": "2013-06-18",
+   "title": "Zakon o izmjenama Zakona o kreditnim institucijama"
+  },
+  {
+   "member_state": "HRV",
+   "celex": "72009L0110HRV_197630",
+   "date": "2013-06-18",
+   "title": "Zakon o izmjenama i dopunama Zakona o kreditnim institucijama"
+  },
+  {
+   "member_state": "HRV",
+   "celex": "72009L0110HRV_205424",
+   "date": "2013-06-18",
+   "title": "Zakon o sprječavanju pranja novca i financiranja terorizma"
+  },
+  {
+   "member_state": "HRV",
+   "celex": "72009L0110HRV_205425",
+   "date": "2013-06-18",
+   "title": "Zakon o izmjeni i dopuni Zakona o sprječavanju pranja novca i financiranja terorizma"
+  },
+  {
+   "member_state": "HRV",
+   "celex": "72009L0110HRV_205431",
+   "date": "2013-06-18",
+   "title": "Zakon o dopunama Zakona o kreditnim institucijama"
+  },
+  {
+   "member_state": "HRV",
+   "celex": "72009L0110HRV_205432",
+   "date": "2013-06-18",
+   "title": "Zakon o izmjenama i dopunama Zakona o kreditnim institucijama"
+  },
+  {
+   "member_state": "HRV",
+   "celex": "72009L0110HRV_212298",
+   "date": "2013-12-30",
+   "title": "Zakon o kreditnim institucijama"
+  },
+  {
+   "member_state": "HRV",
+   "celex": "72009L0110HRV_223754",
+   "date": "2018-01-19",
+   "title": "Zakon o izmjenama i dopunama Zakona o kreditnim institucijama"
+  },
+  {
+   "member_state": "HRV",
+   "celex": "72009L0110HRV_254786",
+   "date": "2018-01-19",
+   "title": "Zakon o izmjeni i dopunama Zakona o kreditnim institucijama"
+  },
+  {
+   "member_state": "HRV",
+   "celex": "72009L0110HRV_255801",
+   "date": "2018-06-21",
+   "title": "Zakon o izmjenama i dopunama Zakona o kreditnim institucijama"
+  },
+  {
+   "member_state": "HRV",
+   "celex": "72009L0110HRV_261191",
+   "date": "2018-07-31",
+   "title": "Zakon o elektroničkom novcu"
+  },
+  {
+   "member_state": "HRV",
+   "celex": "72009L0110HRV_261863",
+   "date": "2018-08-14",
+   "title": "Odluka o zaštiti novčanih sredstava korisnika platnih usluga"
+  },
+  {
+   "member_state": "HRV",
+   "celex": "72009L0110HRV_261864",
+   "date": "2018-08-14",
+   "title": "Odluka o regulatornom kapitalu institucija za elektronički novac"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72009L0110HUN_124061",
+   "date": "2005-09-14",
+   "title": "2001. évi LVIII.\ntörvény\na Magyar Nemzeti Bankról"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72009L0110HUN_151814",
+   "date": "2007-12-15",
+   "title": "2007. évi CXXXVI. törvény a pénzmosás és a terrorizmus finanszírozása megelõzésérõl és megakadályozásáról"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72009L0110HUN_164908",
+   "date": "2009-11-27",
+   "title": "2009. évi LXXXV. törvény a pénzforgalmi szolgáltatás nyújtásáról"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72009L0110HUN_165950",
+   "date": "2010-01-08",
+   "title": "A Kormány 327/2009. (XII. 29.) Korm. rendelete az egyes pénz- és tőkepiaci szolgáltatásokat is végző egyéb vállalkozások éves beszámoló készítési és könyvvezetési kötelezettségének sajátosságairól"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72009L0110HUN_166142",
+   "date": "2010-01-15",
+   "title": "1992. évi XXXVIII.\ntörvény\naz államháztartásról"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72009L0110HUN_176236",
+   "date": "2011-01-17",
+   "title": "2010. évi CLVIII. törvény\na Pénzügyi Szervezetek Állami Felügyeletéről"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72009L0110HUN_176237",
+   "date": "2011-01-17",
+   "title": "2010. évi CLIX. törvény\negyes pénzügyi tárgyú törvények módosításáról"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72009L0110HUN_24707",
+   "date": "2003-11-27",
+   "title": "2003. évi CI. törvény a postáról"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72009L0110HUN_25514",
+   "date": "1996-12-12",
+   "title": "1996. évi CXII. törvény a hitelintézetekről és pénzügyi vállakozásokról"
+  },
+  {
+   "member_state": "IRL",
+   "celex": "72009L0110IRL_180916",
+   "date": "2011-04-26",
+   "title": "European Communities (Electronic Money) Regulations 2011"
+  },
+  {
+   "member_state": "ITA",
+   "celex": "72009L0110ITA_190465",
+   "date": "2012-04-28",
+   "title": "Attuazione della direttiva 2009/110/CE, concernente l'avvio, l'esercizio e la vigilanza prudenziale dell'attività degli istituti di moneta elettronica, che modifica le direttive 2005/60/CE e 2006/48/CE e che abroga la direttiva 2000/46/CE."
+  },
+  {
+   "member_state": "ITA",
+   "celex": "72009L0110ITA_193694",
+   "date": "2012-07-16",
+   "title": "Disposizioni di vigilanza per gli istituti di pagamento e gli istituti di moneta elettronica."
+  },
+  {
+   "member_state": "LTU",
+   "celex": "72009L0110LTU_125373",
+   "date": "2002-09-18",
+   "title": "Lietuvos Respublikos finansų įstaigų įstatymas Nr. IX-1068"
+  },
+  {
+   "member_state": "LTU",
+   "celex": "72009L0110LTU_188342",
+   "date": "2011-12-01",
+   "title": "Lietuvos Respublikos Lietuvos banko įstatymo 1, 6, 7, 8, 11, 12, 14, 19, 20, 25, 31, 33, 35, 36, 38, 47, 49, 50, 53, 54, 541, 55 straipsnių, ketvirtojo ir penktojo skirsnių pavadinimų pakeitimo, 26, 27, 28, 29, 30, 32, 37 straipsnių pripažinimo netekusiais galios ir įstatymo priedo papildymo įstatymo 2, 3, 4, 5, 11 ir 32 straipsnių pakeitimo įstatymas Nr. XI-1667"
+  },
+  {
+   "member_state": "LTU",
+   "celex": "72009L0110LTU_188343",
+   "date": "2011-12-01",
+   "title": "Lietuvos Respublikos Lietuvos banko įstatymo 3, 6, 8, 11, 12, 41, 51, 52 straipsnių, septintojo skirsnio ir priedo pakeitimo ir papildymo ir įstatymo papildymo septintuoju(1) skirsniu ir nauju 1 priedu įstatymas Nr. XI-1666"
+  },
+  {
+   "member_state": "LTU",
+   "celex": "72009L0110LTU_188410",
+   "date": "2011-12-31",
+   "title": "Lietuvos Respublikos elektroninių pinigų ir elektroninių pinigų įstaigų įstatymas Nr. XI-1868"
+  },
+  {
+   "member_state": "LTU",
+   "celex": "72009L0110LTU_188411",
+   "date": "2011-12-31",
+   "title": "Lietuvos Respublikos finansų įstaigų įstatymo 2, 3 ir 4 straipsnių pakeitimo ir priedo papildymo įstatymas Nr. XI-1872"
+  },
+  {
+   "member_state": "LTU",
+   "celex": "72009L0110LTU_188413",
+   "date": "2011-12-31",
+   "title": "Lietuvos Respublikos pinigų plovimo ir teroristų finansavimo prevencijos įstatymo 2, 4, 10 straipsnių pakeitimo ir priedo papildymo įstatymas Nr. XI-1877"
+  },
+  {
+   "member_state": "LTU",
+   "celex": "72009L0110LTU_188873",
+   "date": "2012-01-21",
+   "title": "Lietuvos banko valdybos 2012 m. sausio 12 d. nutarimas Nr. 03-5 „Dėl Lietuvos banko valdybos 2009 m. gruodžio 24 d. nutarimo Nr. 240 „Dėl Mokėjimo įstaigų nuosavo kapitalo skaičiavimo taisyklių“ pakeitimo“"
+  },
+  {
+   "member_state": "LTU",
+   "celex": "72009L0110LTU_188874",
+   "date": "2012-01-21",
+   "title": "Lietuvos banko valdybos 2012 m. sausio 12 d. nutarimas Nr. 03-6 „Dėl Lietuvos banko valdybos 2008 m. gegužės 15 d. nutarimo Nr. 82 „Dėl Kredito įstaigoms skirtų nurodymų, kuriais siekiama užkirsti kelią pinigų plovimui ir (ar) teroristų finansavimui“ pakeitimo“"
+  },
+  {
+   "member_state": "LUX",
+   "celex": "72009L0110LUX_182054",
+   "date": "2011-05-24",
+   "title": "Loi du 20 mai 2011\n– portant transposition:\n– de la directive 2009/110/CE du Parlement européen et du Conseil du 16 septembre 2009\nconcernant l’accès à l’activité des établissements de monnaie électronique et son exercice ainsi que la surveillance prudentielle de ces établissements, modifiant les directives 2005/60/CE et 2006/48/CE et abrogeant la directive 2000/46/CE;\n– de la directive 2009/44/CE du Parlement européen et du Conseil du 6 mai 2009 modifiant la directive 98/26/CE concernant le caractère définitif du règlement dans les systèmes de paiement et de règlement des opérations sur titres et la directive 2002/47/CE concernant les contrats de garantie financière, en ce qui concerne les systèmes liés et les créances privées;\n– portant modification:\n– de la loi du 10 novembre 2009 relative aux services de paiement, à l’activité d’établissement de monnaie électronique et au caractère définitif du règlement dans les systèmes de paiement et les systèmes de règlement des opérations sur titres;\n– de la loi du 5 août 2005 sur les contrats de garantie financière;\n– de la loi modifiée du 12 novembre 2004 relative à la lutte contre le blanchiment et contre le financement du terrorisme;\n– de la loi modifiée du 5 avril 1993 relative au secteur financier;\n– de la loi modifiée du 23 décembre 1998 portant création d’une commission de surveillance du secteur financier."
+  },
+  {
+   "member_state": "LVA",
+   "celex": "72009L0110LVA_176185",
+   "date": "1995-10-24",
+   "title": "Kredītiestāžu likums"
+  },
+  {
+   "member_state": "LVA",
+   "celex": "72009L0110LVA_179506",
+   "date": "2001-05-22",
+   "title": "Likums \"Par zvērinātiem revidentiem\""
+  },
+  {
+   "member_state": "LVA",
+   "celex": "72009L0110LVA_179872",
+   "date": "2011-04-01",
+   "title": "Maksājumu pakalpojumu likums"
+  },
+  {
+   "member_state": "LVA",
+   "celex": "72009L0110LVA_180582",
+   "date": "2008-07-30",
+   "title": "Noziedzīgi iegūtu līdzekļu legalizācijas un terorisma finansēšanas novēršanas likums (ar grozījumiem, kas izdarīti līdz 2011.gada 31.martam)"
+  },
+  {
+   "member_state": "LVA",
+   "celex": "72009L0110LVA_180773",
+   "date": "2011-04-26",
+   "title": "Finanšu un kapitāla tirgus komisijas 2011.gada 15.aprīļa normatīvie noteikumi Nr.63 \"Maksājumu iestādes un elektroniskās naudas iestādes darbību regulējošo prasību un pārskatu sagatavošanas normatīvie noteikumi\""
+  },
+  {
+   "member_state": "LVA",
+   "celex": "72009L0110LVA_202401763",
+   "date": "2024-04-09",
+   "title": "Latvijas Bankas 2024. gada 4. aprīļa noteikumi Nr. 291 \"Maksājumu iestādes un elektroniskās naudas iestādes darbību regulējošo prasību un pārskatu sagatavošanas noteikumi\""
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72009L0110MLT_182010",
+   "date": "2011-05-13",
+   "title": "L.N. 191 of 2011\nFINANCIAL INSTITUTIONS ACT\n(CAP. 376)\nFinancial Institutions Act (Safeguarding of Funds)\nRegulations, 2011"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72009L0110MLT_185219",
+   "date": "2011-06-24",
+   "title": "ACT No. X of 2011\nAN ACT to amend various financial services laws."
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72009L0110MLT_185220",
+   "date": "1001-01-01",
+   "title": "BANKING SUPERVISION UNIT\nFINANCIAL INSTITUTIONS RULES\nAPPLICATION PROCEDURES AND REQUIREMENTS FOR AUTHORISATION OF LICENCES UNDER THE\nFINANCIAL INSTITUTIONS ACT 1994\nRef: FIR/01/2011"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72009L0110MLT_185221",
+   "date": "1001-01-01",
+   "title": "BANKING SUPERVISION UNIT\nFINANCIAL INSTITUTIONS RULES\nSUPERVISORY AND REGULATORY REQUIREMENTS\nOF INSTITUTIONS AUTHORISED UNDER THE\nFINANCIAL INSTITUTIONS ACT 1994\nRef: FIR/02/2011"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72009L0110MLT_185222",
+   "date": "1001-01-01",
+   "title": "BANKING SUPERVISION UNIT\nFINANCIAL INSTITUTIONS RULES\nTAKING UP, PURSUIT OF AND PRUDENTIAL SUPERVISION OF THE BUSINESS OF FINANCIAL INSTITUTIONS AUTHORISED TO ISSUE ELECTRONIC MONEY UNDER THE FINANCIAL INSTITUTIONS ACT 1994\nRef: FIR/03/2011"
+  },
+  {
+   "member_state": "NLD",
+   "celex": "72009L0110NLD_186861",
+   "date": "2011-06-29",
+   "title": "Besluit van 22 juni 2011 tot wijziging van het Besluit Gedragstoezicht financiële ondernemingen Wft in verband met de implementatie van titel III van richtlijn nr. 2009/110/EG van het Europees Parlement en de Raad van de Europese Unie van 16 september 2009 betreffende de toegang tot, de uitoefening van en het prudentieel toezicht op de werkzaamheden van instellingen voor elektronisch geld, tot wijziging van de richtlijnen 2005/60/EG en 2006/48/EG en tot intrekking van richtlijn 2000/46/EG (Pb EU L 267)"
+  },
+  {
+   "member_state": "NLD",
+   "celex": "72009L0110NLD_188377",
+   "date": "2011-12-30",
+   "title": "Wet van 22 december 2011 tot wijziging van de Wet op het financieel toezicht en enige andere wetten ter implementatie van richtlijn nr. 2009/110/EG van het Europees Parlement en de Raad betreffende de toegang tot, de uitoefening van en het prudentieel toezicht op de werkzaamheden van instellingen voor elektronisch geld, tot wijziging van de Richtlijnen 2005/60/EG en 2006/48/EG en tot intrekking van Richtlijn 2000/46/EG (PbEU L 267)"
+  },
+  {
+   "member_state": "NLD",
+   "celex": "72009L0110NLD_188378",
+   "date": "2011-12-30",
+   "title": "Besluit van 22 december 2011, houdende wijziging van enkele algemene maatregelen van bestuur op het gebied van het financieel toezicht in verband met de implementatie van richtlijn nr. 2009/110/EG van het Europees Parlement en de Raad van 16 september 2009 betreffende de toegang tot, de uitoefening van en het prudentieel toezicht op de werkzaamheden van instellingen voor elektronisch geld, tot wijziging van de Richtlijnen 2005/60/EG en 2006/48/EG en tot intrekking van Richtlijn 2000/46/EG (PbEU L 267)"
+  },
+  {
+   "member_state": "NLD",
+   "celex": "72009L0110NLD_188379",
+   "date": "2011-12-30",
+   "title": "Wijziging van de Vrijstellingsregeling Wft in verband met de implementatie van richtlijn 2009/110/EG van het Europees Parlement en de Raad betreffende de toegang tot, de uitoefening van en het prudentieel toezicht op de werkzaamheden van instellingen voor elektronisch geld, tot wijziging van de Richtlijnen 2005/60/EG en 2006/48/EG en tot intrekking van Richtlijn 2000/46/EG (PbEU L 267) nr. FM/2011/10259 M"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72009L0110POL_155769",
+   "date": "2006-09-04",
+   "title": "Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym (z pózn. zm.)"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72009L0110POL_209044",
+   "date": "2013-09-06",
+   "title": "Ustawa z dnia 12 lipca 2013 r. o zmianie ustawy o usługach płatniczych oraz niektórych innych ustaw"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72009L0110POL_209425",
+   "date": "2013-09-27",
+   "title": "rozporządzenie Ministra Finansów z dnia 25 września 2013 r. w sprawie metody obliczania kwoty o której mowa w art. 132m ust. 2 pkt 2 lit. b ustawy o usługach płatniczych"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72009L0110POL_21780",
+   "date": "2002-10-11",
+   "title": "Ustawa z 12 września 2002 o elektronicznych instrumentach płatniczych"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72009L0110POL_21809",
+   "date": "2003-10-08",
+   "title": "Rozporządzenie Ministra Finansów z 24 września 2003\nw sprawie określenia sposobu, zakresu i terminów przekazywania przez agentów rozliczeniowych informacji o prowadzonej przez nich działalności"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72009L0110POL_21814",
+   "date": "2003-10-08",
+   "title": "Rozporządzenie Ministra Finansów\nz 24 września 2003 w sprawie sposobu, zakresu i terminów przekazywania przez wydawców kart płatniczych danych o wydawanych przez nich kartach płatniczych"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72009L0110POL_21815",
+   "date": "2003-10-08",
+   "title": "Rozprządzenie Ministra Finansów z 24 września 2003\nw sprawie określenia zasad ostrożnościowych, określających dopuszczalne ryzyko w działalności instytucji pieniądza elektronicznego, oraz zakresu ich stosowania, rodzajów instrumentów finansowych i zasad inwestowania w nie środków z tytułu zobowiązań podjętych w wyniku wydawania pieniądza elektronicznego oraz innych zasad ograniczania ryzyka"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72009L0110POL_21816",
+   "date": "2003-10-08",
+   "title": "Rozporządzenie Ministra Finansów z 24 września 2003\nw sprawie określenia sposobu, zakresu i terminów przekazywania przez banki i instytucje pieniądza elektronicznego danych dotyczących wydanych przez nie instrumentów pieniądza elektronicznego"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72009L0110POL_21818",
+   "date": "2003-10-08",
+   "title": "Rozporządzenie Ministra Finansów z 24 września 2003 w sprawie określenia sądów polubownych właściwych do rozpoznawania spraw związanych z wydawaniem i używaniem elektronicznych instrumentów płatniczych"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72009L0110PRT_195198",
+   "date": "2012-08-23",
+   "title": "•Lei n.º 34/2012. D.R. n.º 163, Série I de 2012-08-23\n\nAssembleia da República\n\n\nAutoriza o Governo a regular o acesso à atividade das instituições de moeda eletrónica e da prestação de serviços de emissão de moeda eletrónica, no âmbito da transposição da Diretiva n.º 2009/110/CE, do Parlamento Europeu e do Conselho, de 16 de setembro, relativa ao acesso à atividade das instituições de moeda eletrónica, ao seu exercício e à sua supervisão prudencial"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72009L0110PRT_197771",
+   "date": "2012-11-07",
+   "title": "•Decreto-Lei n.º 242/2012. D.R. n.º 215, Série I de 2012-11-07\n\nMinistério das Finanças\n\n\nNo uso de autorização concedida pela Lei n.º 34/2012, de 23 de agosto, transpõe a Diretiva n.º 2009/110/CE, do Parlamento Europeu e do Conselho, de 16 de setembro, relativa ao acesso à atividade das instituições de moeda eletrónica, ao seu exercício e à sua supervisão prudencial, que altera as Diretivas n.os 2005/60/CE e 2006/48/CE e revoga a Diretiva n.º 2000/46/CE"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72009L0110PRT_197772",
+   "date": "2012-08-23",
+   "title": "•Lei n.º 34/2012. D.R. n.º 163, Série I de 2012-08-23\n\nAssembleia da República\n\nAutoriza o Governo a regular o acesso à atividade das instituições de moeda eletrónica e da prestação de serviços de emissão de moeda eletrónica, no âmbito da transposição da Diretiva n.º 2009/110/CE, do Parlamento Europeu e do Conselho, de 16 de setembro, relativa ao acesso à atividade das instituições de moeda eletrónica, ao seu exercício e à sua supervisão prudencial"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72009L0110PRT_199856",
+   "date": "2013-01-04",
+   "title": "•Declaração de Retificação n.º 1-A/2013. D.R. n.º 3, Suplemento, Série I de 2013-01-04\n\nPresidência do Conselho de Ministros - Secretaria-Geral\n\n\nRetifica o Decreto-Lei n.º 242/2012, de 7 de novembro de 2012, do Ministério das Finanças, que no uso de autorização concedida pela Lei n.º 34/2012, de 23 de agosto, transpõe a Diretiva n.º 2009/110/CE, do Parlamento Europeu e do Conselho, de 16 de setembro, relativa ao acesso à atividade das instituições de moeda eletrónica, ao seu exercício e à sua supervisão prudencial, que altera as Diretivas n.os 2005/60/CE e 2006/48/CE e revoga a Diretiva n.º 2000/46/CE, publicado no Diário da República, n.º 215, 1.ª série, de 7 de novembro de 2012"
+  },
+  {
+   "member_state": "ROU",
+   "celex": "72009L0110ROU_180954",
+   "date": "2010-04-01",
+   "title": "Ordonanţă de urgenţă pentru modificarea şi completarea Ordonanţei de urgenţă a Guvernului nr. 99/2006 privind instituţiile de credit şi adecvarea capitalului şi a altor acte normative"
+  },
+  {
+   "member_state": "ROU",
+   "celex": "72009L0110ROU_180956",
+   "date": "2010-12-10",
+   "title": "Lege privind aprobarea Ordonanţei de urgenţă nr. 26/2010 pentru modificarea şi completarea Ordonanţei de urgenţă nr.99/2006 privind instituţiile de credit şi adecvarea capitalului şi a altor acte normative"
+  },
+  {
+   "member_state": "ROU",
+   "celex": "72009L0110ROU_183477",
+   "date": "2011-06-22",
+   "title": "Lege privind activitatea de emitere de monedă electronică"
+  },
+  {
+   "member_state": "ROU",
+   "celex": "72009L0110ROU_184698",
+   "date": "2011-07-18",
+   "title": "Regulament privind instituţiile emitente de monedă electronică"
+  },
+  {
+   "member_state": "ROU",
+   "celex": "72009L0110ROU_187478",
+   "date": "2011-11-09",
+   "title": "Hotărârea Guvernului pentru modificarea art.7 alin.2 lit.c) din Regulamentul de aplicare a prevederilor Legii nr. 656/2002 pentru prevenirea şi sancţionarea spălării banilor, precum şi pentru instituirea unor măsuri de prevenire şi combatere a finanţării actelor de terorism, aprobat prin Hotărârea Guvernului nr. 594/2008"
+  },
+  {
+   "member_state": "ROU",
+   "celex": "72009L0110ROU_190370",
+   "date": "2011-08-29",
+   "title": "Ordonanţa Guvernului privind dobânda legală remuneratorie şi penalizatoare pentru obligaţii băneşti, precum şi pentru reglementarea unor măsuri financiar-fiscale în domeniul bancar"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72009L0110SVK_157458",
+   "date": "2008-08-01",
+   "title": "Zákon č. 297/2008 Z. z. o ochrane pred legalizáciou príjmov z trestnej činnosti a o ochrane pred financovaním terorizmu a o zmene a doplnení niektorých zákonov"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72009L0110SVK_187555",
+   "date": "2011-11-16",
+   "title": "Zákon č. 394/2011 Z. z., ktorým sa mení a dopĺňa zákon č. 492/2009 Z. z. o platobných službách a o zmene a doplnení niektorých zákonov v znení zákona č. 130/2011 Z. z. a ktorým sa menia a dopĺňajú niektoré zákony"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72009L0110SVK_188033",
+   "date": "2011-11-25",
+   "title": "Opatrenie Národnej banky Slovenska č. 14/2011 z 15. novembra 2011, ktorým sa ustanovujú niektoré podrobnosti povoľovania na výkon činnosti a podnikania platobných inštitúcií a inštitúcií elektronických peňazí"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72009L0110SVK_188034",
+   "date": "2011-11-25",
+   "title": "Opatrenie Národnej banky Slovenska č. 15/2011 z 15. novembra 2011 o predkladaní výkazov platobnými inštitúciami a inštitúciami elektronických peňazí"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72009L0110SVK_202404644",
+   "date": "2024-10-04",
+   "title": "Zákon č. 248/2024 Z. z. o niektorých povinnostiach a oprávneniach v oblasti kryptoaktív a o zmene a doplnení niektorých zákonov"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72009L0110SVK_21906",
+   "date": "2002-08-01",
+   "title": "Zákon č. 429/2002 Z. z. o burze cenných papierov"
+  },
+  {
+   "member_state": "SVN",
+   "celex": "72009L0110SVN_175353",
+   "date": "2010-10-08",
+   "title": "Zakon o spremembah in dopolnitvah Zakona o bančništvu (ZBan-1E)"
+  },
+  {
+   "member_state": "SVN",
+   "celex": "72009L0110SVN_180948",
+   "date": "2011-02-11",
+   "title": "Zakon o spremembah in dopolnitvah Zakona o plačilnih storitvah in sistemih (ZPlaSS-B)"
+  },
+  {
+   "member_state": "SVN",
+   "celex": "72009L0110SVN_181691",
+   "date": "2011-04-22",
+   "title": "Sklep o vsebini zahteve za izdajo dovoljenja za opravljanje storitev izdajanja elektronskega denarja kot družba za izdajo elektronskega denarja, družba za izdajo elektronskega denarja z opustitvijo ter dovoljenja za pridobitev kvalificiranega deleža v družbi za izdajo elektronskega denarja"
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72009L0110SWE_183672",
+   "date": "2011-06-21",
+   "title": "Lag om elektroniska pengar."
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72009L0110SWE_183674",
+   "date": "2011-06-21",
+   "title": "Lag om ändring i lagen (2004:297)om bank- och finansieringsrörelse."
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72009L0110SWE_183675",
+   "date": "2011-06-21",
+   "title": "Lag om ändring i lagen 2009:62 om åtgärder mot penningtvätt och finansiering av terrorism."
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72009L0110SWE_183676",
+   "date": "2011-06-21",
+   "title": "Lag om ändring i konkurslagen (1987:672)."
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72009L0110SWE_183677",
+   "date": "2011-06-21",
+   "title": "Lag om ändring i lagen (1995:1559)om årsredovisning i kreditinstitut och värdepappersbolag."
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72009L0110SWE_183679",
+   "date": "2011-06-21",
+   "title": "Lag om ändring i lagen (2000:35) om byte av redovisningsvaluta i finansiella företag."
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72009L0110SWE_183682",
+   "date": "2011-06-21",
+   "title": "Lag om ändring i lagen (2006:531)om särskild tillsyn över finansiella konglomerat."
+  }
+ ]
+}

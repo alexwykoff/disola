@@ -1,0 +1,2254 @@
+{
+ "directive_celex": "32014L0065",
+ "source": "Publications Office Cellar SPARQL (publications.europa.eu/webapi/rdf/sparql)",
+ "retrieved_at": "2026-12-11T20:59:40+00:00",
+ "eur_lex_page": "https://eur-lex.europa.eu/legal-content/EN/NIM/?uri=CELEX:32014L0065",
+ "licence": "Commission Decision 2011/833/EU (metadata)",
+ "caveat": "Member states notify measures themselves; the list can be incomplete, and a listed measure may since have been amended or repealed.",
+ "member_states": [
+  "AUT",
+  "BEL",
+  "BGR",
+  "CYP",
+  "CZE",
+  "DEU",
+  "DNK",
+  "ESP",
+  "EST",
+  "FIN",
+  "FRA",
+  "GBR",
+  "GRC",
+  "HRV",
+  "HUN",
+  "IRL",
+  "ITA",
+  "LTU",
+  "LUX",
+  "LVA",
+  "MLT",
+  "NLD",
+  "POL",
+  "PRT",
+  "ROU",
+  "SVK",
+  "SVN",
+  "SWE"
+ ],
+ "measures": [
+  {
+   "member_state": "AUT",
+   "celex": "72014L0065AUT_202603104",
+   "date": "2026-04-23",
+   "title": "Bundesgesetz, mit dem das Börsegesetz 2018, das Kapitalmarktgesetz 2019, das Referenzwerte-Vollzugsgesetz und das Wertpapieraufsichtsgesetz 2018 geändert werden"
+  },
+  {
+   "member_state": "AUT",
+   "celex": "72014L0065AUT_222719",
+   "date": "2014-12-29",
+   "title": "BMF: Umsetzung von Art. 92 mit Bundesgesetz über die Sanierung und Abwicklung von Banken sowie Änderung des Bankwesengesetzes, des Finanzmarktaufsichtsbehördengesetzes, der Insolvenzordnung, des Übernahmegesetzes, des Wertpapieraufsichtsgesetzes 2007, des Alternativen Investmentfonds Manager-Gesetzes, des Ratingagenturenvollzugsgesetzes und des Stabilitätsabgabegesetzes und Aufhebung des Bankeninterventions- und –restrukturierungsgesetzes"
+  },
+  {
+   "member_state": "AUT",
+   "celex": "72014L0065AUT_250018",
+   "date": "2017-07-26",
+   "title": "Börsegesetz 2018 und Wertpapieraufsichtsgesetz 2018"
+  },
+  {
+   "member_state": "BEL",
+   "celex": "72014L0065BEL_239587",
+   "date": "2016-07-01",
+   "title": "FEDERALE OVERHEIDSDIENST FINANCIEN - 27 JUNI 2016. - Wet tot wijziging, met het oog op de omzetting van richtlijn 2013/50/EU en de tenuitvoerlegging van verordening 596/2014, van de wet van 2 augustus 2002 betreffende het toezicht op de financiële sector en de financiële diensten, van de wet van 16 juni 2006 op de openbare aanbieding van beleggingsinstrumenten en de toelating van beleggingsinstrumenten tot de verhandeling op een gereglementeerde markt en van de wet van 2 mei 2007 op de openbaarmaking van belangrijke deelnemingen in emittenten waarvan aandelen zijn toegelaten tot de verhandeling op een gereglementeerde markt en houdende diverse bepalingen, en houdende diverse bepalingen."
+  },
+  {
+   "member_state": "BEL",
+   "celex": "72014L0065BEL_242522",
+   "date": "2016-11-21",
+   "title": "FEDERALE OVERHEIDSDIENST FINANCIEN – 25 oktober 2016 - Wet op het statuut van en het toezicht op beursvennootschappen en houdende diverse bepalingen"
+  },
+  {
+   "member_state": "BEL",
+   "celex": "72014L0065BEL_242786",
+   "date": "2016-11-25",
+   "title": "FOD Financiën - 21 NOVEMBER 2016. — Wet op het statuut van en het toezicht op\nbeursvennootschappen voor wat betreft bepaalde versnelde procedures\nvoor beroep bij de Raad van State"
+  },
+  {
+   "member_state": "BEL",
+   "celex": "72014L0065BEL_242787",
+   "date": "2016-11-25",
+   "title": "FOD Financiën - 21 NOVEMBER 2016. — Wet op het statuut van en het toezicht op\nbeursvennootschappen voor wat betreft bepaalde versnelde procedures\nvoor beroep bij de Raad van State"
+  },
+  {
+   "member_state": "BEL",
+   "celex": "72014L0065BEL_250319",
+   "date": "2017-08-11",
+   "title": "FEDERALE OVERHEIDSDIENST FINANCIEN\n31 JULI 2017. - Wet tot wijziging van de wet van 2 augustus 2002 betreffende het toezicht op de financiële sector en de financiële diensten, met het oog op de tenuitvoerlegging van Verordening (EU) nr. 596/2014 betreffende marktmisbruik en de omzetting van Richtlijn 2014/57/EU betreffende strafrechtelijke sancties voor marktmisbruik en Uitvoeringsrichtlijn (EU) 2015/2392 met betrekking tot de melding van inbreuken, en houdende diverse bepalingen"
+  },
+  {
+   "member_state": "BEL",
+   "celex": "72014L0065BEL_251517",
+   "date": "2017-09-28",
+   "title": "FEDERALE OVERHEIDSDIENST FINANCIEN – 24 SEPTEMBER 2017 - Koninklijk besluit tot goedkeuring van het reglement van de Autoriteit voor Financiële Diensten en Markten tot bepaling van nadere procedureregels voor het ontvangen en in behandeling nemen van meldingen van inbreuken."
+  },
+  {
+   "member_state": "BEL",
+   "celex": "72014L0065BEL_253387",
+   "date": "2017-12-07",
+   "title": "Federale Overheidsdienst Financiën 21 NOVEMBER 2017. — Wet over de infrastructuren voor de markten voor financiële instrumenten en houdende omzetting van Richtlijn 2014/65/EU"
+  },
+  {
+   "member_state": "BEL",
+   "celex": "72014L0065BEL_254164",
+   "date": "2017-12-27",
+   "title": "FEDERALE OVERHEIDSDIENST FINANCIEN - 19 DECEMBER 2017. — Koninklijk besluit tot bepaling van nadere regels tot omzetting van de richtlijn betreffende markten voor  financiële instrumenten"
+  },
+  {
+   "member_state": "BEL",
+   "celex": "72014L0065BEL_254165",
+   "date": "2017-12-28",
+   "title": "FEDERALE OVERHEIDSDIENST FINANCIEN - 17 DECEMBER 2017. — Wet tot wijziging van de wet van 2 augustus 2002 betreffende het toezicht op de financiële sector en de financiële diensten teneinde het beroep te regelen dat kan worden ingesteld tegen bepaalde beslissingen van de FSMA, genomen krachtens de wet over de infrastructuren voor de markten voor  financiële instrumenten"
+  },
+  {
+   "member_state": "BEL",
+   "celex": "72014L0065BEL_255520",
+   "date": "2018-01-12",
+   "title": "Federale Overheidsdienst Financiën -  19 DECEMBER 2017. — Koninklijk besluit tot bepaling van nadere regels tot omzetting van de richtlijn betreffende markten voor financiële instrumenten. — Erratum"
+  },
+  {
+   "member_state": "BGR",
+   "celex": "72014L0065BGR_202601748",
+   "date": "2026-03-16",
+   "title": "Закон за кредитните институции"
+  },
+  {
+   "member_state": "BGR",
+   "celex": "72014L0065BGR_202601747",
+   "date": "2026-03-16",
+   "title": "Закон за пазарите на финансови инструменти"
+  },
+  {
+   "member_state": "BGR",
+   "celex": "72014L0065BGR_257195",
+   "date": "2018-02-16",
+   "title": "Закон за пазарите на финансови инструменти"
+  },
+  {
+   "member_state": "CYP",
+   "celex": "72014L0065CYP_202302350",
+   "date": "2023-04-12",
+   "title": "Ο περί Επενδυτικών Υπηρεσιών και Δραστηριοτήτων και Ρυθμιζόμενων Αγορών (Τροποποιητικός) Νόμος του 2023."
+  },
+  {
+   "member_state": "CYP",
+   "celex": "72014L0065CYP_228166",
+   "date": "2015-07-03",
+   "title": "Ο Περί Διαχειριστών Οργανισμών Εναλλακτικών Επενδύσεων (Τροποιητικός) (αρ. 2) Νόμος του 2015."
+  },
+  {
+   "member_state": "CYP",
+   "celex": "72014L0065CYP_249234",
+   "date": "2017-07-07",
+   "title": "Ο περί Επενδυτικών Υπηρεσιών και Δραστηριοτήτων και Ρυθμιζόμενων Αγορών Νόμος του 2017."
+  },
+  {
+   "member_state": "CYP",
+   "celex": "72014L0065CYP_287848",
+   "date": "2020-08-20",
+   "title": "Ο Περί Ασφαλιστικών και Αντασφαλιστικών Εργασιών και Άλλων Συναφών Θεμάτων (Τροποποιητικός) (Αρ. 2) Νόμος του 2020."
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_129301",
+   "date": "2006-03-08",
+   "title": "Zákon č. 56/2006 Sb., kterým se mění zákon č. 256/2004 Sb., o podnikání na kapitálovém trhu, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_129633",
+   "date": "2006-03-08",
+   "title": "Zákon č. 57/2006 Sb., o změně zákonů v souvislosti se sjednocením dohledu nad finančním trhem"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_132564",
+   "date": "2006-05-29",
+   "title": "Zákon č. 229/2006 Sb., kterým se mění zákon č. 634/1992 Sb., o ochraně spotřebitele, ve znění pozdějších předpisů, a některé další zákony, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_135697",
+   "date": "2006-06-07",
+   "title": "Zákon č. 262/2006 Sb., zákoník práce"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_146029",
+   "date": "2007-05-24",
+   "title": "Zákon č. 120/2007 Sb., o změně některých zákonů v souvislosti se stanovením kapitálových požadavků na banky, spořitelní a úvěrní družstva, obchodníky s cennými papíry a na instituce elektronických peněz"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_149104",
+   "date": "2007-07-02",
+   "title": "Zákon č. 160/2007 Sb., kterým se mění některé zákony v oblasti ochrany spotřebitele"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_154704",
+   "date": "2007-11-29",
+   "title": "Zákon č. 296/2007 Sb., kterým se mění zákon č. 182/2006 Sb., o úpadku a způsobech jeho řešení (insolvenční zákon), ve znění pozdějších předpisů, a některé zákony v souvislosti s jeho přijetím"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_156850",
+   "date": "2008-06-30",
+   "title": "Zákon č. 230/2008 Sb., kterým se mění zákon č. 256/2004 Sb., o podnikání na kapitálovém trhu, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_156871",
+   "date": "2008-02-12",
+   "title": "Zákon č. 29/2008 Sb., kterým se mění zákon č. 256/2004 Sb., o podnikání na kapitálovém trhu, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_161541",
+   "date": "2009-04-14",
+   "title": "Zákon č. 93/2009 Sb., o auditorech a o změně některých zákonů (zákon o auditorech)"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_163365",
+   "date": "2009-07-30",
+   "title": "Zákon č. 230/2009 Sb., kterým se mění zákon č. 256/2004 Sb., o podnikání na kapitálovém trhu, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_163668",
+   "date": "2009-07-30",
+   "title": "Vyhláška č. 233/2009 Sb., o žádostech, schvalování osob a způsobu prokazování odborné způsobilosti, důvěryhodnosti a zkušenosti osob a o minimální výši finančních zdrojů poskytovaných pobočce zahraniční banky"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_165323",
+   "date": "2009-11-27",
+   "title": "Zákon č. 420/2009 Sb., kterým se mění zákon č. 513/1991 Sb., obchodní zákoník, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_170935",
+   "date": "2010-05-21",
+   "title": "Zákon č. 156/2010 Sb., kterým se mění zákon č. 21/1992 Sb., o bankách, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_175638",
+   "date": "2010-12-29",
+   "title": "Zákon č. 410/2010 Sb., kterým se mění zákon č. 563/1991 Sb., o účetnictví, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_178138",
+   "date": "2010-12-29",
+   "title": "Zákon č. 408/2010 Sb., o finančním zajištění"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_178142",
+   "date": "2010-12-29",
+   "title": "Zákon č. 409/2010 Sb., o změně zákonů v souvislosti s přijetím zákona o finančním zajištění"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_178587",
+   "date": "2011-02-18",
+   "title": "Zákon č. 28/2011 Sb., kterým se mění zákon č. 40/1964 Sb., občanský zákoník, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_180430",
+   "date": "2010-05-21",
+   "title": "Zákon č. 160/2010 Sb., kterým se mění některé zákony v souvislosti s přijetím nařízení Evropského parlamentu a Rady o ratingových agenturách"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_180431",
+   "date": "2011-02-28",
+   "title": "Zákon č. 41/2011 Sb., kterým se mění některé zákony v souvislosti se stanovením kapitálových požadavků a postupů dohledu nad bankami, spořitelními a úvěrními družstvy a obchodníky s cennými papíry"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_182528",
+   "date": "2011-05-27",
+   "title": "Zákon č. 139/2011 Sb., kterým se mění zákon č. 284/2009 Sb., o platebním styku, ve znění zákona č. 156/2010 Sb., a některé další zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_184618",
+   "date": "2011-07-15",
+   "title": "Zákon č. 188/2011 Sb., kterým se mění zákon č. 189/2004 Sb., o kolektivním investování, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_185927",
+   "date": "2010-11-05",
+   "title": "Vyhláška č. 303/2010 Sb., o podrobnější úpravě některých pravidel při poskytování investičních služeb"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_189063",
+   "date": "2011-12-22",
+   "title": "Zákon č. 418/2011 Sb., o trestní odpovědnosti právnických osob a řízení proti nim"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_189253",
+   "date": "2011-04-06",
+   "title": "Zákon č. 92/2011 Sb., kterým se mění zákon č. 6/1993 Sb., o České národní bance, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_189254",
+   "date": "2012-01-31",
+   "title": "Zákon č. 37/2012 Sb., kterým se mění některé zákony v souvislosti s reformou dohledu nad finančním trhem v Evropské unii"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_190485",
+   "date": "2011-12-28",
+   "title": "Zákon č. 428/2011 Sb., kterým se mění některé zákony v souvislosti s přijetím zákona o důchodovém spoření a zákona o doplňkovém penzijním spoření"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_197557",
+   "date": "2012-08-22",
+   "title": "Zákon č. 273/2012 Sb., kterým se mění zákon č. 127/2005 Sb., o elektronických komunikacích a o změně některých souvisejících zákonů (zákon o elektronických komunikacích), ve znění pozdějších předpisů, a některé další zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202100969",
+   "date": "2019-12-10",
+   "title": "Vyhláška č. 327/2019 Sb., kterou se mění vyhláška č. 424/2017 Sb., o informačních povinnostech některých osob podnikajících na kapitálovém trhu"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202106226",
+   "date": "2021-08-13",
+   "title": "Zákon č. 298/2021 Sb., kterým se mění zákon č. 374/2015 Sb., o ozdravných postupech a řešení krize na finančním trhu, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202106847",
+   "date": "2021-06-09",
+   "title": "Zákon č. 219/2021 Sb., kterým se mění zákon č. 6/1993 Sb., o České národní bance, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202107122",
+   "date": "2021-09-30",
+   "title": "Vyhláška  č. 354/2021 Sb., kterou se mění vyhláška č. 163/2014 Sb., o výkonu činnosti bank, spořitelních a úvěrních družstev a obchodníků s cennými papíry, ve znění vyhlášky č. 392/2017 Sb."
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202107121",
+   "date": "2021-09-30",
+   "title": "Zákon č. 353/2021 Sb., kterým se mění zákon č. 21/1992 Sb., o bankách, ve znění pozdějších předpisů, a některé další zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202200197",
+   "date": "2021-11-23",
+   "title": "Zákon č. 417/2021 Sb., kterým se mění zákon č. 250/2016 Sb., o odpovědnosti za přestupky a řízení o nich, ve znění pozdějších předpisů, a některé další zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202202899",
+   "date": "2022-04-29",
+   "title": "Zákon č. 96/2022 Sb., kterým se mění některé zákony v oblasti finančního trhu zejména v souvislosti s implementací předpisů Evropské unie týkajících se unie kapitálových trhů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202300871",
+   "date": "2022-04-26",
+   "title": "Zákon č. 91/2022 Sb., o panevropském osobním penzijním produktu a o změně souvisejících zákonů (zákon o panevropském osobním penzijním produktu)"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202400349",
+   "date": "2023-11-03",
+   "title": "Zákon č. 324/2023 Sb., kterým se mění zákon č. 256/2004 Sb., o podnikání na kapitálovém trhu, ve znění pozdějších předpisů, a zákon č. 277/2009 Sb., o pojišťovnictví, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202400387",
+   "date": "2023-12-29",
+   "title": "Zákon č. 462/2023 Sb., kterým se mění některé zákony v souvislosti s rozvojem finančního trhu a s podporou zajištění na stáří"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202403222",
+   "date": "2024-06-19",
+   "title": "Zákon č. 163/2024 Sb., kterým se mění zákon č. 240/2013 Sb., o investičních společnostech a investičních fondech, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202403193",
+   "date": "2024-06-24",
+   "title": "Zákon č. 180/2024 Sb., kterým se mění některé zákony v souvislosti s přijetím zákona o hromadném občanském řízení soudním"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202501104",
+   "date": "2025-02-14",
+   "title": "Zákon č. 32/2025 Sb., kterým se mění některé zákony v souvislosti s implementací předpisů Evropské unie v oblasti digitalizace finančního trhu a financování udržitelnosti"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202504537",
+   "date": "2025-07-29",
+   "title": "Zákon č. 259/2025 Sb., kterým se mění zákon č. 256/2004 Sb., o podnikání na kapitálovém trhu, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202504874",
+   "date": "2025-09-02",
+   "title": "Zákon č. 316/2025 Sb., kterým se mění zákon č. 563/1991 Sb., o účetnictví, ve znění pozdějších předpisů, zákon č. 93/2009 Sb., o auditorech a o změně některých zákonů (zákon o auditorech), ve znění pozdějších předpisů, a zákon č. 416/2023 Sb., o dorovnávacích daních pro velké nadnárodní skupiny a velké vnitrostátní skupiny"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202504407",
+   "date": "2025-07-29",
+   "title": "Zákon č. 258/2025 Sb., kterým se mění některé zákony v oblasti kapitálového trhu v souvislosti se zřízením a fungováním jednotného evropského přístupového místa"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202505091",
+   "date": "2025-08-07",
+   "title": "Zákon č. 280/2025 Sb., kterým se mění některé zákony v oblasti finančního trhu v souvislosti s úpravou činnosti poboček zahraničních bank z jiných než členských států, úpravou některých přestupků a v souvislosti s posílením pravomocí orgánu dohledu a jeho nezávislosti"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202505346",
+   "date": "2025-09-02",
+   "title": "Zákon č. 317/2025 Sb., kterým se mění některé zákony v oblasti finančního trhu v souvislosti se zřízením a fungováním jednotného evropského přístupového místa"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202506407",
+   "date": "2025-09-10",
+   "title": "Vyhláška č. 337/2025 Sb., kterou se mění vyhláška č. 163/2014 Sb., o výkonu činnosti bank, spořitelních a úvěrních družstev a obchodníků s cennými papíry, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202606053",
+   "date": "2026-07-23",
+   "title": "Zákon č. 130/2026 Sb., kterým se mění zákon č. 240/2013 Sb., o investičních společnostech a investičních fondech, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_202882",
+   "date": "2012-03-22",
+   "title": "Zákon č. 89/2012 Sb., občanský zákoník"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_203585",
+   "date": "2012-07-19",
+   "title": "Zákon č. 255/2012 Sb., o kontrole (kontrolní řád)"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_207678",
+   "date": "2012-07-04",
+   "title": "Zákon č. 239/2012 Sb., kterým se mění zákon č. 563/1991 Sb., o účetnictví, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_208590",
+   "date": "2012-03-22",
+   "title": "Zákon č. 90/2012 Sb., o obchodních společnostech a družstvech (zákon o obchodních korporacích)"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_208592",
+   "date": "2013-08-02",
+   "title": "Zákon č. 227/2013 Sb., kterým se mění zákon č. 6/1993 Sb., o České národní bance, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_208593",
+   "date": "2013-08-19",
+   "title": "Zákon č. 240/2013 Sb., o investičních společnostech a investičních fondech"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_208594",
+   "date": "2013-08-19",
+   "title": "Zákon č. 241/2013 Sb., o změně některých zákonů v souvislosti s přijetím zákona o investičních společnostech a investičních fondech a s přijetím přímo použitelného předpisu Evropské unie upravujícího vypořádání některých derivátů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_211450",
+   "date": "2013-09-30",
+   "title": "Zákon č. 303/2013 Sb., kterým se mění některé zákony v souvislosti s přijetím rekodifikace soukromého práva"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_214317",
+   "date": "2012-07-19",
+   "title": "Zákon č. 254/2012 Sb., kterým se mění zákon č. 21/1992 Sb., o bankách, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_218874",
+   "date": "2014-07-22",
+   "title": "Zákon č. 135/2014 Sb., kterým se mění některé zákony v souvislosti se stanovením přístupu k činnosti bank, spořitelních a úvěrních družstev a obchodníků s cennými papíry a dohledu nad nimi"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_219067",
+   "date": "2014-08-07",
+   "title": "Vyhláška č. 163/2014 Sb., o výkonu činnosti bank, spořitelních a úvěrních družstev a obchodníků s cennými papíry"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_222396",
+   "date": "2014-12-29",
+   "title": "Zákon č. 336/2014 Sb., kterým se mění zákon č. 240/2013 Sb., o investičních společnostech a investičních fondech, a některé další zákony v oblasti kapitálového trhu"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_230728",
+   "date": "2014-12-29",
+   "title": "Zákon č. 334/2014 Sb., kterým se mění zákon č. 93/2009 Sb., o auditorech a o změně některých zákonů (zákon o auditorech), ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_230729",
+   "date": "2015-09-10",
+   "title": "Zákon č. 221/2015 Sb., kterým se mění zákon č. 563/1991 Sb., o účetnictví, ve znění pozdějších předpisů, a některé další zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_232053",
+   "date": "2015-08-17",
+   "title": "Zákon č. 205/2015 Sb., kterým se mění zákon č. 262/2006 Sb., zákoník práce, ve znění pozdějších předpisů, zrušuje zákon č. 266/2006 Sb., o úrazovém pojištění zaměstnanců, a zrušují nebo mění některé další zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_233471",
+   "date": "2015-12-28",
+   "title": "Zákon č. 375/2015 Sb., kterým se mění některé zákony v souvislosti s přijetím zákona o ozdravných postupech a řešení krize na finančním trhu a v souvislosti s úpravou systému pojištění vkladů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_234114",
+   "date": "2015-12-28",
+   "title": "Zákon č. 378/2015 Sb., kterým se mění zákon č. 634/1992 Sb., o ochraně spotřebitele, ve znění pozdějších předpisů, a některé další zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_237812",
+   "date": "2016-05-17",
+   "title": "Zákon č. 148/2016 Sb., kterým se mění zákon č. 256/2004 Sb., o podnikání na kapitálovém trhu, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_240815",
+   "date": "2016-09-21",
+   "title": "Zákon č. 299/2016 Sb., kterým se mění zákon č. 93/2009 Sb., o auditorech a o změně některých zákonů (zákon o auditorech), ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_245400",
+   "date": "2015-12-28",
+   "title": "Zákon č. 377/2015 Sb., kterým se mění některé zákony v souvislosti s přijetím zákona o ukončení důchodového spoření"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_249420",
+   "date": "2017-07-14",
+   "title": "Zákon č. 204/2017 Sb., kterým se mění zákon č. 256/2004 Sb., o podnikání na kapitálovém trhu, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_249427",
+   "date": "2017-06-28",
+   "title": "Zákon č. 183/2017 Sb., kterým se mění některé zákony v souvislosti s přijetím zákona o odpovědnosti za přestupky a řízení o nich a zákona o některých přestupcích"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_250152",
+   "date": "2011-07-15",
+   "title": "Vyhláška č. 192/2011 Sb., kterou se mění vyhláška č. 233/2009 Sb., o žádostech, schvalování osob a způsobu prokazování odborné způsobilosti, důvěryhodnosti a zkušenosti osob a o minimální výši finančních zdrojů poskytovaných pobočce zahraniční banky"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_250153",
+   "date": "2012-02-28",
+   "title": "Vyhláška č. 58/2012 Sb., kterou se mění vyhláška č. 233/2009 Sb., o žádostech, schvalování osob a způsobu prokazování odborné způsobilosti, důvěryhodnosti a zkušenosti osob a o minimální výši finančních zdrojů poskytovaných pobočce zahraniční banky, ve znění vyhlášky č. 192/2011 Sb."
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_250154",
+   "date": "2012-11-14",
+   "title": "Vyhláška č. 372/2012 Sb., kterou se mění vyhláška č. 233/2009 Sb., o žádostech, schvalování osob a způsobu prokazování odborné způsobilosti, důvěryhodnosti a zkušenosti osob a o minimální výši finančních zdrojů poskytovaných pobočce zahraniční banky, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_250155",
+   "date": "2013-08-19",
+   "title": "Vyhláška č. 248/2013 Sb., kterou se mění vyhláška č. 233/2009 Sb., o žádostech, schvalování osob a způsobu prokazování odborné způsobilosti, důvěryhodnosti a zkušenosti osob, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_250156",
+   "date": "2013-12-23",
+   "title": "Vyhláška č. 427/2013 Sb., o předkládání výkazů obchodníky s cennými papíry České národní bance"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_250158",
+   "date": "2014-08-20",
+   "title": "Vyhláška č. 171/2014 Sb., kterou se mění vyhláška č. 233/2009 Sb., o žádostech, schvalování osob a způsobu prokazování odborné způsobilosti, důvěryhodnosti a zkušenosti osob, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_250159",
+   "date": "2016-05-23",
+   "title": "Vyhláška č. 158/2016 Sb., kterou se mění vyhláška č. 233/2009 Sb., o žádostech, schvalování osob a způsobu prokazování odborné způsobilosti, důvěryhodnosti a zkušenosti osob, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_250160",
+   "date": "2016-08-03",
+   "title": "Zákon č. 250/2016 Sb., o odpovědnosti za přestupky a řízení o nich"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_258687",
+   "date": "2017-11-29",
+   "title": "Vyhláška č. 392/2017 Sb., kterou se mění vyhláška č. 163/2014 Sb., o výkonu činnosti bank, spořitelních a úvěrních družstev a obchodníků s cennými papíry"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_258688",
+   "date": "2017-11-30",
+   "title": "Vyhláška č. 402/2017 Sb., kterou se mění vyhláška č. 233/2009 Sb., o žádostech, schvalování osob a způsobu prokazování odborné způsobilosti, důvěryhodnosti a zkušenosti osob, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_258689",
+   "date": "2017-12-11",
+   "title": "Vyhláška č. 424/2017 Sb., o informačních povinnostech některých osob podnikajících na kapitálovém trhu"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_26296",
+   "date": "1992-01-20",
+   "title": "Zákon č. 21/1992 Sb., o bankách"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_26297",
+   "date": "1995-05-29",
+   "title": "Zákon č. 87/1995 Sb., o spořitelních a úvěrních družstvech a některých opatřeních s tím souvisejících a o doplnění zákona České národní rady č. 586/1992 Sb., o daních z příjmů, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_26299",
+   "date": "2002-04-12",
+   "title": "Zákon č. 126/2002 Sb., kterým se mění zákon č. 21/1992 Sb., o bankách, ve znění pozdějších předpisů, zákon č. 219/1995 Sb., devizový zákon, ve znění pozdějších předpisů, zákon č. 593/1992 Sb., o rezervách pro zjištění základu daně z příjmů, ve znění pozdějších předpisů, zákon č. 239/2001 Sb., o České konsolidační agentuře a o změně některých zákonů (zákon o České konsolidační agentuře), ve znění zákona č. 15/2002 Sb., zákon č. 513/1991 Sb., obchodní zákoník, ve znění pozdějších předpisů, a zákon č. 363/1999 Sb., o pojišťovnictví a o změně některých souvisejících zákonů (zákon o pojišťovnictví), ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_26312",
+   "date": "1991-12-31",
+   "title": "Zákon č. 563/1991 Sb., o účetnictví"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_263302",
+   "date": "2018-08-16",
+   "title": "Zákon č. 171/2018 Sb., kterým se mění některé zákony v souvislosti s přijetím zákona o distribuci pojištění a zajištění"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_26350",
+   "date": "1992-12-31",
+   "title": "Zákon č. 634/1992 Sb., o ochraně spotřebitele"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_26511",
+   "date": "1992-12-31",
+   "title": "Zákon České národní rady č. 6/1993 Sb., o České národní bance"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_26603",
+   "date": "2002-06-04",
+   "title": "Zákon č. 229/2002 Sb., o finančním arbitrovi"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_26626",
+   "date": "2002-04-17",
+   "title": "Zákon č. 150/2002 Sb., soudní řád správní"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_26630",
+   "date": "1998-02-06",
+   "title": "Zákon č. 15/1998 Sb., o Komisi pro cenné papíry a o změně a doplnění dalších zákonů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_267136",
+   "date": "2018-12-20",
+   "title": "Zákon č. 307/2018 Sb., kterým se mění zákon č. 190/2004 Sb., o dluhopisech, ve znění pozdějších předpisů, a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_268579",
+   "date": "2017-09-19",
+   "title": "Vyhláška č. 309/2017 Sb., o žádostech a oznámení podle zákona o podnikání na kapitálovém trhu"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_26944",
+   "date": "2000-12-22",
+   "title": "Zákon č. 442/2000 Sb., kterým se mění zákon č. 6/1993 Sb., o České národní bance, ve znění pozdějších předpisů, a zákon č. 166/1993 Sb., o Nejvyšším kontrolním úřadu, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_276864",
+   "date": "2019-08-22",
+   "title": "Zákon č. 204/2019 Sb, kterým se mění některé zákony v souvislosti s podporou výkonu práv akcionářů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_282681",
+   "date": "2020-03-24",
+   "title": "Zákon č. 119/2020 Sb., kterým se mění některé zákony v oblasti regulace podnikání na finančním trhu"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_283307",
+   "date": "2020-02-13",
+   "title": "Zákon č. 33/2020 Sb., kterým se mění zákon č. 90/2012 Sb., o obchodních společnostech a družstvech (zákon o obchodních korporacích), ve znění zákona č. 458/2016 Sb., a další související zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_289091",
+   "date": "2020-08-11",
+   "title": "Zákon č. 338/2020 Sb., kterým se mění zákon č. 21/1992 Sb., o bankách, ve znění pozdějších předpisů, a zákon č. 87/1995 Sb., o spořitelních a úvěrních družstvech a některých opatřeních s tím souvisejících a o doplnění zákona České národní rady č. 586/1992 Sb., o daních z příjmů, ve znění pozdějších předpisů, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_30619",
+   "date": "2002-07-12",
+   "title": "Zákon č. 308/2002 Sb., kterým se mění zákon č. 15/1998 Sb., o Komisi pro cenné papíry a o změně a doplnění dalších zákonů, ve znění pozdějších předpisů, a některé další zákony"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_30620",
+   "date": "2004-04-30",
+   "title": "Zákon č. 256/2004 Sb., o podnikání na kapitálovém trhu"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_30621",
+   "date": "2004-04-30",
+   "title": "Zákon č. 257/2004 Sb., kterým se mění některé zákony v souvislosti s přijetím zákona o podnikání na kapitálovém trhu, zákona o kolektivním investování a zákona o dluhopisech"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_33430",
+   "date": "2004-09-24",
+   "title": "Zákon č. 500/2004 Sb., správní řád"
+  },
+  {
+   "member_state": "CZE",
+   "celex": "72014L0065CZE_33432",
+   "date": "2004-07-26",
+   "title": "Zákon č. 439/2004 Sb., kterým se mění zákon č. 101/2000 Sb., o ochraně osobních údajů a o změně některých zákonů, ve znění pozdějších předpisů"
+  },
+  {
+   "member_state": "DEU",
+   "celex": "72014L0065DEU_248947",
+   "date": "2017-06-24",
+   "title": "Zweites Gesetz zur Novellierung von Finanzmarktvorschriften auf Grund europäischer Rechtsakte (Zweites Finanzmarktnovellierungsgesetz - 2. FiMaNoG)"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249006",
+   "date": "2017-06-09",
+   "title": "KML - lov om kapitalmarkeder [Lovforslag nr. L 155]"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249007",
+   "date": "2017-01-31",
+   "title": "FIL - Lov om finansiel virksomhed"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249008",
+   "date": "2017-06-09",
+   "title": "Følgelov til KML - Lov om ændring af lov om finansiel virksomhed, lov om finansielle rådgivere\nog boligkreditformidlere og forskellige andre love1)\n(Gennemførelse af direktiv om markeder for finansielle instrumenter (MiFID II) og ændringer som følge\naf forordning om markeder for finansielle instrumenter (MiFIR) m.v.)"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249009",
+   "date": "2016-07-13",
+   "title": "LFB – Lov om finansielle rådgivere og boligkreditformidlere (LBK nr. 1079 af 5. juli 2016)"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249010",
+   "date": "2017-07-01",
+   "title": "UBK - Bekendtgørelse om hvilke fysiske og juridiske personer, der kan udøve investeringsservice og investeringsaktiviteter uden tilladelse efter lov om finansiel virksomhed (undtagelsesbekendtgørelsen)"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249011",
+   "date": "2017-07-01",
+   "title": "§ 72-BK - Bekendtgørelse om de organisatoriske krav til værdipapirhandlere"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249012",
+   "date": "2016-07-01",
+   "title": "LBK – Bekendtgørelse nr. 1026 af 30. juni 2016 om ledelse og styring af pengeinstitutter m.fl."
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249013",
+   "date": "2016-12-16",
+   "title": "ABK - Bekendtgørelse nr. 1582 af 13. december 2016 om lønpolitik og aflønning i pengeinstitutter, realkreditinstitutter, realkreditinstitutter, fondsmæglerselskaber, investeringsforvaltningsselskaber, finansielle holdingvirksomheder og investeringsforeninger"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249014",
+   "date": "2016-07-09",
+   "title": "FAIF – lov om forvaltere af alternative investeringsfonde m.v. (LBK nr. 1074 af 6. juli 2016)"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249015",
+   "date": "2015-09-17",
+   "title": "SEL - Bekendtgørelse af lov om aktie- og anpartsselskaber (selskabsloven) (LBK nr. 1089 af 14. september 2015)"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249016",
+   "date": "2015-09-10",
+   "title": "LIF - Bekendtgørelse af lov om investeringsforeninger mv. (LBK nr. 1051 af 25. august 2015)"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249017",
+   "date": "2013-09-04",
+   "title": "LFF - Bekendtgørelse af lov om forsikringsformidling (LBK nr. 1065 af 22. august 2013)"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249018",
+   "date": "2015-08-22",
+   "title": "LFP - Bekendtgørelse af lov om tilsyn med firmapensionskasser (LBK nr. 953 af 14. august 2015)"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249019",
+   "date": "2016-10-28",
+   "title": "RPL – Bekendtgørelse af lov om rettens pleje (Retsplejeloven) (LBK nr. 1257 af 13. oktober 2016)"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249020",
+   "date": "2015-04-30",
+   "title": "ATV - Lov om alternativ tvistløsning i forbindelse med forbrugerklager (lov nr. 524 af 29/04/2015)."
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249021",
+   "date": "2017-06-17",
+   "title": "IBK – bekendtgørelse om investorbeskyttelse ved værdipapirhandel (BEK nr. 747 af 7. juni 2017)"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249022",
+   "date": "2017-07-12",
+   "title": "PBK – bekendtgørelse om produktgodkendelse [afventer nummer]"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249023",
+   "date": "2017-06-15",
+   "title": "TBK – bekendtgørelse om tredjepartsbetalinger - BEK nr 738 af 13/06/2017"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249024",
+   "date": "2017-07-12",
+   "title": "OBK – bekendtgørelse om ordreudstedelse [afventer nummer]"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249025",
+   "date": "2017-06-30",
+   "title": "BKK - Bekendtgørelse om kompetencekrav til ansatte, der yder investeringsrådgivning og formidler information om visse investeringsprodukter"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249026",
+   "date": "2017-07-12",
+   "title": "SAMLELOV OKT2017 - Lov om ændring af lov om finansiel virksomhed, lov om kapitalmarkeder, lov om investerings-foreninger m.v. og forskellige andre love (Forhandlede retningslinjer på det finansielle område, sikring af vandrende arbejdstageres ret til at optjene og bevare pensionsrettigheder, gennemførelse af ændringer som følge af benchmark-forordningen og PRIIP-forordningen m.v.) [afventer nummer]"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249027",
+   "date": "2017-07-12",
+   "title": "Forretningsgang for efterlevelse af myndighedsrettede bestemmelser i direktiver (MIFID II)"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249028",
+   "date": "2017-07-12",
+   "title": "Forretningsgang for gennemførelse af inspektioner"
+  },
+  {
+   "member_state": "DNK",
+   "celex": "72014L0065DNK_249029",
+   "date": "2017-07-12",
+   "title": "Forretningsgang for planlægning af undersøgelser"
+  },
+  {
+   "member_state": "ESP",
+   "celex": "72014L0065ESP_227773",
+   "date": "2015-06-19",
+   "title": "Ley 11/2015, de 18 de junio, de recuperación y resolución de entidades de crédito y empresas de servicios de inversión"
+  },
+  {
+   "member_state": "ESP",
+   "celex": "72014L0065ESP_229474",
+   "date": "2015-09-04",
+   "title": "Corrección de errores de la Ley 11/2015, de 18 de junio, de recuperación y resolución de entidades de crédito y empresas de servicios de inversión"
+  },
+  {
+   "member_state": "ESP",
+   "celex": "72014L0065ESP_254140",
+   "date": "2017-12-30",
+   "title": "Real Decreto-ley 21/2017, de 29 de diciembre, de medidas urgentes para la adaptación del derecho español a la normativa de la Unión Europea en materia del mercado de valores."
+  },
+  {
+   "member_state": "ESP",
+   "celex": "72014L0065ESP_263656",
+   "date": "2018-09-29",
+   "title": "Real Decreto-ley 14/2018, de 28 de septiembre, por el que se modifica el texto refundido de la Ley del Mercado de Valores, aprobado por el Real Decreto Legislativo 4/2015, de 23 de octubre."
+  },
+  {
+   "member_state": "ESP",
+   "celex": "72014L0065ESP_264294",
+   "date": "2018-10-18",
+   "title": "Corrección de errores del Real Decreto-ley 14/2018, de 28 de septiembre, por el que se modifica el texto refundido de la Ley del Mercado de Valores, aprobado por el Real Decreto Legislativo 4/2015, de 23 de octubre."
+  },
+  {
+   "member_state": "ESP",
+   "celex": "72014L0065ESP_266734",
+   "date": "2018-12-28",
+   "title": "Real Decreto 1464/2018, de 21 de diciembre, por el que se desarrollan el texto refundido de la Ley del Mercado de Valores, aprobado por el Real Decreto Legislativo 4/2015, de 23 de octubre y el Real Decreto-ley 21/2017, de 29 de diciembre, de medidas urgentes para la adaptación del Derecho español a la normativa de la Unión Europea en materia de mercado de valores, y por el que se modifican parcialmente el Real Decreto 217/2008, de 15 de febrero, sobre el régimen jurídico de las empresas de servicios de inversión y de las demás entidades que prestan servicios de inversión y por el que se modifican parcialmente el Reglamento de la Ley 35/2003, de 4 de noviembre, de Instituciones de Inversión Colectiva, aprobado por el Real Decreto 1309/2005, de 4 de noviembre, y otros reales decretos en materia de mercado de valores."
+  },
+  {
+   "member_state": "EST",
+   "celex": "72014L0065EST_202301142",
+   "date": "2023-02-16",
+   "title": "Väärtpaberituru seadus"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72014L0065EST_202607185",
+   "date": "2026-07-11",
+   "title": "Väärtpaberituru seaduse ja teiste seaduste muutmise seadus"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72014L0065EST_254146",
+   "date": "2018-01-02",
+   "title": "Väärtpaberituru seaduse muutmise ja sellega seonduvalt teiste seaduste muutmise seadus"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72014L0065EST_254147",
+   "date": "2018-01-02",
+   "title": "Väärtpaberituru seadus"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72014L0065EST_254148",
+   "date": "2018-01-02",
+   "title": "Krediidiasutuste seadus"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72014L0065EST_254149",
+   "date": "2018-01-02",
+   "title": "Investeerimisfondide seadus"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72014L0065EST_254150",
+   "date": "2018-01-02",
+   "title": "Äriseadustik"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72014L0065EST_254151",
+   "date": "2018-01-02",
+   "title": "Võlaõigusseadus"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72014L0065EST_254152",
+   "date": "2018-01-02",
+   "title": "Reklaamiseadus"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72014L0065EST_254153",
+   "date": "2018-01-02",
+   "title": "Finantsinspektsiooni seadus"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72014L0065EST_254154",
+   "date": "2018-01-02",
+   "title": "Karistusseadustik"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72014L0065EST_254155",
+   "date": "2018-01-02",
+   "title": "Audiitortegevuse seadus"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72014L0065EST_254156",
+   "date": "2018-01-02",
+   "title": "Väärteomenetluse seadustik"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72014L0065EST_254157",
+   "date": "2018-01-02",
+   "title": "Haldusmenetluse seadus"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72014L0065EST_254158",
+   "date": "2018-01-02",
+   "title": "Tarbijakaitseseadus"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72014L0065EST_254159",
+   "date": "2018-01-02",
+   "title": "Isikuandmete kaitse seadus"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72014L0065EST_254160",
+   "date": "2018-01-02",
+   "title": "Kohtutäituri seadus"
+  },
+  {
+   "member_state": "EST",
+   "celex": "72014L0065EST_254161",
+   "date": "2018-01-02",
+   "title": "Kindlustustegevuse seadus"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72014L0065FIN_202602295",
+   "date": "2026-04-09",
+   "title": "Laki Finanssivalvonnasta / Lag om Finansinspektionen (878/2008) 19.12.2008, viimeksi muutettuna / senast ändrad genom (180/2026) 20.3.2026"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72014L0065FIN_254414",
+   "date": "2017-12-30",
+   "title": "Laki sijoitusrahastolain muuttamisesta / Lag om ändring av lagen om placeringsfonder (1077/2017) 28/12/2017"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72014L0065FIN_254415",
+   "date": "2017-12-30",
+   "title": "Laki vaihtoehtorahastojen hoitajista annetun lain muuttamisesta / Lag om ändring av lagen om förvaltare av alternativa investeringsfonder (1078/2017) 28/12/2017"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72014L0065FIN_254416",
+   "date": "2017-12-30",
+   "title": "Laki arvo-osuusjärjestelmästä ja selvitystoiminnasta annetun lain muuttamisesta / Lag om ändring av lagen om värdeandelssystemet och om clearingverksamhet (1079/2017) 28/12/2017"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72014L0065FIN_254458",
+   "date": "2017-12-30",
+   "title": "Laki sijoituspalvelulain muuttamisesta / Lag om ändring av lagen om investeringstjänster (1069/2017) 28/12/2017"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72014L0065FIN_254460",
+   "date": "2017-12-30",
+   "title": "Laki kaupankäynnistä rahoitusvälineillä / Lag om handel med finansiella instrument (1070/2017) 28/12/2017"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72014L0065FIN_254461",
+   "date": "2017-12-30",
+   "title": "Laki Finanssivalvonnasta annetun lain muuttamisesta / Lag om ändring av lagen om Finansinspektionen (1071/2017) 28/12/2017"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72014L0065FIN_254462",
+   "date": "2017-12-30",
+   "title": "Laki joukkorahoituslain muuttamisesta / Lag om ändring om lagen av gräsrotsfinansiering (1072/2017) 28/12/2017"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72014L0065FIN_254463",
+   "date": "2017-12-30",
+   "title": "Laki luottolaitostoiminnasta annetun lain muuttamisesta / Lag om ändring av kreditinstitutslagen (1073/2017) 28/12/2017"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72014L0065FIN_254464",
+   "date": "2017-12-30",
+   "title": "Laki arvopaperimarkkinalain muuttamisesta / Lag om ändring av värdepappersmarknadslagen (1074/2017) 28/12/2017"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72014L0065FIN_254466",
+   "date": "2017-12-30",
+   "title": "Laki rikoslain 51 luvun 6 ja 6 a §:n muuttamisesta / Lag om ändring av 51 kap. 6 och 6 a § i strafflagen (1075/2017) 28/12/2017"
+  },
+  {
+   "member_state": "FIN",
+   "celex": "72014L0065FIN_254467",
+   "date": "2017-12-30",
+   "title": "Laki Finanssivalvonnan valvontamaksusta annetun lain muuttamisesta / Lag om ändring av lagen om Finansinspektionens tillsynsavgift (1076/2017) 28/12/2017"
+  },
+  {
+   "member_state": "FRA",
+   "celex": "72014L0065FRA_238870",
+   "date": "2014-12-31",
+   "title": "art 28 de la Loi n°2014-1662 du 30 décembre 2014 portant diverses dispositions d’adaptation de la législation au droit de l’Union européenne en matière économique et financière"
+  },
+  {
+   "member_state": "FRA",
+   "celex": "72014L0065FRA_238871",
+   "date": "2016-06-24",
+   "title": "Ordonnance no 2016-827 du 23 juin 2016 relative aux marchés d’instruments financiers"
+  },
+  {
+   "member_state": "FRA",
+   "celex": "72014L0065FRA_248650",
+   "date": "2016-12-10",
+   "title": "articles 46 et 122 de la loi n° 2016-1691 du 9 décembre 2016 relative à la transparence, à la lutte contre la corruption et à la modernisation de la vie économique"
+  },
+  {
+   "member_state": "FRA",
+   "celex": "72014L0065FRA_248651",
+   "date": "2017-06-27",
+   "title": "Ordonnance n° 2017-1107 du 22 juin 2017 relative aux marchés d’instruments financiers et à la séparation du régime juridique des sociétés de gestion de portefeuille de celui des entreprises d’investissement"
+  },
+  {
+   "member_state": "FRA",
+   "celex": "72014L0065FRA_251339",
+   "date": "2017-08-10",
+   "title": "Décret n° 2017-1253 du 9 août 2017 relatif aux marchés d'instruments financiers et à la séparation du régime juridique des sociétés de gestion de portefeuille de celui des entreprises d'investissement"
+  },
+  {
+   "member_state": "FRA",
+   "celex": "72014L0065FRA_251340",
+   "date": "2017-09-08",
+   "title": "Décret n° 2017-1324 du 6 septembre 2017 relatif aux marchés d'instruments financiers et à la séparation du régime juridique des sociétés de gestion de portefeuille de celui des entreprises d'investissement"
+  },
+  {
+   "member_state": "GBR",
+   "celex": "72014L0065GBR_248816",
+   "date": "2017-07-04",
+   "title": "The Financial Services and Markets Act 2000 (Markets in Financial Instruments) Regulations 2017"
+  },
+  {
+   "member_state": "GBR",
+   "celex": "72014L0065GBR_248818",
+   "date": "2017-07-04",
+   "title": "The Financial Services and Markets Act 2000 (Regulated Activities) (Amendment) Order 2017"
+  },
+  {
+   "member_state": "GBR",
+   "celex": "72014L0065GBR_248868",
+   "date": "2017-07-04",
+   "title": "MARKETS AND ORGANISATIONAL REQUIREMENTS\n(MiFID 2) INSTRUMENT 2017"
+  },
+  {
+   "member_state": "GBR",
+   "celex": "72014L0065GBR_248869",
+   "date": "2017-07-04",
+   "title": "CONDUCT, PERIMETER GUIDANCE AND MISCELLANEOUS PROVISIONS (MiFID 2) INSTRUMENT 2017"
+  },
+  {
+   "member_state": "GBR",
+   "celex": "72014L0065GBR_248871",
+   "date": "2017-07-04",
+   "title": "GLOSSARY (MiFID 2) INSTRUMENT 2017"
+  },
+  {
+   "member_state": "GBR",
+   "celex": "72014L0065GBR_248872",
+   "date": "2017-07-04",
+   "title": "PRA RULEBOOK: CRR FIRMS: INTERNAL GOVERNANCE INSTRUMENT 2017"
+  },
+  {
+   "member_state": "GBR",
+   "celex": "72014L0065GBR_248938",
+   "date": "2017-07-06",
+   "title": "The Financial Services and Markets Act 2000 (Markets in Financial Instruments) Regulations 2017"
+  },
+  {
+   "member_state": "GBR",
+   "celex": "72014L0065GBR_248951",
+   "date": "2017-07-07",
+   "title": "Financial Services and Markets - the Data Reporting Services Regulation"
+  },
+  {
+   "member_state": "GBR",
+   "celex": "72014L0065GBR_248952",
+   "date": "2017-07-07",
+   "title": "The Financial Services and Markets Act 2000 (Regulated Activities) (Amendment) Order 2017"
+  },
+  {
+   "member_state": "GBR",
+   "celex": "72014L0065GBR_250619",
+   "date": "2017-09-04",
+   "title": "FINANCIAL SERVICES (MARKETS IN FINANCIAL\nINSTRUMENTS) ACT 2006\nINTERPRETATION AND GENERAL CLAUSES ACT\nFINANCIAL SERVICES (MARKETS IN FINANCIAL\nINSTRUMENTS) ACT 2006 (AMENDMENT) REGULATIONS 2017."
+  },
+  {
+   "member_state": "GRC",
+   "celex": "72014L0065GRC_202403093",
+   "date": "2024-06-21",
+   "title": "Ενσωμάτωση της Οδηγίας (ΕΕ) 2021/2118 για την ασφάλιση αστικής ευθύνης που προκύπτει από την κυκλοφορία αυτοκίνητων οχημάτων, λήψη μέτρων προς εφαρμογή του Κανονισμού (ΕΕ) 2022/858 σχετικά με το πιλοτικό καθεστώς υποδομών της αγοράς που βασίζονται σε τεχνολογία κατανεμημένου καθολικού, ειδικότερες ρυθμίσεις για τα οχήματα και τη δημόσια περιουσία και άλλες διατάξεις του Υπουργείου Εθνικής Οικονομίας και Οικονομικών."
+  },
+  {
+   "member_state": "GRC",
+   "celex": "72014L0065GRC_255292",
+   "date": "2018-01-30",
+   "title": "Αγορές χρηματοπιστωτικών μέσων και άλλες\nδιατάξεις."
+  },
+  {
+   "member_state": "GRC",
+   "celex": "72014L0065GRC_266651",
+   "date": "2018-12-18",
+   "title": "Κατάργηση των διατάξεων περί μείωσης των συντάξεων, ενσωμάτωση στην Ελληνική Νομοθεσία\nτης Οδηγίας 2016/97/ΕΕ του Ευρωπαϊκού Κοινοβουλίου και του Συμβουλίου της 20ής Ιανουαρίου 2016 σχετικά με τη διανομή ασφαλιστικών\nπροϊόντων και άλλες διατάξεις."
+  },
+  {
+   "member_state": "HRV",
+   "celex": "72014L0065HRV_256715",
+   "date": "2018-03-22",
+   "title": "Zakon o alternativnim investicijskim fondovima"
+  },
+  {
+   "member_state": "HRV",
+   "celex": "72014L0065HRV_261262",
+   "date": "2018-07-27",
+   "title": "Zakon o tržištu kapitala"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72014L0065HUN_147407",
+   "date": "2007-07-26",
+   "title": "2007. évi LXXXVI. törvény a villamos energiáról"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72014L0065HUN_151731",
+   "date": "2007-12-12",
+   "title": "2007. évi CXXXVIII. törvény a befektetési vállalkozásokról és az árutőzsdei szolgáltatókról, valamint az általuk végezhető tevékenységek szabályairól"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72014L0065HUN_157066",
+   "date": "2008-07-17",
+   "title": "2008. évi XL. törvény a földgázellátásról"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72014L0065HUN_194829",
+   "date": "2012-08-03",
+   "title": "2011. évi CXII. törvény az információs önrendelkezési jogról és az információszabadságról"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72014L0065HUN_214673",
+   "date": "2014-03-24",
+   "title": "2013. évi V. törvény a Polgári Törvénykönyvről"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72014L0065HUN_215230",
+   "date": "2014-04-14",
+   "title": "2014. évi XVI. törvény a kollektív befektetési formákról és kezelőikről, valamint egyes pénzügyi tárgyú törvények módosításáról"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72014L0065HUN_215848",
+   "date": "2014-05-12",
+   "title": "2013. évi CCXXXVII. törvény a hitelintézetekről és a pénzügyi vállalkozásokról"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72014L0065HUN_232498",
+   "date": "2015-12-08",
+   "title": "2013. évi CLXV. törvény a panaszokról és a közérdekű bejelentésekről"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72014L0065HUN_234372",
+   "date": "2016-02-04",
+   "title": "2013. évi CXXXIX. törvény a Magyar Nemzeti Bankról"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72014L0065HUN_248515",
+   "date": "2017-06-22",
+   "title": "2017. évi LXIX. törvény a pénzügyi piacok működését és a pénzügyi eszközök kereskedését szabályozó törvények jogharmonizációs célú módosításáról"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72014L0065HUN_248711",
+   "date": "2017-06-29",
+   "title": "2016. évi CL. törvény az általános közigazgatási rendtartásról"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72014L0065HUN_25287",
+   "date": "1997-12-23",
+   "title": "1997. évi CLV. törvény a fogyasztóvédelemről"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72014L0065HUN_25507",
+   "date": "2001-12-18",
+   "title": "2001. évi CXX. törvény a tőkepiacról"
+  },
+  {
+   "member_state": "HUN",
+   "celex": "72014L0065HUN_270155",
+   "date": "2019-03-05",
+   "title": "2018. évi CXXVI. törvény a pénzügyi közvetítőrendszert érintő egyes törvények jogharmonizációs célú módosításáról"
+  },
+  {
+   "member_state": "IRL",
+   "celex": "72014L0065IRL_250360",
+   "date": "2017-08-18",
+   "title": "EUROPEAN UNION (MARKETS IN FINANCIAL INSTRUMENTS)\nREGULATIONS 2017"
+  },
+  {
+   "member_state": "ITA",
+   "celex": "72014L0065ITA_251134",
+   "date": "2017-08-25",
+   "title": "Attuazione della Direttiva 2014/65/UE del Parlamento europeo e del Consiglio, del 15.5.2014, relativa ai mercati degli strumenti finanziari e che modifica la direttiva 2002/92/CE e la direttiva 2011/61/UE, così come modificata dalla direttiva 2016/1034/UE del Parlamento europeo e del Consiglio del 23.6.2016, e di adeguamento della normativa nazionali alle disposizioni del regolamento UE 2016/1033 del Parlamento europeo e del Consiglio del 23.6.2016."
+  },
+  {
+   "member_state": "ITA",
+   "celex": "72014L0065ITA_251135",
+   "date": "2017-08-25",
+   "title": "Attuazione della Direttiva 2014/65/UE del Parlamento europeo e del Consiglio, del 15.5.2014, relativa ai mercati degli strumenti finanziari e che modifica la direttiva 2002/92/CE e la direttiva 2011/61/UE, così come modificata dalla direttiva 2016/1034/UE del Parlamento europeo e del Consiglio del 23.6.2016, e di adeguamento della normativa nazionali alle disposizioni del regolamento UE 2016/1033 del Parlamento europeo e del Consiglio del 23.6.2016."
+  },
+  {
+   "member_state": "LTU",
+   "celex": "72014L0065LTU_253085",
+   "date": "2014-12-30",
+   "title": "Lietuvos Respublikos profesionaliesiems investuotojams skirtų kolektyvinio investavimo subjektų valdymo įmonių įstatymas Nr. XII-1467 (Suvestinė redakcija nuo 2017-01-01)"
+  },
+  {
+   "member_state": "LTU",
+   "celex": "72014L0065LTU_253094",
+   "date": "1994-12-23",
+   "title": "Lietuvos Respublikos Lietuvos banko įstatymas Nr. I-678 (galiojanti suvestinė redakcija nuo 2017-07-15)"
+  },
+  {
+   "member_state": "LTU",
+   "celex": "72014L0065LTU_259697",
+   "date": "2018-06-14",
+   "title": "Lietuvos Respublikos finansinių priemonių rinkų įstatymo Nr. X-1024 pakeitimo įstatymas Nr. XIII-1234"
+  },
+  {
+   "member_state": "LTU",
+   "celex": "72014L0065LTU_259698",
+   "date": "2018-06-14",
+   "title": "Lietuvos Respublikos Lietuvos banko įstatymo Nr. I-678 2, 6, 8, 11, 21(1), 42, 43, 47 straipsnių, 1 ir 3 priedų pakeitimo ir Įstatymo papildymo 17(1), 42(1), 43(1), 43(2), 43(3), 43(4), 43(5), 43(6), 43(7) straipsniais ir septintuoju(3) skirsniu įstatymas Nr. XIII-1231"
+  },
+  {
+   "member_state": "LTU",
+   "celex": "72014L0065LTU_259781",
+   "date": "2018-06-21",
+   "title": "Lietuvos banko valdybos 2018 m. birželio 20 d. nutarimas Nr. 03-116 „Dėl Lietuvos banko valdybos 2015 m. birželio 11 d. nutarimo Nr. 03-92 „Dėl Finansų maklerio įmonių valdymo ir vidaus kapitalo pakankamumo vertinimo proceso taisyklių patvirtinimo“ pakeitimo“"
+  },
+  {
+   "member_state": "LTU",
+   "celex": "72014L0065LTU_259814",
+   "date": "2018-06-22",
+   "title": "Lietuvos banko valdybos 2018 m. birželio 20 d. nutarimas Nr. 03-111 „Dėl Finansų maklerio įmonių veiklos organizavimo ir investicinių paslaugų teikimo taisyklių patvirtinimo“"
+  },
+  {
+   "member_state": "LTU",
+   "celex": "72014L0065LTU_259816",
+   "date": "2018-06-22",
+   "title": "Lietuvos banko valdybos 2018 m. birželio 20 d. nutarimas Nr. 03-117 „Dėl Reguliuojamos rinkos operatoriaus vidaus valdymo ir kapitalo reikalavimų taisyklių patvirtinimo“"
+  },
+  {
+   "member_state": "LUX",
+   "celex": "72014L0065LUX_249447",
+   "date": "2016-05-12",
+   "title": "Loi du 10 mai 2016\n– portant transposition de la directive 2014/91/UE du Parlement européen et du Conseil\ndu 23 juillet 2014 modifiant la directive 2009/65/CE portant coordination des dispositions\nlégislatives, réglementaires et administratives concernant certains organismes de placement\ncollectif en valeurs mobilières (OPCVM), pour ce qui est des fonctions de dépositaire, des\npolitiques de rémunération et des sanctions;\n– portant modification de:\n– la loi modifiée du 17 décembre 2010 concernant les organismes de placement collectif;\n– la loi modifiée du 12 juillet 2013 relative aux gestionnaires de fonds d’investissements\nalternatifs ."
+  },
+  {
+   "member_state": "LUX",
+   "celex": "72014L0065LUX_259259",
+   "date": "2018-05-31",
+   "title": "Loi du 30 mai 2018 relative aux marchés d’instruments financiers et portant :\\n1. transposition de la directive 2014/65/UE du Parlement européen et du Conseil du 15 mai 2014 concernant les marchés d’instruments financiers et modifiant la directive 2002/92/CE et la directive 2011/61/UE ;\\n2. transposition de l’article 6 de la directive déléguée (UE) 2017/593 de la Commission du 7 avril 2016 complétant la directive 2014/65/UE du Parlement européen et du Conseil en ce qui concerne la sauvegarde des instruments financiers et des fonds des clients, les obligations applicables en matière de gouvernance des produits et les règles régissant l'octroi ou la perception de droits, de commissions ou de tout autre avantage pécuniaire ou non pécuniaire ;\\n3. mise en œuvre du règlement (UE) n° 600/2014 du Parlement européen et du Conseil du 15 mai 2014 concernant les marchés d’instruments financiers et modifiant le règlement (UE) n° 648/2012 ;\\n4. modification de :\\na) la loi modifiée du 5 avril 1993 relative au secteur financier ;\\nb) la loi modifiée du 23 décembre 1998 portant création d’une commission de surveillance du secteur financier ;\\nc) la loi modifiée du 5 août 2005 sur les contrats de garantie financière ;\\nd) la loi modifiée du 7 décembre 2015 sur le secteur des assurances ; et de\\ne) la loi du 15 mars 2016 relative aux produits dérivés de gré à gré, aux contreparties centrales et aux référentiels centraux et modifiant différentes l"
+  },
+  {
+   "member_state": "LVA",
+   "celex": "72014L0065LVA_202306233",
+   "date": "2023-11-14",
+   "title": "2023. gada 26. oktobra likums \"Grozījumi Finanšu instrumentu tirgus likumā\""
+  },
+  {
+   "member_state": "LVA",
+   "celex": "72014L0065LVA_202601665",
+   "date": "2021-10-06",
+   "title": "Latvijas Bankas likums"
+  },
+  {
+   "member_state": "LVA",
+   "celex": "72014L0065LVA_202601662",
+   "date": "2001-11-23",
+   "title": "Ieguldītāju aizsardzības likums"
+  },
+  {
+   "member_state": "LVA",
+   "celex": "72014L0065LVA_202601661",
+   "date": "2022-05-17",
+   "title": "Ieguldījumu brokeru sabiedrību likums"
+  },
+  {
+   "member_state": "LVA",
+   "celex": "72014L0065LVA_202601663",
+   "date": "2015-06-18",
+   "title": "Noguldījumu garantiju likums"
+  },
+  {
+   "member_state": "LVA",
+   "celex": "72014L0065LVA_255874",
+   "date": "2015-10-23",
+   "title": "Grozījumi Alternatīvo ieguldījumu un to pārvaldnieku likumā"
+  },
+  {
+   "member_state": "LVA",
+   "celex": "72014L0065LVA_260664",
+   "date": "2018-07-04",
+   "title": "Grozījumi Finanšu instrumentu tirgus likumā."
+  },
+  {
+   "member_state": "LVA",
+   "celex": "72014L0065LVA_260667",
+   "date": "2018-07-04",
+   "title": "Grozījumi Revīzijas pakalpojumu likumā"
+  },
+  {
+   "member_state": "LVA",
+   "celex": "72014L0065LVA_260668",
+   "date": "2018-07-04",
+   "title": "Grozījumi Alternatīvo ieguldījumu fondu un to pārvaldnieku likumā"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_253987",
+   "date": "2017-12-22",
+   "title": "Various Financial Services Laws (Amendment) Act, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_253989",
+   "date": "2017-12-22",
+   "title": "FINANCIAL MARKETS ACT (CAP. 345), Regulated Markets (Authorisation Requirements) (Amendment) Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_253990",
+   "date": "2017-12-22",
+   "title": "FINANCIAL MARKETS ACT (CAP. 345, Financial Markets Act (Membership and Access) (Amendment) Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_253991",
+   "date": "2017-12-22",
+   "title": "FINANCIAL MARKETS ACT (CAP. 345), INVESTMENT SERVICES ACT(CAP. 370), Central Counterparties Access Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_253992",
+   "date": "2017-12-22",
+   "title": "FINANCIAL MARKETS ACT (CAP. 345), European Rights for Regulated Markets (Amendment) Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_253993",
+   "date": "2017-12-22",
+   "title": "FINANCIAL MARKETS ACT (CAP. 345), INVESTMENT SERVICES ACT(CAP. 370), Position Limits and Position Management Controls in Commodity Derivatives and Reporting Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_253994",
+   "date": "2017-12-22",
+   "title": "FINANCIAL MARKETS ACT (CAP. 345), Financial Markets Act (SME Growth Markets) Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_253995",
+   "date": "2017-12-22",
+   "title": "FINANCIAL MARKETS ACT (CAP. 345),INVESTMENT SERVICE ACT(CAP. 370), Data Reporting Services Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_253996",
+   "date": "2017-12-22",
+   "title": "FINANCIAL MARKETS ACT (CAP. 345), MALTA FINANCIAL SERVICES AUTHORITY ACT(CAP. 330), Financial Markets Act (MiFID and MiFIR Administrative Penalties, Measures and Investigatory Powers) Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_253997",
+   "date": "2017-12-22",
+   "title": "FINANCIAL MARKETS ACT CAP. 345, Financial Markets Act (Transparency) (Revocation) Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_253998",
+   "date": "2017-12-22",
+   "title": "FINANCIAL MARKETS ACTCAP. 345, Financial Markets Act (Off-Market Deals) (Revocation) Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_253999",
+   "date": "2017-12-22",
+   "title": "Investment Services Act(Cap. 370), Financial Markets Act(Cap. 345), Algorithmic Trading Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_254000",
+   "date": "2017-12-22",
+   "title": "Investment Services Act(Cap. 370), Investment Services Act (Exemption) (Amendment) Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_254001",
+   "date": "2017-12-22",
+   "title": "Investment Services Act(Cap. 370), European Passport Rights for Investment Firms (Amendment) Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_254002",
+   "date": "2017-12-22",
+   "title": "Investment Services Act(Cap. 370), European Passport Rights for Persons Operating Multilateral Trading Facilities (Amendment) Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_254005",
+   "date": "2017-12-22",
+   "title": "Investment Services Act (Cap. 370), Financial Markets Act(Cap. 345), Multilateral Trading Facilities and Organised Trading Facilities Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_254006",
+   "date": "2017-12-22",
+   "title": "INVESTMENT SERVICES ACT(CAP. 370), BANKING ACT(CAP. 371), Investment Services Act and Banking Act (MiFID and MiFIR Administrative Penalties, Measures and Investigatory Powers) Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_254007",
+   "date": "2017-12-22",
+   "title": "MALTA FINANCIAL SERVICES AUTHORITY ACT(CAP. 330),FINANCIAL MARKETS ACT(CAP. 345), INVESTMENT SERVICES ACT(CAP. 370), BANKING ACT(CAP. 371), Markets in Financial Instruments Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_254008",
+   "date": "2017-12-22",
+   "title": "INVESTMENT SERVICES ACT(CAP. 370), Investment Services Act (Tied Agents) Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_254009",
+   "date": "2017-12-22",
+   "title": "INVESTMENT SERVICES ACT(CAP. 370), Investment Services Act (Alternative Investment Fund Manager) (Passport) (Amendment) Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_254010",
+   "date": "2017-12-22",
+   "title": "Investment Services Act(Cap. 370), Investment Services Act (Provision of Investment Services and Activities by Third- Country Firms) Regulations, 2017"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_254272",
+   "date": "2018-01-03",
+   "title": "INVESTMENT SERVICES RULES FOR INVESTMENT SERVICES PROVIDERS PART BI: RULES APPLICABLE TO\nINVESTMENT SERVICES LICENCE HOLDERS WHICH\nQUALIFY AS MIFID FIRMS"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_254273",
+   "date": "2018-01-03",
+   "title": "INVESTMENT SERVICES RULES FOR INVESTMENT SERVICES\nPROVIDERS, PART BII: STANDARD LICENCE CONDITIONS APPLICABLE TO\nINVESTMENT SERVICES LICENCE HOLDERS WHICH QUALIFY AS\nUCITS MANAGEMENT COMPANIES"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_254274",
+   "date": "2018-01-03",
+   "title": "INVESTMENT SERVICES RULES FOR INVESTMENT SERVICES PROVIDERS, PART BIII: STANDARD LICENCE CONDITIONS APPLICABLE TO INVESTMENT SERVICES LICENCE HOLDERS WHICH QUALIFY AS\nAIFMs"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_254276",
+   "date": "2018-01-03",
+   "title": "INVESTMENT SERVICES RULES FOR INVESTMENT SERVICES PROVIDERS, PART BIV: STANDARD LICENCE CONDITIONS APPLICABLE TO INVESTMENT SERVICES LICENCE HOLDERS WHICH QUALIFY AS CUSTODIANS"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_254278",
+   "date": "2018-01-03",
+   "title": "FINANCIAL MARKET RULES FOR TRADING VENUES, DRSPS AND CENTRAL SECURITIES DEPOSITORIES"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_254279",
+   "date": "2017-12-20",
+   "title": "CONDUCT OF BUSINESS RULEBOOK"
+  },
+  {
+   "member_state": "MLT",
+   "celex": "72014L0065MLT_266829",
+   "date": "2018-12-21",
+   "title": "Various Financial Services Laws (Amendment No. 2) Act, 2018."
+  },
+  {
+   "member_state": "NLD",
+   "celex": "72014L0065NLD_254422",
+   "date": "2017-12-28",
+   "title": "Besluit van 20 december 2017 tot vaststelling van het tijdstip van inwerkingtreding van de Wet implementatie richtlijn markten voor financiële instrumenten 2014"
+  },
+  {
+   "member_state": "NLD",
+   "celex": "72014L0065NLD_254423",
+   "date": "2018-01-04",
+   "title": "Regeling vakbekwaamheid werknemers beleggingsondernemingen Wft"
+  },
+  {
+   "member_state": "NLD",
+   "celex": "72014L0065NLD_254424",
+   "date": "2017-12-28",
+   "title": "Besluit implementatie richtlijn markten voor financiële instrumenten 2014"
+  },
+  {
+   "member_state": "NLD",
+   "celex": "72014L0065NLD_254425",
+   "date": "2017-12-28",
+   "title": "Wet implementatie richtlijn markten voor financiële instrumenten 2014"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72014L0065POL_254506",
+   "date": "2017-12-29",
+   "title": "ustawa z dnia 15 grudnia 2017 r. o dystrybucji ubezpieczeń"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72014L0065POL_257759",
+   "date": "2018-04-06",
+   "title": "ustawa z dnia 1 marca 2018 r. o zmianie ustawy o obrocie instrumentami finansowymi oraz niektórych innych ustaw"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72014L0065POL_257774",
+   "date": "2015-06-25",
+   "title": "Rozporządzenie Ministra Finansów z dnia 24 września 2012 r. w sprawie trybu i warunków postępowania firm inwestycyjnych, banków, o których mowa w art. 70 ust. 2\nustawy o obrocie instrumentami finansowymi, oraz banków powierniczych"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72014L0065POL_257775",
+   "date": "2017-04-27",
+   "title": "Rozporządzenie Ministra Rozwoju i Finansów z dnia 25 kwietnia 2017 r. w sprawie szczegółowych warunków technicznych i organizacyjnych dla firm inwestycyjnych, banków, o których mowa w art. 70 ust. 2 ustawy o obrocie instrumentami finansowymi, i banków powierniczych"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72014L0065POL_257776",
+   "date": "2016-02-03",
+   "title": "Rozporządzenie Ministra Finansów z dnia 14 stycznia 2016 r.w sprawie szczegółowych warunków, jakie musi spełniać rynek regulowany oraz platforma aukcyjna"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72014L0065POL_257777",
+   "date": "2018-04-10",
+   "title": "Ustawa z dnia 29 lipca 2005 r.\no nadzorze nad rynkiem kapitałowym"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72014L0065POL_257778",
+   "date": "2018-04-10",
+   "title": "Ustawa z dnia 21 lipca 2006 r. o nadzorze nad rynkiem finansowym"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72014L0065POL_257779",
+   "date": "2018-04-10",
+   "title": "Ustawa z dnia 14 czerwca 1960 r.\nKodeks postępowania administracyjnego"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72014L0065POL_257780",
+   "date": "2018-04-10",
+   "title": "Ustawa z dnia 29 sierpnia 1997 r.\no ochronie danych osobowych"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72014L0065POL_258254",
+   "date": "2018-05-07",
+   "title": "ustawa z dnia 11 września 2015r. o działalności ubezpieczeniowej i reasekuracyjnej"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72014L0065POL_258255",
+   "date": "2018-05-07",
+   "title": "ustawa z dnia 27 maja 2004 r. o funduszach inwestycyjnych i zarządzaniu alternatywnymi funduszami inwestycyjnymi"
+  },
+  {
+   "member_state": "POL",
+   "celex": "72014L0065POL_258256",
+   "date": "2018-05-07",
+   "title": "ustawa z dnia 29 lipca 2005 r.\no obrocie instrumentami finansowymi"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_202301920",
+   "date": "1999-11-13",
+   "title": "Decreto-Lei n.º 486/99, Diário da República n.º 265/1999, Série I-A de 1999-11-13, Código dos Valores Mobiliários - CVM"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_228489",
+   "date": "2015-07-07",
+   "title": "DECRETO-LEI N.º 124/2015 - DIÁRIO DA REPÚBLICA N.º 130/2015, SÉRIE I DE 2015-07-07\nMinistério das Finanças\nConsagra medidas nacionais para a transposição da Diretiva n.º 2011/61/UE, de 8 de junho, da Diretiva n.º 2013/14/UE, de 21 de maio, da Diretiva n.º 2014/51/UE, de 16 de abril, e da Diretiva n.º 2003/71/CE, de 4 de novembro, todas do Parlamento Europeu e do Conselho, alterando-se respetivamente o regime jurídico dos fundos de pensões, aprovado pelo Decreto-Lei n.º 12/2006, de 20 de janeiro, o Código dos Valores Mobiliários, em matéria de prospeto a publicar em caso de oferta pública de valores mobiliários ou da sua admissão à negociação, e o Regime Geral dos Organismos de Investimento Coletivo no âmbito da prestação das atividades transfronteiriças dos gestores de organismo de investimento alternativos"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261079",
+   "date": "2018-07-20",
+   "title": "Lei n.º 35/2018 de 20 de julho - Procede à alteração das regras de comercialização de produtos financeiros e de organização dos intermediários financeiros, e transpõe as Diretivas 2014/65, 2016/1034 e 2017/593"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261114",
+   "date": "1999-11-13",
+   "title": "Decreto-Lei n.º 486/99 de 13 de Novembro - Aprova o novo Código dos Valores Mobiliários"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261115",
+   "date": "1992-12-31",
+   "title": "Decreto-Lei n.º 298/92 de 31 de Dezembro - Aprova o Regime Geral das Instituições de Crédito e Sociedades Financeiras"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261116",
+   "date": "1994-06-04",
+   "title": "Decreto-Lei n.º 163/94 de 4 de Junho - Define o regime das sociedades gestoras de patrimónios"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261117",
+   "date": "1998-04-21",
+   "title": "Decreto-Lei n.º 99/98 de 21 de Abril - Revoga o artigo 8.º do Decreto-Lei n.º 163/94, de 4 de Junho, que regula a actividade das sociedades gestoras de patrimónios"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261118",
+   "date": "1997-01-21",
+   "title": "Decreto-Lei n.º 17/97 de 21 de Janeiro - Altera o Decreto-Lei n.º 163/94, de 4 de Junho, referente ao regime das sociedades gestoras de patrimónios"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261119",
+   "date": "2001-09-28",
+   "title": "Decreto-Lei n.º 262/2001 de 28 de Setembro - Estabelece o novo regime das sociedades corretoras e das sociedades financeiras de corretagem, revogando o Decreto-Lei n.º 229-I/88, de 4 de Julho"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261120",
+   "date": "2007-10-31",
+   "title": "Decreto-Lei n.º 357-A/2007 de 31 de Outubro - No uso da autorização legislativa concedida pela Lei n.º 25/2007, de 18 de Julho, altera o Regime Geral das Instituições de Crédito e Sociedades Financeiras, o Código dos Valores Mobiliários, o Código das Sociedades Comerciais, o regime jurídico das sociedades corretoras e financeiras de corretagem, o regime jurídico dos fundos de investimento imobiliário, o regime jurídico dos organismos de investimento colectivo, o Decreto-Lei n.º 176/95, de 26 de Julho, o Decreto-Lei n.º 94-B/98, de 17 de Abril, e o Decreto-Lei n.º 12/2006, de 20 de Janeiro, transpondo para a ordem jurídica interna a Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril de 2004, relativa aos mercados de instrumentos financeiros (DMIF), e as respectivas normas de execução constantes da Directiva n.º 2006/73/CE, da Comissão, de 10 de Agosto de 2006, que regula os requisitos em matéria de organização e as condições de exercício da actividade das empresas de investimento, bem como a Directiva n.º 2004/109/CE, do Parlamento Europeu e do Conselho, de 15 de Dezembro de 2004, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado (Directiva da Transparência), e as respectivas normas de execução constantes da Directiva n.º 2007/14/CE, da Comissão, de 8 de Março de 2007"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261121",
+   "date": "2006-07-31",
+   "title": "Decreto-Lei n.º 144/2006 de 31 de Julho - No uso da autorização legislativa concedida pela Lei n.º 11/2006, de 4 de Abril, transpõe para a ordem jurídica interna a Directiva n.º 2002/92/CE, do Parlamento Europeu e do Conselho, de 9 de Dezembro, relativa à mediação de seguros, e estabelece o regime jurídico do acesso e do exercício da actividade de mediação de seguros ou de resseguros"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261122",
+   "date": "2007-11-02",
+   "title": "Decreto-Lei n.º 359/2007 de 2 de Novembro - Primeira alteração ao Decreto-Lei n.º 144/2006, de 31 de Julho, que estabelece o regime jurídico do acesso e do exercício da actividade de mediação de seguros ou de resseguros"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261123",
+   "date": "2011-06-24",
+   "title": "Lei n.º 46/2011 de 24 de Junho - Cria o tribunal de competência especializada para propriedade intelectual e o tribunal de competência especializada para a concorrência, regulação e supervisão e procede à 15.ª alteração à Lei n.º 3/99, de 13 de Janeiro, que aprova a Lei de Organização e Funcionamento dos Tribunais Judiciais, à 4.ª alteração à Lei n.º 18/2003, de 11 de Junho, que aprova o Regime Jurídico da Concorrência, à 5.ª alteração à Lei n.º 5/2004, de 10 de Fevereiro, que aprova a Lei das Comunicações Electrónicas, à 2.ª alteração à Lei n.º 25/2008, de 5 de Junho, que estabelece medidas de natureza preventiva e repressiva de combate ao branqueamento de vantagens de proveniência ilícita e ao financiamento do terrorismo, à 7.ª alteração à Lei n.º 52/2008, de 28 de Agosto, que aprova a Lei de Organização e Financiamento dos Tribunais Judiciais, à 1.ª alteração à Lei n.º 99/2009, de 4 de Setembro, que aprova o regime quadro das ordenações do sector das comunicações, à 23.ª alteração ao Decreto-Lei n.º 298/92, de 31 de Dezembro, que aprova o Regime Geral das Instituições de Crédito e Sociedades Financeiras, à 15.ª alteração ao Decreto-Lei n.º 94-B/98, de 17 de Abril, que regula as condições de acesso e de exercício da actividade seguradora e resseguradora no território da Comunidade Europeia, ao Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de Novembro, ao Código de Propriedade Industrial, aprovado pelo Decreto-Lei n.º 36/2003, de 5 de Março, à 2.ª alteração ao Decreto-Lei n.º 95/2006, de 29 de Maio, que estabelece o regime jurídico aplicável aos contratos à distância relativos a serviços financeiros celebrados com consumidores, e à 2.ª alteração ao Decreto-Lei n.º 144/2006, de 31 de Julho, que transpõe para a ordem jurídica interna a Directiva n.º 2002/92/CE, do Parlamento Europeu e do Conselho, de 9 de Dezembro"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261124",
+   "date": "2015-01-06",
+   "title": "Decreto-Lei n.º 1/2015 de 6 de janeiro - Altera a designação do Instituto de Seguros de Portugal para Autoridade de Supervisão de Seguros e Fundos de Pensões e aprova os estatutos desta entidade, em conformidade com o regime estabelecido na lei-quadro das entidades reguladoras, aprovada em anexo à Lei n.º 67/2013, de 28 de agosto"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261125",
+   "date": "2015-09-09",
+   "title": "Lei n.º 147/2015 de 9 de setembro - Aprova o regime jurídico de acesso e exercício da atividade seguradora e resseguradora, bem como o regime processual aplicável aos crimes especiais do setor segurador e dos fundos de pensões e às contraordenações cujo processamento compete à Autoridade de Supervisão de Seguros e Fundos de Pensões, transpondo a Diretiva 2009/138/CE, do Parlamento Europeu e do Conselho, de 25 de novembro de 2009, procede à quinta alteração ao Decreto-Lei n.º 12/2006, de 20 de janeiro, à primeira alteração ao regime jurídico do contrato de seguro, aprovado pelo Decreto-Lei n.º 72/2008, de 16 de abril, à segunda alteração ao Decreto-Lei n.º 40/2014, de 18 de março, e revoga o Decreto de 21 de outubro de 1907 e o Decreto-Lei n.º 90/2003, de 30 de abril"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261126",
+   "date": "2007-10-31",
+   "title": "Decreto-Lei n.º 357-B/2007 de 31 de Outubro - No uso da autorização legislativa concedida pela Lei n.º 25/2007, de 18 de Julho, estabelece o regime jurídico aplicável às sociedades que têm por objecto exclusivo a prestação do serviço de consultoria para investimento em instrumentos financeiros e a recepção e transmissão de ordens por conta de outrem relativas àqueles, transpondo parcialmente para a ordem jurídica interna a Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, relativa aos mercados de instrumentos financeiros («DMIF»)"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261127",
+   "date": "2010-05-26",
+   "title": "Decreto-Lei n.º 52/2010 de 26 de Maio - Aprova normas processuais e critérios para a avaliação prudencial dos projectos de aquisição e de aumento de participações qualificadas em entidades do sector financeiro, transpondo a Directiva n.º 2007/44/CE, do Parlamento Europeu e do Conselho, de 5 de Setembro"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261128",
+   "date": "2014-10-24",
+   "title": "Decreto-Lei n.º 157/2014 de 24 de outubro - No uso da autorização legislativa concedida pela Lei n.º 46/2014, de 28 de julho, transpõe a Diretiva n.º 2013/36/UE, do Parlamento Europeu e do Conselho, de 26 de junho, e procede à alteração ao Regime Geral das Instituições de Crédito e Sociedades Financeiras, aprovado pelo Decreto-Lei n.º 298/92, de 31 de dezembro, ao Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro, às Leis n.os 25/2008, de 5 de junho, e 28/2009, de 19 de junho, e aos Decretos-Leis n.os 260/94, de 22 de outubro, 72/95, de 15 de abril, 171/95, de 18 de julho, 211/98, de 16 de julho, 357-B/2007 e 357-C/2007, de 31 de outubro, 317/2009, de 30 de outubro, e 40/2014, de 18 de março"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261129",
+   "date": "2007-10-31",
+   "title": "Decreto-Lei n.º 357-C/2007 de 31 de Outubro - No uso da autorização legislativa concedida pela Lei n.º 25/2007, de 18 de Julho, regula o regime jurídico das sociedades gestoras de mercado regulamentado, das sociedades gestoras de sistemas de negociação multilateral, das sociedades gestoras de câmara de compensação ou que actuem como contraparte central das sociedades gestoras de sistema de liquidação e das sociedades gestoras de sistema centralizado de valores mobiliários, transpondo parcialmente para a ordem jurídica interna a Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, relativa aos mercados de instrumentos financeiros (DMIF)"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261130",
+   "date": "1986-09-02",
+   "title": "Decreto-Lei n.º 262/86 de 2 de Setembro - Aprova o Código das Sociedades Comerciais"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261131",
+   "date": "2006-03-29",
+   "title": "Decreto-Lei n.º 76-A/2006 de 29 de Março - Actualiza e flexibiliza os modelos de governo das sociedades anónimas, adopta medidas de simplificação e eliminação de actos e procedimentos notariais e registrais e aprova o novo regime jurídico da dissolução e da liquidação de entidades comerciais"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261132",
+   "date": "2006-05-26",
+   "title": "Declaração de Rectificação n.º 28-A/2006 - De ter sido rectificado o Decreto-Lei n.º 76-A/2006, de 29 de Março, que actualiza e flexibiliza os modelos de governo das sociedades anónimas, adopta medidas de simplificação e eliminação de actos e procedimentos notariais e registrais e aprova o novo regime jurídico da dissolução e da liquidação de entidades comerciais, publicado no Diário da República, 1.ª série, n.º 63, de 29 de Março de 2006"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261133",
+   "date": "2007-01-17",
+   "title": "Decreto-Lei n.º 8/2007 de 17 de Janeiro - Altera o regime jurídico da redução do capital social de entidades comerciais, eliminando a intervenção judicial obrigatória e promovendo a simplificação global do regime, cria a Informação Empresarial Simplificada (IES) e procede à alteração do Código das Sociedades Comerciais, do Código de Registo Comercial, do Decreto-Lei n.º 248/86, de 25 de Agosto, do Código de Processo Civil, do Regime Nacional de Pessoas Colectivas e do Regulamento Emolumentar dos Registos e do Notariado"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261134",
+   "date": "2007-12-28",
+   "title": "Declaração de Rectificação n.º 117-A/2007 - Rectifica o Decreto-Lei n.º 357-A/2007, do Ministério das Finanças e da Administração Pública, que, no uso da autorização legislativa concedida pela Lei n.º 25/2007, de 18 de Julho, altera o Regime Geral das Instituições de Crédito e Sociedades Financeiras, o Código dos Valores Mobiliários, o Código das Sociedades Comerciais, o regime jurídico das sociedades corretoras e financeiras de corretagem, o regime jurídico dos fundos de investimento imobiliário, o regime jurídico dos organismos de investimento colectivo, os Decretos-Leis n.os 176/95, de 26 de Julho, 94-B/98, de 17 de Abril, e 12/2006, de 20 de Janeiro, transpondo para a ordem jurídica interna a Directiva n.º 2004/39/CE, do Parlamento Europeu e do Conselho, de 21 de Abril, relativa aos mercados de instrumentos financeiros (DMIF), e as respectivas normas de execução constantes da Directiva n.º 2006/73/CE, da Comissão, de 10 de Agosto, que regula os requisitos em matéria de organização e as condições de exercício da actividade das empresas de investimento, bem como a Directiva n.º 2004/109/CE, do Parlamento Europeu e do Conselho, de 15 de Dezembro, relativa à harmonização dos requisitos de transparência no que se refere às informações respeitantes aos emitentes cujos valores mobiliários estão admitidos à negociação num mercado regulamentado (Directiva da Transparência), e as respectivas normas de execução constantes da Directiva n.º 2007/14/CE, da Comissão, de 8 de Março, publicado no 2.º suplemento ao Diário da República, 1.ª série, n.º 210, de 31 de Outubro de 2007"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261135",
+   "date": "2008-12-30",
+   "title": "Decreto-Lei n.º 247-B/2008 de 30 de Dezembro - Cria e regula o cartão da empresa e o Sistema de Informação da Classificação Portuguesa de Actividades Económicas (SICAE) e adopta medidas de simplificação no âmbito dos regimes do Registo Nacional de Pessoas Colectivas (RNPC), do Código do Registo Comercial, dos procedimentos simplificados de sucessão hereditária e divórcio com partilha, do regime especial de constituição imediata de sociedades («empresa na hora») e do regime especial de constituição online de sociedades comerciais e civis sob forma comercial («empresa on-line»), do regime especial de constituição imediata de associações («associação na hora») e do regime especial de criação de representações permanentes em Portugal de entidades estrangeiras («sucursal na hora»)"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261136",
+   "date": "2009-05-12",
+   "title": "Lei n.º 19/2009 de 12 de Maio - Altera o Código das Sociedades Comerciais e o Código do Registo Comercial, transpondo para a ordem jurídica interna as Directivas n.os 2005/56/CE, do Parlamento Europeu e do Conselho, de 26 de Outubro, relativa às fusões transfronteiriças das sociedades de responsabilidade limitada, e 2007/63/CE, do Parlamento Europeu e do Conselho, de 13 de Novembro, que altera as Directivas n.os 78/855/CEE e 82/891/CEE, do Conselho, no que respeita à exigência de um relatório de peritos independentes aquando da fusão ou da cisão de sociedades anónimas, e estabelece o regime aplicável à participação dos trabalhadores na sociedade resultante da fusão"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261137",
+   "date": "2009-08-12",
+   "title": "Decreto-Lei n.º 185/2009 de 12 de Agosto - Transpõe para a ordem jurídica interna a Directiva n.º 2006/46/CE, do Parlamento Europeu e do Conselho, de 14 de Junho, que altera a Directiva n.º 78/660/CEE, do Conselho, relativa às contas anuais de certas formas de sociedades, a Directiva n.º 83/349/CEE, do Conselho, relativa às contas consolidadas, a Directiva n.º 86/635/CEE, do Conselho, relativa às contas anuais e às contas consolidadas dos bancos e outras instituições financeiras, e a Directiva n.º 91/674/CEE, do Conselho, relativa às contas anuais e às contas consolidadas das empresas de seguros, e adopta medidas de simplificação e eliminação de actos no âmbito de operações de fusão e cisão, alterando o Código de Registo Predial, o Código das Sociedades Comerciais, o Código de Registo Comercial, o Estatuto dos Benefícios Fiscais, o Código dos Valores Mobiliários, o Estatuto da Ordem dos Revisores Oficiais de Contas, o Regulamento Emolumentar dos Registos e do Notariado, o Código da Insolvência e da Recuperação de Empresas e o Regulamento do Registo Automóvel"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261138",
+   "date": "2010-05-19",
+   "title": "Decreto-Lei n.º 49/2010 de 19 de Maio - Consagra a admissibilidade de acções sem valor nominal, reforça o regime de exercício de certos direitos de accionistas de sociedades cotadas e transpõe a Directiva n.º 2007/36/CE, do Parlamento Europeu e do Conselho, de 11 de Julho, e parcialmente a Directiva n.º 2006/123/CE, do Parlamento Europeu e do Conselho, de 12 de Dezembro"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261139",
+   "date": "2011-03-07",
+   "title": "Decreto-Lei n.º 33/2011 de 7 de Março - Adopta medidas de simplificação dos processos de constituição das sociedades por quotas, passando o capital social a ser livremente definido pelos sócios"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261140",
+   "date": "2011-04-13",
+   "title": "Decreto-Lei n.º 53/2011 de 13 de Abril - Altera o Código das Sociedades Comerciais quanto à informação exigível em caso de fusão e cisão e transpõe a Directiva n.º 2009/109/CE, do Parlamento Europeu e do Conselho, de 16 de Setembro, no que respeita aos requisitos em matéria de relatórios e documentação em caso de fusões ou de cisões"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261141",
+   "date": "2012-12-31",
+   "title": "Lei n.º 66-B/2012 de 31 de dezembro - Orçamento do Estado para 2013"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261142",
+   "date": "2015-02-06",
+   "title": "Decreto-Lei n.º 26/2015 de 6 de fevereiro - Promove um enquadramento mais favorável à reestruturação e revitalização de empresas, ao financiamento de longo prazo da atividade produtiva e à emissão de instrumentos híbridos de capitalização, alterando o Sistema de Recuperação de Empresas por via Extrajudicial, o Código da Insolvência e da Recuperação de Empresas e o Código das Sociedades Comerciais"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261143",
+   "date": "2015-06-02",
+   "title": "Decreto-Lei n.º 98/2015 de 2 de junho - Transpõe a Diretiva n.º 2013/34/UE, do Parlamento Europeu e do Conselho, de 26 de junho de 2013, relativa às demonstrações financeiras anuais, às demonstrações financeiras consolidadas e aos relatórios conexos de certas formas de empresas"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261144",
+   "date": "2015-09-09",
+   "title": "Lei n.º 148/2015 de 9 de setembro - Aprova o Regime Jurídico da Supervisão de Auditoria, transpondo a Diretiva 2014/56/UE, do Parlamento Europeu e do Conselho, de 16 de abril de 2014, que altera a Diretiva 2006/43/CE relativa à revisão legal das contas anuais e consolidadas, e assegura a execução, na ordem jurídica interna, do Regulamento (UE) n.º 537/2014, do Parlamento Europeu e do Conselho, de 16 de abril de 2014, relativo aos requisitos específicos para a revisão legal de contas das entidades de interesse público"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261145",
+   "date": "2017-05-03",
+   "title": "Lei n.º 15/2017 de 3 de maio - Proíbe a emissão de valores mobiliários ao portador e altera o Código dos Valores Mobiliários, aprovado pelo Decreto-Lei n.º 486/99, de 13 de novembro, e o Código das Sociedades Comerciais, aprovado pelo Decreto-Lei n.º 262/86, de 2 de setembro"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261146",
+   "date": "2017-06-30",
+   "title": "Decreto-Lei n.º 79/2017 de 30 de junho - Altera o Código das Sociedades Comerciais e o Código da Insolvência e da Recuperação de Empresas"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261147",
+   "date": "2017-07-28",
+   "title": "Decreto-Lei n.º 89/2017 de 28 de julho - Divulgação de informações não financeiras e de informações sobre a diversidade por grandes empresas e grupos, transpondo a Diretiva 2014/95/UE"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261148",
+   "date": "2017-08-25",
+   "title": "Declaração de Retificação n.º 21/2017 - Retifica o Decreto-Lei n.º 79/2017, de 30 de junho, da Justiça, que altera o Código das Sociedades Comerciais e o Código da Insolvência e da Recuperação de Empresas, publicado no Diário da República, 1.ª série, n.º 125, de 30 de junho de 2017"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261149",
+   "date": "2017-08-18",
+   "title": "Lei n.º 83/2017 de 18 de agosto - Estabelece medidas de combate ao branqueamento de capitais e ao financiamento do terrorismo, transpõe parcialmente as Diretivas 2015/849/UE, do Parlamento Europeu e do Conselho, de 20 de maio de 2015, e 2016/2258/UE, do Conselho, de 6 de dezembro de 2016, altera o Código Penal e o Código da Propriedade Industrial e revoga a Lei n.º 25/2008, de 5 de junho, e o Decreto-Lei n.º 125/2008, de 21 de julho"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261150",
+   "date": "1998-10-26",
+   "title": "Lei n.º 67/98 de 26 de Outubro - Lei da Protecção de Dados Pessoais (transpõe para a ordem jurídica portuguesa a Directiva n.º 95/46/CE, do Parlamento Europeu e do Conselho, de 24 de Outubro de 1995, relativa à protecção das pessoas singulares no que diz respeito ao tratamento dos dados pessoais e à livre circulação desses dados)"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261151",
+   "date": "2015-08-24",
+   "title": "Lei n.º 103/2015 de 24 de agosto - Trigésima nona alteração ao Código Penal, aprovado pelo Decreto-Lei n.º 400/82, de 23 de setembro, transpondo a Diretiva 2011/93/UE, do Parlamento Europeu e do Conselho, de 13 de dezembro de 2011, e cria o sistema de registo de identificação criminal de condenados pela prática de crimes contra a autodeterminação sexual e a liberdade sexual de menor; primeira alteração à Lei n.º 113/2009, de 17 de setembro; primeira alteração à Lei n.º 67/98, de 26 de outubro, e segunda alteração à Lei n.º 37/2008, de 6 de agosto"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261152",
+   "date": "2015-01-07",
+   "title": "Decreto-Lei n.º 4/2015 de 7 de janeiro - No uso da autorização legislativa concedida pela Lei n.º 42/2014, de 11 de julho, aprova o novo Código do Procedimento Administrativo"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261154",
+   "date": "1995-09-19",
+   "title": "Portaria n.º 285-B/95 (2.ª Série) - Regulamento do Fundo de Garantia de Depósitos"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261155",
+   "date": "2003-05-03",
+   "title": "Portaria n.º 530/2003 (2.ª série) - alteração ao Regulamento do Fundo de Garantia de Depósitos"
+  },
+  {
+   "member_state": "PRT",
+   "celex": "72014L0065PRT_261156",
+   "date": "2009-12-18",
+   "title": "Portaria n.º 1426-B/2009 de 18 de Dezembro -Altera o Regulamento do Fundo de Garantia de Depósitos, aprovado pela portaria n.º 285-B/95, de 19 de Setembro"
+  },
+  {
+   "member_state": "ROU",
+   "celex": "72014L0065ROU_202304516",
+   "date": "2023-06-27",
+   "title": "Legea nr.181/2023 privind stabilirea unor măsuri de punere în aplicare a Regulamentului (UE) 2021/23 al Parlamentului European și al Consiliului din 16 decembrie 2020 privind un cadru pentru redresarea și rezoluția contrapărților centrale și de modificare a Regulamentelor (UE) nr. 1.095/2010, (UE) nr. 648/2012, (UE) nr. 600/2014, (UE) nr. 806/2014 și (UE) 2015/2.365 și a Directivelor 2002/47/CE, 2004/25/CE, 2007/36/CE, 2014/59/UE și (UE) 2017/1.132, precum și pentru modificarea și completarea unor acte normative"
+  },
+  {
+   "member_state": "ROU",
+   "celex": "72014L0065ROU_259859",
+   "date": "2018-06-26",
+   "title": "Lege nr.126/2018 privind pieţele de instrumente financiare"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72014L0065SVK_146648",
+   "date": "2007-06-06",
+   "title": "Zákon č. 250/2007 Z. z. o ochrane spotrebiteľa a o zmene zákona Slovenskej národnej rady č. 372/1990 Zb. o priestupkoch v znení neskorších predpisov"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72014L0065SVK_162721",
+   "date": "2009-05-27",
+   "title": "Zákon č. 186/2009 Z. z. o finančnom sprostredkovaní a finančnom poradenstve a o zmene a doplnení niektorých zákonov"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72014L0065SVK_183895",
+   "date": "2011-07-01",
+   "title": "Zákon č. 203/2011 Z. z. o kolektívnom investovaní"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72014L0065SVK_202105291",
+   "date": "2021-06-01",
+   "title": "Zákon č. 209/2021 Z. z.,ktorým sa mení a dopĺňa zákon č. 566/2001 Z. z. o cenných papieroch a investičných službách a o zmene a doplnení niektorých zákonov (zákon o cenných papieroch) v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72014L0065SVK_202402344",
+   "date": "2024-05-20",
+   "title": "Zákon č. 107/2024 Z. z., ktorým sa mení a dopĺňa zákon č. 566/2001 Z. z. o cenných papieroch a investičných službách a o zmene a doplnení niektorých zákonov (zákon o cenných papieroch) v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72014L0065SVK_202504213",
+   "date": "2025-07-07",
+   "title": "Zákon č. 187/2025 Z. z., ktorým sa dopĺňa zákon č. 566/2001 Z. z. o cenných papieroch a investičných službách a o zmene a doplnení niektorých zákonov (zákon o cenných papieroch) v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72014L0065SVK_21906",
+   "date": "2002-08-01",
+   "title": "Zákon č. 429/2002 Z. z. o burze cenných papierov"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72014L0065SVK_21908",
+   "date": "2001-11-29",
+   "title": "Zákon č. 483/2001 Z. z. o bankách a o zmene a doplnení niektorých zákonov"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72014L0065SVK_21915",
+   "date": "2001-12-23",
+   "title": "Zákon č. 566/2001 Z. z. o cenných papieroch a investičných službách a o zmene a doplnení niektorých zákonov (zákon o cenných papieroch)"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72014L0065SVK_234021",
+   "date": "2015-12-22",
+   "title": "Zákon č. 423/2015 Z. z. o štatutárnom audite a o zmene a doplnení zákona č. 431/2002 Z. z. o účtovníctve v znení neskorších predpisov"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72014L0065SVK_252189",
+   "date": "2017-10-11",
+   "title": "Zákon č. 237/2017 Z. z., ktorým sa mení a dopĺňa zákon č. 566/2001 Z. z. o cenných papieroch a investičných službách a o zmene a doplnení niektorých zákonov (zákon o cenných papieroch) v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72014L0065SVK_267276",
+   "date": "2018-12-21",
+   "title": "Zákon č. 373/2018 Z. z., ktorým sa mení a dopĺňa zákon č. 371/2014 Z. z. o riešení krízových situácií na finančnom trhu a o zmene a doplnení niektorých zákonov v znení neskorších predpisov a ktorým sa menia a dopĺňajú niektoré zákony"
+  },
+  {
+   "member_state": "SVK",
+   "celex": "72014L0065SVK_35751",
+   "date": "2004-12-30",
+   "title": "Zákon č. 747/2004 Z. z. o dohľade nad finančným trhom a o zmene a doplnení niektorých zákonov"
+  },
+  {
+   "member_state": "SVN",
+   "celex": "72014L0065SVN_148455",
+   "date": "2007-07-27",
+   "title": "Zakon o trgu finančnih instrumentov"
+  },
+  {
+   "member_state": "SVN",
+   "celex": "72014L0065SVN_162609",
+   "date": "2009-05-29",
+   "title": "Zakon o spremembah in dopolnitvah Zakona o trgu finančnih instrumentov (ZTFI-B)"
+  },
+  {
+   "member_state": "SVN",
+   "celex": "72014L0065SVN_188449",
+   "date": "2011-10-05",
+   "title": "Zakon o spremembah in dopolnitvah Zakona o trgu finančnih instrumentov (ZTFI-D)"
+  },
+  {
+   "member_state": "SVN",
+   "celex": "72014L0065SVN_202402534",
+   "date": "2024-06-04",
+   "title": "Zakon o spremembah in dopolnitvah Zakona o trgu finančnih instrumentov (ZTFI-1C)"
+  },
+  {
+   "member_state": "SVN",
+   "celex": "72014L0065SVN_226228",
+   "date": "2015-05-08",
+   "title": "Zakon o upravljavcih alternativnih investicijskih skladov"
+  },
+  {
+   "member_state": "SVN",
+   "celex": "72014L0065SVN_237545",
+   "date": "2016-04-25",
+   "title": "Zakon o spremembah in dopolnitvah Zakona o trgu finančnih instrumentov"
+  },
+  {
+   "member_state": "SVN",
+   "celex": "72014L0065SVN_265478",
+   "date": "2016-12-28",
+   "title": "Sklep o pogojih za opravljanje investicijskih in drugih storitev za borznoposredniške družbe"
+  },
+  {
+   "member_state": "SVN",
+   "celex": "72014L0065SVN_265479",
+   "date": "2017-11-03",
+   "title": "Sklep o spremembah in dopolnitvah Sklepa o pogojih za opravljanje investicijskih in drugih storitev za borznoposredniške družbe"
+  },
+  {
+   "member_state": "SVN",
+   "celex": "72014L0065SVN_265480",
+   "date": "2010-11-05",
+   "title": "Pravila borze"
+  },
+  {
+   "member_state": "SVN",
+   "celex": "72014L0065SVN_265577",
+   "date": "2018-11-30",
+   "title": "Zakon o spremembah in dopolnitvah Zakona o upravljavcih alternativnih investicijskih skladov"
+  },
+  {
+   "member_state": "SVN",
+   "celex": "72014L0065SVN_265578",
+   "date": "2018-11-30",
+   "title": "Zakon o spremembah in dopolnitvah Zakona o investicijskih skladih in družbah za upravljanje"
+  },
+  {
+   "member_state": "SVN",
+   "celex": "72014L0065SVN_265579",
+   "date": "2018-11-30",
+   "title": "Zakon o trgu finančnih instrumentov"
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72014L0065SWE_227814",
+   "date": "2015-06-29",
+   "title": "Lag om ändring i lagen (2013:561) om förvaltare av\nalternativa investeringsfonder"
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72014L0065SWE_248824",
+   "date": "2017-07-03",
+   "title": "Lag om ändring i lagen (2007:528) om värdepappersmarknaden"
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72014L0065SWE_248825",
+   "date": "2017-07-03",
+   "title": "Lag om ändring i lagen (2007:528) om värdepappersmarknaden"
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72014L0065SWE_248827",
+   "date": "2017-07-03",
+   "title": "Lag om ändring i offentlighets- och sekretesslagen (2009:400);"
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72014L0065SWE_248829",
+   "date": "2017-07-03",
+   "title": "Förordning om ändring i förordningen (2007:572) om värdepappersmarknaden"
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72014L0065SWE_248830",
+   "date": "2017-07-03",
+   "title": "Finansinspektionens föreskrifter om värdepappersrörelse"
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72014L0065SWE_248832",
+   "date": "2017-07-03",
+   "title": "Finansinspektionens föreskrifter om verksamhet på marknadsplatser"
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72014L0065SWE_248834",
+   "date": "2017-07-03",
+   "title": "Föreskrifter om ändring i Finansinspektionens föreskrifter (FFFS 2007:17) om verksamhet på marknadsplatser"
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72014L0065SWE_248836",
+   "date": "2017-07-03",
+   "title": "Föreskrifter om ändring i Finansinspektionens föreskrifter (FFFS 2013:9 om värdepappersfonder"
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72014L0065SWE_248837",
+   "date": "2017-07-03",
+   "title": "Föreskrifter om ändring i Finansinspektionens föreskrifter (FFFS 2013:10) om förvaltare av alternativa investeringsfonder"
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72014L0065SWE_248845",
+   "date": "2017-07-03",
+   "title": "Lag (2007:528) om värdepappersmarknaden"
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72014L0065SWE_260066",
+   "date": "2018-06-28",
+   "title": "Lag om försäkringsdistribution"
+  },
+  {
+   "member_state": "SWE",
+   "celex": "72014L0065SWE_260068",
+   "date": "2018-06-28",
+   "title": "lag om ändring i lagen (2007:528) om värdepappersmarknaden"
+  }
+ ]
+}
