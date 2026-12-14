@@ -1,0 +1,9 @@
+name = "disola-formal"
+version = "0.1.0"
+defaultTargets = ["Disola"]
+
+[leanOptions]
+autoImplicit = false
+
+[[lean_lib]]
+name = "Disola"
