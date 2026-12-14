@@ -42,7 +42,8 @@
     "eu-l2-2024-1772": "Done: Arts 8-11. Not done, with reason: Art 12 is about authorities sharing reports.",
     "eu-l2-2025-1140": "Done: Art 2(1)(b)-(c) immutability conditions, Art 4 agreement retention. Not done, with reason: the Annex is a catalogue of record fields (form content).",
     "us-fr-2026-21706": "Done: 15.10(c)(4), 15.11(a)(1)(iii), (a)(4), (b), 15.12, 15.21(b)(2)(ii) control test (applied to MandateVault), 15.23, 15.30(b)(5) deemed approval, 15.41(a)(1). Not done, with reason: diversification (15.11(c)), risk management (15.13) and ongoing capital (15.41(a)(2)) are standards; foreign-issuer registration (15.31-32) is procedure.",
-    "us-fr-2026-22809": "Withdrawal notice; anchored in US/TravelRule as evidence that the $3,000 threshold stands and that the CVC clarification was not adopted. Not a rule itself."
+    "us-fr-2026-22809": "Withdrawal notice; anchored in US/TravelRule as evidence that the $3,000 threshold stands and that the CVC clarification was not adopted. Not a rule itself.",
+    "us-de-ucc-4a": "Done: 4A-103(a)(1)(i), 108(a), 201, 202(a)-(c), (f), 203(a)(2), 204(a), 205(a)(1), 206(a), 207(b)(1), (c)(2), 211(a)-(c), 305(c), 505 (US/UCC4A). Not done, with reason: Parts 3-4 execution, payment and discharge rules (4A-301 to 4A-406) govern bank-to-bank mechanics rather than the customer mandate, read by headings only beyond 4A-305; 4A-502 to 4A-504 and 4A-506 (creditor process, injunctions, order of charging, interest rate) do not bear on mandates; 4A-507 choice of law noted but not modelled (it decides whether Delaware law applies at all)."
   },
   "not_formalized": {
     "us-sec-15c3-5": "Mostly 'reasonably designed' standards; the rule-shaped parts (pre-trade, exclusive control, annual certification) are thin. Low value for disola unless a broker-dealer customer.",
@@ -149,8 +150,7 @@
     "us-fr-finra-2022-16487": "SEC notice or order on a FINRA rule change, not the rule in force. Rule text printed here (2022-16487, 2023-21785 only) is proposed text as filed, so it cannot anchor current FINRA 3110 or 4360; the current rule text is not in the corpus (copyrighted). Not read beyond the title.",
     "us-fr-finra-2023-21785": "SEC notice or order on a FINRA rule change, not the rule in force. Rule text printed here (2022-16487, 2023-21785 only) is proposed text as filed, so it cannot anchor current FINRA 3110 or 4360; the current rule text is not in the corpus (copyrighted). Not read beyond the title.",
     "us-fr-finra-2023-25880": "SEC notice or order on a FINRA rule change, not the rule in force. Rule text printed here (2022-16487, 2023-21785 only) is proposed text as filed, so it cannot anchor current FINRA 3110 or 4360; the current rule text is not in the corpus (copyrighted). Not read beyond the title.",
-    "us-fr-finra-2023-25886": "SEC notice or order on a FINRA rule change, not the rule in force. Rule text printed here (2022-16487, 2023-21785 only) is proposed text as filed, so it cannot anchor current FINRA 3110 or 4360; the current rule text is not in the corpus (copyrighted). Not read beyond the title.",
-    "us-de-ucc-4a": "Added to the corpus after batch 10; not yet read. Candidate for the next batch: 4A-202 and 4A-203 (a bank that follows a commercially reasonable security procedure can shift the loss of an unauthorized order to the customer) bear directly on mandate enforcement."
+    "us-fr-finra-2023-25886": "SEC notice or order on a FINRA rule change, not the rule in force. Rule text printed here (2022-16487, 2023-21785 only) is proposed text as filed, so it cannot anchor current FINRA 3110 or 4360; the current rule text is not in the corpus (copyrighted). Not read beyond the title."
   },
   "read": {
     "hk-cap584": "title",
@@ -166,6 +166,6 @@
     "us-fr-finra-2023-21785": "title",
     "us-fr-finra-2023-25880": "title",
     "us-fr-finra-2023-25886": "title",
-    "us-de-ucc-4a": "title"
+    "us-de-ucc-4a": "targeted"
   }
 }
