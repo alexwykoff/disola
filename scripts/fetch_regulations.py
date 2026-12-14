@@ -18,8 +18,10 @@ CACHE = os.path.join(tempfile.gettempdir(), "disola-regulations-cache")
 UA = "disola-regulatory-corpus/0.1 (research; low volume)"
 
 
-def curl(url, out=None, headers=(), compressed=True, timeout=300):
+def curl(url, out=None, headers=(), compressed=True, timeout=300, cookies=None):
     cmd = ["curl", "-sS", "-L", "--max-redirs", "5", "-m", str(timeout), "-A", UA, "-w", "%{http_code} %{url_effective} %{content_type}"]
+    if cookies:
+        cmd += ["-c", cookies, "-b", cookies]
     if compressed:
         cmd.append("--compressed")
     for h in headers:
@@ -272,6 +274,26 @@ def f_url(it):
     return [save(it, f"{it['id']}.{ext}", data, final, ctype)], {}
 
 
+def f_jlt(it):
+    """Japanese Law Translation (MOJ). The site only serves pages to a session that
+    has opened its home page first (it sets a 'top_passed' cookie), so open it,
+    then read the law's page to find the current bilingual .txt download."""
+    base = "https://www.japaneselawtranslation.go.jp"
+    jar = os.path.join(tempfile.gettempdir(), "disola-jlt-cookies")
+    get(base + "/en/", cookies=jar)
+    view = f"{base}/en/laws/view/{it['params']['law_id']}"
+    _, _, page = get(view, cookies=jar)
+    m = re.search(rb'/en/laws/download/\d+/13/([^"]+?\.txt)', page)
+    if not m:
+        raise RuntimeError(f"{view}: no bilingual .txt download link found")
+    url = base + m.group(0).decode()
+    final, ctype, data = get(url, cookies=jar)
+    if not data.lstrip(b"\xef\xbb\xbf")[:1] or b"<html" in data[:500].lower():
+        raise RuntimeError(f"{url}: got HTML, not the text download")
+    # file name encodes the version, e.g. ..._r4A61 = amendments up to Act No. 61 of Reiwa 4 (2022)
+    return [save(it, it["id"] + ".en-ja.txt", data, url, ctype)], {"jlt_file": m.group(1).decode(), "view": view}
+
+
 def f_sso(it):
     url = "https://sso.agc.gov.sg/" + it["params"]["path"]
     sgt = (dt.datetime.now(dt.timezone.utc) + dt.timedelta(hours=8)).hour
@@ -296,7 +318,7 @@ def f_thirdparty(it):
 
 
 FETCH = {"thirdparty": f_thirdparty, "ecfr": f_ecfr, "govinfo": f_govinfo, "fr": f_fr, "ukleg": f_ukleg, "cellar": f_cellar,
-         "egov": f_egov, "fedlex": f_fedlex, "hkzip": f_hkzip, "url": f_url, "sso": f_sso}
+         "egov": f_egov, "fedlex": f_fedlex, "hkzip": f_hkzip, "url": f_url, "sso": f_sso, "jlt": f_jlt}
 
 
 def main():
