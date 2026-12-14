@@ -1101,9 +1101,18 @@
     ]
   },
   "eu-eba-travel-rule-gl": {
-    "status": "index-only",
-    "checked_at": "2026-12-11T21:05:50+00:00",
-    "reason": "link only: Reuse terms not verified. Link only until checked."
+    "status": "fetched",
+    "retrieved_at": "2026-12-14T20:56:55+00:00",
+    "version": {},
+    "files": [
+      {
+        "path": "regulations/eu/eu-eba-travel-rule-gl.pdf",
+        "url": "https://www.eba.europa.eu/sites/default/files/2024-07/6de6e9b9-0ed9-49cd-985d-c0834b5b4356/Travel%20Rule%20Guidelines.pdf",
+        "content_type": "application/pdf",
+        "bytes": 779241,
+        "sha256": "5eb87b245254aeca123df25f7fa569a3ca314a5cb9a1d00cabbd981d3045efff"
+      }
+    ]
   },
   "eu-emd2": {
     "status": "fetched",
@@ -2789,6 +2798,91 @@
       }
     ]
   },
+  "jp-en-asset-freeze": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-14T21:00:27+00:00",
+    "version": {
+      "jlt_file": "h26Aa001240104je17.0_r4A97.txt",
+      "view": "https://www.japaneselawtranslation.go.jp/en/laws/view/4876"
+    },
+    "files": [
+      {
+        "path": "regulations/jp/en/jp-en-asset-freeze.en-ja.txt",
+        "url": "https://www.japaneselawtranslation.go.jp/en/laws/download/4876/13/h26Aa001240104je17.0_r4A97.txt",
+        "content_type": "text/plain",
+        "bytes": 106968,
+        "sha256": "f90dbe77d87ddf0691305c7a63c4330353217943474f2471093e306619acf825"
+      }
+    ]
+  },
+  "jp-en-banking": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-14T21:00:23+00:00",
+    "version": {
+      "jlt_file": "s56Aa000590704je15.0_r4A68.txt",
+      "view": "https://www.japaneselawtranslation.go.jp/en/laws/view/4498"
+    },
+    "files": [
+      {
+        "path": "regulations/jp/en/jp-en-banking.en-ja.txt",
+        "url": "https://www.japaneselawtranslation.go.jp/en/laws/download/4498/13/s56Aa000590704je15.0_r4A68.txt",
+        "content_type": "text/plain",
+        "bytes": 1326936,
+        "sha256": "bd9cf6d725361cd6989c100492651e721b56b64ed853ba8191a091c489d5fbb4"
+      }
+    ]
+  },
+  "jp-en-fefta": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-14T21:00:20+00:00",
+    "version": {
+      "jlt_file": "s24Aa002280504je14.0_r4A97.txt",
+      "view": "https://www.japaneselawtranslation.go.jp/en/laws/view/4857"
+    },
+    "files": [
+      {
+        "path": "regulations/jp/en/jp-en-fefta.en-ja.txt",
+        "url": "https://www.japaneselawtranslation.go.jp/en/laws/download/4857/13/s24Aa002280504je14.0_r4A97.txt",
+        "content_type": "text/plain",
+        "bytes": 338082,
+        "sha256": "1505c92407f383f9860c8cbbebab9aadedb438ee91668bf027b86ab793b59c03"
+      }
+    ]
+  },
+  "jp-en-psa": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-14T21:00:12+00:00",
+    "version": {
+      "jlt_file": "h21Aa000590405je16.0_r4A61.txt",
+      "view": "https://www.japaneselawtranslation.go.jp/en/laws/view/4477"
+    },
+    "files": [
+      {
+        "path": "regulations/jp/en/jp-en-psa.en-ja.txt",
+        "url": "https://www.japaneselawtranslation.go.jp/en/laws/download/4477/13/h21Aa000590405je16.0_r4A61.txt",
+        "content_type": "text/plain",
+        "bytes": 608618,
+        "sha256": "489939c2b8b68c324d4af0c840a74c8b96f03f8534a48458bf21425fcf61ca2d"
+      }
+    ]
+  },
+  "jp-en-psa-order": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-14T21:00:16+00:00",
+    "version": {
+      "jlt_file": "h22Bc000190401je17.0_r6C22.txt",
+      "view": "https://www.japaneselawtranslation.go.jp/en/laws/view/5204"
+    },
+    "files": [
+      {
+        "path": "regulations/jp/en/jp-en-psa-order.en-ja.txt",
+        "url": "https://www.japaneselawtranslation.go.jp/en/laws/download/5204/13/h22Bc000190401je17.0_r6C22.txt",
+        "content_type": "text/plain",
+        "bytes": 234335,
+        "sha256": "2ade70b2b9b960bac6a0ee27c3f4e65474e71905e2f0cdbf88f58fa147874845"
+      }
+    ]
+  },
   "sg-fsma-2022-pt9-thirdparty": {
     "status": "fetched",
     "retrieved_at": "2026-12-12T21:37:41+00:00",
@@ -3128,9 +3222,18 @@
     "reason": "link only: Works of the US Government are not subject to copyright (17 U.S.C. 105)."
   },
   "us-fincen-cvc-2019": {
-    "status": "index-only",
-    "checked_at": "2026-12-11T21:05:50+00:00",
-    "reason": "link only: Works of the US Government are not subject to copyright (17 U.S.C. 105)."
+    "status": "fetched",
+    "retrieved_at": "2026-12-14T20:56:55+00:00",
+    "version": {},
+    "files": [
+      {
+        "path": "regulations/us/us-fincen-cvc-2019.pdf",
+        "url": "https://www.fincen.gov/system/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf",
+        "content_type": "application/pdf",
+        "bytes": 487581,
+        "sha256": "7f4ffebd7d86d940d0c397d8331b2bf8d88e0e9a3aa39654ec4e9a98c3fb3e1f"
+      }
+    ]
   },
   "us-finra-3110": {
     "status": "index-only",

@@ -16,7 +16,10 @@
     "cjeu-reproduction": "CJEU copyright page: 'You may reproduce the judicial decisions found in the case-law database', noting they may contain third-party works (checked 2026-12-11). No statement on commercial use.",
     "sg-sso-terms-via-third-party": "SSO Terms of Use cl. 13: reproduction permitted with the notice 'Singapore legislation is subject to copyright of the Singapore Government'; automated extraction only 05:00-07:00 Singapore time; permission revocable (cl. 14). Copy obtained from a third-party repository, not from SSO; the SSO terms still govern reuse.",
     "us-state-edicts": "Enacted state statute text is not copyrightable under the government edicts doctrine (Banks v. Manchester, 128 U.S. 244 (1888); Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). delcode.delaware.gov states no copyright claim in its notice or disclaimer (checked 2026-12-14).",
-    "us-fr-masthead": "Federal Register masthead: 'There are no restrictions on the republication of material appearing in the Federal Register.' (verified in the FR front matter of 2023-11-24, retrieved 2026-12-14). SEC text is also 17 U.S.C. 105. FINRA-authored passages quoted inside SEC notices are FINRA's words; we rely on the masthead statement, not on 17 U.S.C. 105, for those."
+    "us-fr-masthead": "Federal Register masthead: 'There are no restrictions on the republication of material appearing in the Federal Register.' (verified in the FR front matter of 2023-11-24, retrieved 2026-12-14). SEC text is also 17 U.S.C. 105. FINRA-authored passages quoted inside SEC notices are FINRA's words; we rely on the masthead statement, not on 17 U.S.C. 105, for those.",
+    "eba-legal-notice": "EBA legal notice (checked 2026-12-14): 'Reproduction of all EBA material on this site is authorised, provided the source is acknowledged, save where otherwise stated.' Source: European Banking Authority.",
+    "mas-written-permission": "MAS terms of use (read 2026-12-14): no content 'may be reproduced, republished, uploaded, posted, transmitted or distributed in any way without the prior written permission of MAS', except one copy for personal non-commercial use. Link only.",
+    "jp-pdl-1.0": "Japanese Law Translation terms of use (read 2026-12-14): content is under the Public Data License 1.0 (PDL1.0) unless stated otherwise; copyright Ministry of Justice. PDL1.0 allows reuse, including commercial, with a source credit. Translations are unofficial and only the Japanese text has legal effect. Source: Japanese Law Translation Database System (https://www.japaneselawtranslation.go.jp/)."
   },
   "items": [
     {
@@ -535,7 +538,7 @@
       "official_url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3110",
       "licence": "copyrighted",
       "redistribute": false,
-      "notes": "Substitutes in corpus: SEC notices and orders in the Federal Register (us-fr-finra-*). They are amendment-by-amendment and mostly describe rather than print the rule; none is a consolidated current text."
+      "notes": "Substitutes in corpus: SEC notices and orders in the Federal Register (us-fr-finra-*). They are amendment-by-amendment and mostly describe rather than print the rule; none is a consolidated current text. Current text read on finra.org 2026-12-14 (page sha256 a659ca22767692bcc6a49867605e1723b4fb7eb773b827886c72b6bace14b8ea; rule-body history ends SR-FINRA-2020-040 eff. 2020-11-06; .18/.19 adopted per Regulatory Notice 24-02). Not committed: copyright decision pending."
     },
     {
       "id": "us-finra-4360",
@@ -550,7 +553,7 @@
       "official_url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4360",
       "licence": "copyrighted",
       "redistribute": false,
-      "notes": "Substitutes in corpus: SEC notices and orders in the Federal Register (us-fr-finra-*). They are amendment-by-amendment and mostly describe rather than print the rule; none is a consolidated current text."
+      "notes": "Substitutes in corpus: SEC notices and orders in the Federal Register (us-fr-finra-*). They are amendment-by-amendment and mostly describe rather than print the rule; none is a consolidated current text. Current text read on finra.org 2026-12-14 (page sha256 18f515cce264852f53747218709fe1c787034ecc3aaf47a6b21de9b963aad25e; last amended SR-FINRA-2010-059 eff. 2012-01-01). Not committed: copyright decision pending."
     },
     {
       "id": "us-state-mt",
@@ -3199,7 +3202,7 @@
       },
       "official_url": "https://sso.agc.gov.sg/Act/PSA2019",
       "licence": "sg-sso-terms",
-      "notes": "SSO returned HTTP 403 to a plain request on 2026-12-11 19:17 UTC (03:17 SGT, outside the 05:00-07:00 SGT automated-access window). Retry inside the window.",
+      "notes": "SSO returned HTTP 403 to a plain request on 2026-12-11 19:17 UTC (03:17 SGT, outside the 05:00-07:00 SGT automated-access window). Retry inside the window. 2026-12-14 21:00 UTC (05:00 SGT, inside the permitted window): the container still gets CloudFront 403. The page opens in an ordinary browser, which was used only to check the third-party copy.",
       "redistribute": true
     },
     {
@@ -3235,7 +3238,7 @@
       "licence": "sg-sso-terms-via-third-party",
       "redistribute": true,
       "provenance": "third-party-unverified",
-      "notes": "From dacheah/digital-asset-law-corpus (CC BY 4.0 compilation; source text keeps SSO terms). The PDF's metadata (Aspose.Words, 184 pages, created 2026-07-09) matches SSO's PDF generator. Not compared with SSO by disola: SSO refuses this environment. Five months old: amendments after 2026-07-09 are missing."
+      "notes": "From dacheah/digital-asset-law-corpus (CC BY 4.0 compilation; source text keeps SSO terms). The PDF's metadata (Aspose.Words, 184 pages, created 2026-07-09) matches SSO's PDF generator. Not compared with SSO by disola: SSO refuses this environment. Five months old: amendments after 2026-07-09 are missing. Spot-checked 2026-12-14 against SSO's current version (as at 15 Dec 2026) in a browser: 60 of 60 evenly spaced 8-word passages from this copy appear in SSO, and 20 of 21 SSO passages appear here (the miss is table-of-contents text). SSO's latest listed amendment is Act 5 of 2025 wef 2025-03-09, before this copy's 2026-07-09 date. A sample check, not a full comparison: it would not catch a changed word between samples."
     },
     {
       "id": "sg-fsma-2022-pt9-thirdparty",
@@ -3268,7 +3271,7 @@
       "licence": "sg-sso-terms-via-third-party",
       "redistribute": true,
       "provenance": "third-party-unverified",
-      "notes": "Part 9 only. Licenses digital token service providers, including Singapore-based firms serving only overseas customers. Same provenance caveats as sg-psa-2019-thirdparty."
+      "notes": "Part 9 only. Licenses digital token service providers, including Singapore-based firms serving only overseas customers. Same provenance caveats as sg-psa-2019-thirdparty. Spot-checked 2026-12-14 against SSO Part 9 (as at 15 Dec 2026) in a browser: 40 of 40 sampled 8-word passages from this copy appear in SSO, and 19 of 20 SSO passages appear here (the miss is a heading). A sample check, not a full comparison."
     },
     {
       "id": "sg-mas-psn02",
@@ -3282,8 +3285,8 @@
       "status": "in force",
       "kind": "index",
       "official_url": "https://www.mas.gov.sg/regulation/notices/psn02-aml-cft-notice---digital-payment-token-service",
-      "licence": "unverified",
-      "notes": "mas.gov.sg served a 'Maintenance' page on 2026-12-11; MAS terms of use not checked.",
+      "licence": "mas-written-permission",
+      "notes": "Document https://www.mas.gov.sg/-/media/amld-amendments---30-june-2025/mas-notice-psn02.pdf — last revised 2025-06-30. Read in a browser 2026-12-14 (the container gets a maintenance page): 373281 bytes, sha256 417228836d7e2aa3ffe9e3901ea1bb572e2e7f51efc675162178b466c3b4944a. Not committed: MAS terms require written permission to reproduce.",
       "redistribute": false
     },
     {
@@ -3296,9 +3299,9 @@
       ],
       "status": "framework announced; legislative amendments status unverified",
       "kind": "index",
-      "official_url": "https://www.mas.gov.sg/",
-      "licence": "unverified",
-      "notes": "Not retrieved (MAS site in maintenance). Exact document URL not verified.",
+      "official_url": "https://www.mas.gov.sg/news/media-releases/2023/mas-finalises-stablecoin-regulatory-framework",
+      "licence": "mas-written-permission",
+      "notes": "Document https://www.mas.gov.sg/-/media/mas-media-library/publications/consultations/pd/2023/response-to-consultation-on-stablecoins-regulation_15aug2023.pdf — response paper 2023-08-15 (the framework itself; whether its legislative amendments are in force was not checked). Read in a browser 2026-12-14 (the container gets a maintenance page): 422205 bytes, sha256 58f45cd2ef3de201495e0f1f0f98b7e11ec5dfe4198ef8f9eed88a6c6d931d08. Not committed: MAS terms require written permission to reproduce.",
       "redistribute": false
     },
     {
@@ -3312,8 +3315,9 @@
       "status": "in force",
       "kind": "index",
       "official_url": "https://www.mas.gov.sg/regulation/guidelines/e-payments-user-protection-guidelines",
-      "licence": "unverified",
-      "redistribute": false
+      "licence": "mas-written-permission",
+      "redistribute": false,
+      "notes": "Document https://www.mas.gov.sg/-/media/mas-media-library/regulation/guidelines/pso/e-payments-user-protection-guidelines-with-effect-from-16-dec-2024/e-payments-user-protection-guidelines-with-effect-from-16-december-2024.pdf — version with effect from 2024-12-16 (page says last revised 2024-10-25). Read in a browser 2026-12-14 (the container gets a maintenance page): 412922 bytes, sha256 384e962f206cae51b4e7899a621f2f151f004a0c6e4be7e5bf10ca3853fa0fd7. Not committed: MAS terms require written permission to reproduce."
     },
     {
       "id": "sg-mas-trm",
@@ -3327,8 +3331,9 @@
       "status": "in force",
       "kind": "index",
       "official_url": "https://www.mas.gov.sg/regulation/guidelines/technology-risk-management-guidelines",
-      "licence": "unverified",
-      "redistribute": false
+      "licence": "mas-written-permission",
+      "redistribute": false,
+      "notes": "Document https://www.mas.gov.sg/-/media/mas/regulations-and-financial-stability/regulatory-and-supervisory-framework/risk-management/trm-guidelines-18-january-2021.pdf — 2021-01-18 PDF; the page (now titled 'Guidelines on Risk Management Practices – Technology Risk') says last revised 2025-07-16 but still links the 2021 PDF. Read in a browser 2026-12-14 (the container gets a maintenance page): 592631 bytes, sha256 2b8959e883bd66cb17286bdfc3e04fc181a6cd0ad786c99d4998c2d6c3e0efcb. Not committed: MAS terms require written permission to reproduce."
     },
     {
       "id": "hk-cap656",
@@ -3785,13 +3790,17 @@
         "aml",
         "licensing"
       ],
-      "status": "guidance",
-      "kind": "index",
-      "official_url": "https://www.fincen.gov/sites/default/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf",
+      "status": "see lock.json",
+      "kind": "url",
+      "official_url": "https://www.fincen.gov/system/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf",
       "licence": "us-public-domain",
-      "redistribute": false,
-      "notes": "Public domain, but fincen.gov is not on the network allowlist. Key text on when wallet providers, DApps and agents are money transmitters.",
-      "layer": "guidance"
+      "redistribute": true,
+      "notes": "Key text on when wallet providers, DApps and agents are money transmitters. Interpretive guidance, not a regulation.",
+      "layer": "guidance",
+      "params": {
+        "url": "https://www.fincen.gov/system/files/2019-05/FinCEN%20Guidance%20CVC%20FINAL%20508.pdf",
+        "ext": "pdf"
+      }
     },
     {
       "id": "us-case-aqua-star",
@@ -3820,13 +3829,17 @@
         "travel-rule",
         "aml"
       ],
-      "status": "guidance",
-      "kind": "index",
+      "status": "see lock.json",
+      "kind": "url",
       "official_url": "https://www.eba.europa.eu/sites/default/files/2024-07/6de6e9b9-0ed9-49cd-985d-c0834b5b4356/Travel%20Rule%20Guidelines.pdf",
-      "licence": "unverified",
-      "redistribute": false,
-      "notes": "eba.europa.eu is not on the allowlist and its reuse terms were not checked. Comply-or-explain guidelines addressed to PSPs and CASPs.",
-      "layer": "guidance"
+      "licence": "eba-legal-notice",
+      "redistribute": true,
+      "notes": "Comply-or-explain guidelines addressed to PSPs and CASPs. English final report; other language versions are on the EBA page. Source: European Banking Authority.",
+      "layer": "guidance",
+      "params": {
+        "url": "https://www.eba.europa.eu/sites/default/files/2024-07/6de6e9b9-0ed9-49cd-985d-c0834b5b4356/Travel%20Rule%20Guidelines.pdf",
+        "ext": "pdf"
+      }
     },
     {
       "id": "intl-fatf-va-guidance-2021",
@@ -4089,6 +4102,109 @@
       "redistribute": true,
       "substitute_for": "us-finra-3110",
       "notes": "Does NOT print the rule text: it says the text is on FINRA's website. Contains SEC and FINRA descriptions of the rule only."
+    },
+    {
+      "id": "jp-en-psa",
+      "jurisdiction": "JP",
+      "title": "Payment Services Act: English translation (bilingual)",
+      "citation": "Act No. 59 of 2009, translated to Act No. 61 of 2022",
+      "topics": [
+        "stablecoin",
+        "payments-licensing"
+      ],
+      "status": "see lock.json",
+      "kind": "jlt",
+      "params": {
+        "law_id": 4477
+      },
+      "official_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/4477",
+      "licence": "jp-pdl-1.0",
+      "redistribute": true,
+      "dir": "jp/en",
+      "notes": "Unofficial government translation; lags the Japanese text, so check the version in the file name (r4A61 = to Act No. 61 of Reiwa 4, i.e. 2022) against the e-Gov original before relying on it.",
+      "parent": "jp-421AC0000000059"
+    },
+    {
+      "id": "jp-en-psa-order",
+      "jurisdiction": "JP",
+      "title": "Payment Services Act Enforcement Order: English translation (bilingual)",
+      "citation": "Cabinet Order No. 19 of 2010",
+      "topics": [
+        "stablecoin",
+        "payments-licensing"
+      ],
+      "status": "see lock.json",
+      "kind": "jlt",
+      "params": {
+        "law_id": 5204
+      },
+      "official_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/5204",
+      "licence": "jp-pdl-1.0",
+      "redistribute": true,
+      "dir": "jp/en",
+      "notes": "Unofficial government translation; lags the Japanese text, so check the version in the file name (r4A61 = to Act No. 61 of Reiwa 4, i.e. 2022) against the e-Gov original before relying on it.",
+      "parent": "jp-422CO0000000019"
+    },
+    {
+      "id": "jp-en-fefta",
+      "jurisdiction": "JP",
+      "title": "Foreign Exchange and Foreign Trade Act: English translation (bilingual)",
+      "citation": "Act No. 228 of 1949, translated to Act No. 97 of 2022",
+      "topics": [
+        "sanctions",
+        "fx"
+      ],
+      "status": "see lock.json",
+      "kind": "jlt",
+      "params": {
+        "law_id": 4857
+      },
+      "official_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/4857",
+      "licence": "jp-pdl-1.0",
+      "redistribute": true,
+      "dir": "jp/en",
+      "notes": "Unofficial government translation; lags the Japanese text, so check the version in the file name (r4A61 = to Act No. 61 of Reiwa 4, i.e. 2022) against the e-Gov original before relying on it.",
+      "parent": "jp-324AC0000000228"
+    },
+    {
+      "id": "jp-en-banking",
+      "jurisdiction": "JP",
+      "title": "Banking Act: English translation (bilingual)",
+      "citation": "Act No. 59 of 1981, translated to Act No. 68 of 2022",
+      "topics": [
+        "banking",
+        "agent-access"
+      ],
+      "status": "see lock.json",
+      "kind": "jlt",
+      "params": {
+        "law_id": 4498
+      },
+      "official_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/4498",
+      "licence": "jp-pdl-1.0",
+      "redistribute": true,
+      "dir": "jp/en",
+      "notes": "Unofficial government translation; lags the Japanese text, so check the version in the file name (r4A61 = to Act No. 61 of Reiwa 4, i.e. 2022) against the e-Gov original before relying on it.",
+      "parent": "jp-356AC0000000059"
+    },
+    {
+      "id": "jp-en-asset-freeze",
+      "jurisdiction": "JP",
+      "title": "Act on Special Measures Concerning Freezing of Assets (UNSCR 1267): English translation (bilingual)",
+      "citation": "Act No. 124 of 2014, translated to Act No. 97 of 2022",
+      "topics": [
+        "sanctions"
+      ],
+      "status": "see lock.json",
+      "kind": "jlt",
+      "params": {
+        "law_id": 4876
+      },
+      "official_url": "https://www.japaneselawtranslation.go.jp/en/laws/view/4876",
+      "licence": "jp-pdl-1.0",
+      "redistribute": true,
+      "dir": "jp/en",
+      "notes": "Unofficial government translation; lags the Japanese text, so check the version in the file name (r4A61 = to Act No. 61 of Reiwa 4, i.e. 2022) against the e-Gov original before relying on it."
     }
   ]
 }
