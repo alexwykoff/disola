@@ -141,13 +141,31 @@
     "us-fr-2022-22670": "Adopting release for the 17a-4 amendments; the codified text (us-sec-17a-4) is what is modelled.",
     "us-fr-2010-28303": "Adopting release for 15c3-5; the codified rule (us-sec-15c3-5) is the item, and it is out of scope (see there).",
     "sg-psa-2019-thirdparty": "Not formalized by rule: this is an unverified third-party copy, and anchors must cite an official text (scripts/check_formal_sources.py rejects third-party paths). The official text is not in the corpus.",
-    "sg-fsma-2022-pt9-thirdparty": "Not formalized by rule: this is an unverified third-party copy, and anchors must cite an official text (scripts/check_formal_sources.py rejects third-party paths). The official text is not in the corpus."
+    "sg-fsma-2022-pt9-thirdparty": "Not formalized by rule: this is an unverified third-party copy, and anchors must cite an official text (scripts/check_formal_sources.py rejects third-party paths). The official text is not in the corpus.",
+    "us-fr-finra-2010-29727": "SEC notice or order on a FINRA rule change, not the rule in force. Rule text printed here (2022-16487, 2023-21785 only) is proposed text as filed, so it cannot anchor current FINRA 3110 or 4360; the current rule text is not in the corpus (copyrighted). Not read beyond the title.",
+    "us-fr-finra-2011-4690": "SEC notice or order on a FINRA rule change, not the rule in force. Rule text printed here (2022-16487, 2023-21785 only) is proposed text as filed, so it cannot anchor current FINRA 3110 or 4360; the current rule text is not in the corpus (copyrighted). Not read beyond the title.",
+    "us-fr-finra-2013-16231": "SEC notice or order on a FINRA rule change, not the rule in force. Rule text printed here (2022-16487, 2023-21785 only) is proposed text as filed, so it cannot anchor current FINRA 3110 or 4360; the current rule text is not in the corpus (copyrighted). Not read beyond the title.",
+    "us-fr-finra-2013-31134": "SEC notice or order on a FINRA rule change, not the rule in force. Rule text printed here (2022-16487, 2023-21785 only) is proposed text as filed, so it cannot anchor current FINRA 3110 or 4360; the current rule text is not in the corpus (copyrighted). Not read beyond the title.",
+    "us-fr-finra-2022-16487": "SEC notice or order on a FINRA rule change, not the rule in force. Rule text printed here (2022-16487, 2023-21785 only) is proposed text as filed, so it cannot anchor current FINRA 3110 or 4360; the current rule text is not in the corpus (copyrighted). Not read beyond the title.",
+    "us-fr-finra-2023-21785": "SEC notice or order on a FINRA rule change, not the rule in force. Rule text printed here (2022-16487, 2023-21785 only) is proposed text as filed, so it cannot anchor current FINRA 3110 or 4360; the current rule text is not in the corpus (copyrighted). Not read beyond the title.",
+    "us-fr-finra-2023-25880": "SEC notice or order on a FINRA rule change, not the rule in force. Rule text printed here (2022-16487, 2023-21785 only) is proposed text as filed, so it cannot anchor current FINRA 3110 or 4360; the current rule text is not in the corpus (copyrighted). Not read beyond the title.",
+    "us-fr-finra-2023-25886": "SEC notice or order on a FINRA rule change, not the rule in force. Rule text printed here (2022-16487, 2023-21785 only) is proposed text as filed, so it cannot anchor current FINRA 3110 or 4360; the current rule text is not in the corpus (copyrighted). Not read beyond the title.",
+    "us-de-ucc-4a": "Added to the corpus after batch 10; not yet read. Candidate for the next batch: 4A-202 and 4A-203 (a bank that follows a commercially reasonable security procedure can shift the loss of an unauthorized order to the customer) bear directly on mandate enforcement."
   },
   "read": {
     "hk-cap584": "title",
     "jp-505M60000002048": "headings",
     "jp-422M60000002004": "title",
     "jp-429M60000002007": "title",
-    "uk-crypto-regs-2026": "targeted"
+    "uk-crypto-regs-2026": "targeted",
+    "us-fr-finra-2010-29727": "title",
+    "us-fr-finra-2011-4690": "title",
+    "us-fr-finra-2013-16231": "title",
+    "us-fr-finra-2013-31134": "title",
+    "us-fr-finra-2022-16487": "title",
+    "us-fr-finra-2023-21785": "title",
+    "us-fr-finra-2023-25880": "title",
+    "us-fr-finra-2023-25886": "title",
+    "us-de-ucc-4a": "title"
   }
 }
