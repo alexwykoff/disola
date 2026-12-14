@@ -14,7 +14,9 @@
     "hkma-noncommercial": "HKMA Terms and Conditions of Use: reproduction only for non-commercial purposes, unmodified, with attribution (checked 2026-12-11). disola is commercial, so link only.",
     "finma-consent": "FINMA terms and conditions: 'Any reproduction requires the prior written consent of the copyright holder' (checked 2026-12-11). Link only.",
     "cjeu-reproduction": "CJEU copyright page: 'You may reproduce the judicial decisions found in the case-law database', noting they may contain third-party works (checked 2026-12-11). No statement on commercial use.",
-    "sg-sso-terms-via-third-party": "SSO Terms of Use cl. 13: reproduction permitted with the notice 'Singapore legislation is subject to copyright of the Singapore Government'; automated extraction only 05:00-07:00 Singapore time; permission revocable (cl. 14). Copy obtained from a third-party repository, not from SSO; the SSO terms still govern reuse."
+    "sg-sso-terms-via-third-party": "SSO Terms of Use cl. 13: reproduction permitted with the notice 'Singapore legislation is subject to copyright of the Singapore Government'; automated extraction only 05:00-07:00 Singapore time; permission revocable (cl. 14). Copy obtained from a third-party repository, not from SSO; the SSO terms still govern reuse.",
+    "us-state-edicts": "Enacted state statute text is not copyrightable under the government edicts doctrine (Banks v. Manchester, 128 U.S. 244 (1888); Georgia v. Public.Resource.Org, 590 U.S. 255 (2020)). delcode.delaware.gov states no copyright claim in its notice or disclaimer (checked 2026-12-14).",
+    "us-fr-masthead": "Federal Register masthead: 'There are no restrictions on the republication of material appearing in the Federal Register.' (verified in the FR front matter of 2023-11-24, retrieved 2026-12-14). SEC text is also 17 U.S.C. 105. FINRA-authored passages quoted inside SEC notices are FINRA's words; we rely on the masthead statement, not on 17 U.S.C. 105, for those."
   },
   "items": [
     {
@@ -517,7 +519,7 @@
       "kind": "index",
       "official_url": "https://www.uniformlaws.org/acts/ucc",
       "licence": "copyrighted",
-      "notes": "Model text is copyright ALI/ULC. Binding text is each state's enactment (e.g. NY UCC 4-A). Security-procedure allocation of loss is 4A-202/203.",
+      "notes": "Model text is copyright ALI/ULC. Binding text is each state's enactment (e.g. NY UCC 4-A). Security-procedure allocation of loss is 4A-202/203. Substitute in corpus: us-de-ucc-4a (Delaware enactment).",
       "redistribute": false
     },
     {
@@ -532,7 +534,8 @@
       "kind": "index",
       "official_url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/3110",
       "licence": "copyrighted",
-      "redistribute": false
+      "redistribute": false,
+      "notes": "Substitutes in corpus: SEC notices and orders in the Federal Register (us-fr-finra-*). They are amendment-by-amendment and mostly describe rather than print the rule; none is a consolidated current text."
     },
     {
       "id": "us-finra-4360",
@@ -546,7 +549,8 @@
       "kind": "index",
       "official_url": "https://www.finra.org/rules-guidance/rulebooks/finra-rules/4360",
       "licence": "copyrighted",
-      "redistribute": false
+      "redistribute": false,
+      "notes": "Substitutes in corpus: SEC notices and orders in the Federal Register (us-fr-finra-*). They are amendment-by-amendment and mostly describe rather than print the rule; none is a consolidated current text."
     },
     {
       "id": "us-state-mt",
@@ -3906,6 +3910,185 @@
       "redistribute": false,
       "notes": "Public domain, but ofac.treasury.gov is not on the allowlist. URL not verified.",
       "layer": "enforcement"
+    },
+    {
+      "id": "us-de-ucc-4a",
+      "jurisdiction": "US",
+      "title": "Delaware Code Title 6, Article 4A (Funds Transfers): Delaware's enactment of UCC Article 4A",
+      "citation": "6 Del. C. §§ 4A-101 to 4A-507",
+      "topics": [
+        "payments-liability",
+        "authorisation"
+      ],
+      "status": "see lock.json",
+      "kind": "url",
+      "params": {
+        "urls": {
+          "sc01": "https://delcode.delaware.gov/title6/c004a/sc01/index.html",
+          "sc02": "https://delcode.delaware.gov/title6/c004a/sc02/index.html",
+          "sc03": "https://delcode.delaware.gov/title6/c004a/sc03/index.html",
+          "sc04": "https://delcode.delaware.gov/title6/c004a/sc04/index.html",
+          "sc05": "https://delcode.delaware.gov/title6/c004a/sc05/index.html"
+        },
+        "ext": "html"
+      },
+      "official_url": "https://delcode.delaware.gov/title6/c004a/index.html",
+      "licence": "us-state-edicts",
+      "redistribute": true,
+      "substitute_for": "us-ucc-4a",
+      "notes": "Substitute for the copyrighted ALI/ULC model text. Binding only where Delaware law governs; other states' enactments differ in places (e.g. timing of 2022 UCC amendments; Delaware's 4A-103 already reads 'in a record'). The site calls itself an official version prepared by the Delaware Code Revisors with LexisNexis; the UELMA-authenticated version is the whole-title PDF https://delcode.delaware.gov/title6/Title6.pdf (5.6 MB, not stored here). HTML pages are stored as served, including site navigation."
+    },
+    {
+      "id": "us-fr-finra-2010-29727",
+      "jurisdiction": "US",
+      "title": "SEC notice of filing: FINRA proposal to adopt Rule 4360 (Fidelity Bonds)",
+      "citation": "Federal Register doc. 2010-29727",
+      "topics": [
+        "operational-resilience"
+      ],
+      "status": "see lock.json",
+      "kind": "fr",
+      "params": {
+        "document_number": "2010-29727"
+      },
+      "official_url": "https://www.federalregister.gov/d/2010-29727",
+      "licence": "us-fr-masthead",
+      "redistribute": true,
+      "substitute_for": "us-finra-4360",
+      "notes": "Does NOT print the rule text: it says the text is on FINRA's website. Contains SEC and FINRA descriptions of the rule only."
+    },
+    {
+      "id": "us-fr-finra-2011-4690",
+      "jurisdiction": "US",
+      "title": "SEC order approving FINRA Rule 4360 (Fidelity Bonds)",
+      "citation": "Federal Register doc. 2011-4690",
+      "topics": [
+        "operational-resilience"
+      ],
+      "status": "see lock.json",
+      "kind": "fr",
+      "params": {
+        "document_number": "2011-4690"
+      },
+      "official_url": "https://www.federalregister.gov/d/2011-4690",
+      "licence": "us-fr-masthead",
+      "redistribute": true,
+      "substitute_for": "us-finra-4360",
+      "notes": "Does NOT print the rule text: it says the text is on FINRA's website. Contains SEC and FINRA descriptions of the rule only."
+    },
+    {
+      "id": "us-fr-finra-2013-16231",
+      "jurisdiction": "US",
+      "title": "SEC notice of filing: FINRA proposal to adopt supervision rules incl. Rule 3110",
+      "citation": "Federal Register doc. 2013-16231",
+      "topics": [
+        "supervision"
+      ],
+      "status": "see lock.json",
+      "kind": "fr",
+      "params": {
+        "document_number": "2013-16231"
+      },
+      "official_url": "https://www.federalregister.gov/d/2013-16231",
+      "licence": "us-fr-masthead",
+      "redistribute": true,
+      "substitute_for": "us-finra-3110",
+      "notes": "Does NOT print the rule text: it says the text is on FINRA's website. Contains SEC and FINRA descriptions of the rule only."
+    },
+    {
+      "id": "us-fr-finra-2013-31134",
+      "jurisdiction": "US",
+      "title": "SEC order approving FINRA supervision rules incl. Rule 3110, as modified by Amendment No. 1",
+      "citation": "Federal Register doc. 2013-31134",
+      "topics": [
+        "supervision"
+      ],
+      "status": "see lock.json",
+      "kind": "fr",
+      "params": {
+        "document_number": "2013-31134"
+      },
+      "official_url": "https://www.federalregister.gov/d/2013-31134",
+      "licence": "us-fr-masthead",
+      "redistribute": true,
+      "substitute_for": "us-finra-3110",
+      "notes": "Does NOT print the rule text: it says the text is on FINRA's website. Contains SEC and FINRA descriptions of the rule only."
+    },
+    {
+      "id": "us-fr-finra-2022-16487",
+      "jurisdiction": "US",
+      "title": "SEC notice of filing: FINRA Rule 3110 Supplementary Material .19 (Residential Supervisory Location), first filing",
+      "citation": "Federal Register doc. 2022-16487",
+      "topics": [
+        "supervision"
+      ],
+      "status": "see lock.json",
+      "kind": "fr",
+      "params": {
+        "document_number": "2022-16487"
+      },
+      "official_url": "https://www.federalregister.gov/d/2022-16487",
+      "licence": "us-fr-masthead",
+      "redistribute": true,
+      "substitute_for": "us-finra-3110",
+      "notes": "Prints the proposed rule text (italics = new, brackets = deleted) as filed; NOT the text as finally approved or as in force."
+    },
+    {
+      "id": "us-fr-finra-2023-21785",
+      "jurisdiction": "US",
+      "title": "SEC notice: FINRA Rule 3110.17 temporary remote-inspection relief extended to 2024",
+      "citation": "Federal Register doc. 2023-21785",
+      "topics": [
+        "supervision"
+      ],
+      "status": "see lock.json",
+      "kind": "fr",
+      "params": {
+        "document_number": "2023-21785"
+      },
+      "official_url": "https://www.federalregister.gov/d/2023-21785",
+      "licence": "us-fr-masthead",
+      "redistribute": true,
+      "substitute_for": "us-finra-3110",
+      "notes": "Prints the proposed rule text (italics = new, brackets = deleted) as filed; NOT the text as finally approved or as in force."
+    },
+    {
+      "id": "us-fr-finra-2023-25880",
+      "jurisdiction": "US",
+      "title": "SEC order approving FINRA Rule 3110.19 (Residential Supervisory Location), as modified by Amendments 1 and 2",
+      "citation": "Federal Register doc. 2023-25880",
+      "topics": [
+        "supervision"
+      ],
+      "status": "see lock.json",
+      "kind": "fr",
+      "params": {
+        "document_number": "2023-25880"
+      },
+      "official_url": "https://www.federalregister.gov/d/2023-25880",
+      "licence": "us-fr-masthead",
+      "redistribute": true,
+      "substitute_for": "us-finra-3110",
+      "notes": "Does NOT print the rule text: it says the text is on FINRA's website. Contains SEC and FINRA descriptions of the rule only."
+    },
+    {
+      "id": "us-fr-finra-2023-25886",
+      "jurisdiction": "US",
+      "title": "SEC order approving FINRA Rule 3110.18 (Remote Inspections Pilot Program)",
+      "citation": "Federal Register doc. 2023-25886",
+      "topics": [
+        "supervision"
+      ],
+      "status": "see lock.json",
+      "kind": "fr",
+      "params": {
+        "document_number": "2023-25886"
+      },
+      "official_url": "https://www.federalregister.gov/d/2023-25886",
+      "licence": "us-fr-masthead",
+      "redistribute": true,
+      "substitute_for": "us-finra-3110",
+      "notes": "Does NOT print the rule text: it says the text is on FINRA's website. Contains SEC and FINRA descriptions of the rule only."
     }
   ]
 }

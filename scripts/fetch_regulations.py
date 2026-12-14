@@ -260,9 +260,16 @@ def f_hkzip(it):
 
 
 def f_url(it):
-    url = it["params"]["url"]
-    final, ctype, data = get(url)
-    return [save(it, f"{it['id']}.{it['params'].get('ext', 'bin')}", data, final, ctype)], {}
+    p = it["params"]
+    ext = p.get("ext", "bin")
+    if "urls" in p:  # several pages of one item, e.g. the subchapters of a state code article
+        files = []
+        for name, url in p["urls"].items():
+            final, ctype, data = get(url)
+            files.append(save(it, f"{it['id']}.{name}.{ext}", data, final, ctype))
+        return files, {}
+    final, ctype, data = get(p["url"])
+    return [save(it, f"{it['id']}.{ext}", data, final, ctype)], {}
 
 
 def f_sso(it):

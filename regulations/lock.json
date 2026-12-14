@@ -3080,6 +3080,48 @@
       }
     ]
   },
+  "us-de-ucc-4a": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-14T17:29:32+00:00",
+    "version": {},
+    "files": [
+      {
+        "path": "regulations/us/us-de-ucc-4a.sc01.html",
+        "url": "https://delcode.delaware.gov/title6/c004a/sc01/index.html",
+        "content_type": "text/html",
+        "bytes": 21111,
+        "sha256": "55de5ee637e3fafcb00e8128df55354aa5d2e52508f6381e5505892fb4f744ea"
+      },
+      {
+        "path": "regulations/us/us-de-ucc-4a.sc02.html",
+        "url": "https://delcode.delaware.gov/title6/c004a/sc02/index.html",
+        "content_type": "text/html",
+        "bytes": 40196,
+        "sha256": "787bcc75f52fc4cdb3df264356f2e6d370a6e2ddec14e5b5a297afae0a2422a4"
+      },
+      {
+        "path": "regulations/us/us-de-ucc-4a.sc03.html",
+        "url": "https://delcode.delaware.gov/title6/c004a/sc03/index.html",
+        "content_type": "text/html",
+        "bytes": 19630,
+        "sha256": "038e5f254a122fc108427d3966e096c6b412277f9cc2bb8b3ebbd68e43ac9ca5"
+      },
+      {
+        "path": "regulations/us/us-de-ucc-4a.sc04.html",
+        "url": "https://delcode.delaware.gov/title6/c004a/sc04/index.html",
+        "content_type": "text/html",
+        "bytes": 23564,
+        "sha256": "70b9d2a07e88a14e9d850135acfe8cb8c42a01d839483afe377fb7609e2d8555"
+      },
+      {
+        "path": "regulations/us/us-de-ucc-4a.sc05.html",
+        "url": "https://delcode.delaware.gov/title6/c004a/sc05/index.html",
+        "content_type": "text/html",
+        "bytes": 19864,
+        "sha256": "54caa04ac0f365e7e0b993a08efcf558a38b1104b0544218c4403022f6385130"
+      }
+    ]
+  },
   "us-efta": {
     "status": "index-only",
     "checked_at": "2026-12-11T19:40:23+00:00",
@@ -3092,12 +3134,12 @@
   },
   "us-finra-3110": {
     "status": "index-only",
-    "checked_at": "2026-12-11T19:40:28+00:00",
+    "checked_at": "2026-12-14T17:29:32+00:00",
     "reason": "link only: Copyright held by a private or self-regulatory body. Not copied into this public repository; link only."
   },
   "us-finra-4360": {
     "status": "index-only",
-    "checked_at": "2026-12-11T19:40:28+00:00",
+    "checked_at": "2026-12-14T17:29:32+00:00",
     "reason": "link only: Copyright held by a private or self-regulatory body. Not copied into this public repository; link only."
   },
   "us-fr-2010-28303": {
@@ -3538,6 +3580,198 @@
       }
     ]
   },
+  "us-fr-finra-2010-29727": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-14T17:29:32+00:00",
+    "version": {
+      "type": "Notice",
+      "publication_date": "2010-11-26",
+      "effective_on": null,
+      "citation": "75 FR 72850",
+      "title": "Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Notice of Filing of Proposed Rule Change To Adopt FINRA Rule 4360 (Fidelity Bonds) in the Consolidated FINRA Rulebook",
+      "comments_close_on": null,
+      "agencies": [
+        "Securities and Exchange Commission"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-finra-2010-29727.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2010-11-26/html/2010-29727.htm",
+        "content_type": "text/html",
+        "bytes": 43140,
+        "sha256": "14ea79fbaf32da517b2fb6a8ada08ca7c786a297c01fbce7931c78453bfb93c7"
+      }
+    ]
+  },
+  "us-fr-finra-2011-4690": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-14T17:29:32+00:00",
+    "version": {
+      "type": "Notice",
+      "publication_date": "2011-03-02",
+      "effective_on": null,
+      "citation": "76 FR 11542",
+      "title": "Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Order Approving Proposed Rule Change To Adopt FINRA Rule 4360 (Fidelity Bonds) in the Consolidated FINRA Rulebook",
+      "comments_close_on": null,
+      "agencies": [
+        "Securities and Exchange Commission"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-finra-2011-4690.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2011-03-02/html/2011-4690.htm",
+        "content_type": "text/html",
+        "bytes": 28019,
+        "sha256": "a252a447e7104e70b06b24be200c9fdfab9f901ada000b2006bf85cc799742d7"
+      }
+    ]
+  },
+  "us-fr-finra-2013-16231": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-14T17:29:32+00:00",
+    "version": {
+      "type": "Notice",
+      "publication_date": "2013-07-08",
+      "effective_on": null,
+      "citation": "78 FR 40792",
+      "title": "Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Notice of Filing of a Proposed Rule Change To Adopt Rules Regarding Supervision in the Consolidated FINRA Rulebook",
+      "comments_close_on": null,
+      "agencies": [
+        "Securities and Exchange Commission"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-finra-2013-16231.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2013-07-08/html/2013-16231.htm",
+        "content_type": "text/html",
+        "bytes": 169218,
+        "sha256": "f9aefee7ea798e9fb01c33effaafd42b117755c232aa5b0d5ef82c22b9eee781"
+      }
+    ]
+  },
+  "us-fr-finra-2013-31134": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-14T17:29:32+00:00",
+    "version": {
+      "type": "Notice",
+      "publication_date": "2013-12-30",
+      "effective_on": null,
+      "citation": "78 FR 79542",
+      "title": "Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Order Granting Approval of a Proposed Rule Change To Adopt Rules Regarding Supervision in the Consolidated FINRA Rulebook, as Modified by Amendment No. 1",
+      "comments_close_on": null,
+      "agencies": [
+        "Securities and Exchange Commission"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-finra-2013-31134.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2013-12-30/html/2013-31134.htm",
+        "content_type": "text/html",
+        "bytes": 153070,
+        "sha256": "72c38385fc686ce0d532c5d6ed08f9ca0ddf58737598fce7185500426d7b7b1e"
+      }
+    ]
+  },
+  "us-fr-finra-2022-16487": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-14T17:29:32+00:00",
+    "version": {
+      "type": "Notice",
+      "publication_date": "2022-08-02",
+      "effective_on": null,
+      "citation": "87 FR 47248",
+      "title": "Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Notice of Filing of a Proposed Rule Change To Adopt Supplementary Material .19 (Residential Supervisory Location) Under FINRA Rule 3110 (Supervision)",
+      "comments_close_on": null,
+      "agencies": [
+        "Securities and Exchange Commission"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-finra-2022-16487.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2022-08-02/html/2022-16487.htm",
+        "content_type": "text/html",
+        "bytes": 94328,
+        "sha256": "be9b87e15746033b7a5a2bda1536b81c639f0f3df390c163e99bdbbf59ad5c38"
+      }
+    ]
+  },
+  "us-fr-finra-2023-21785": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-14T17:29:32+00:00",
+    "version": {
+      "type": "Notice",
+      "publication_date": "2023-10-03",
+      "effective_on": null,
+      "citation": "88 FR 68258",
+      "title": "Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Notice of Filing and Immediate Effectiveness of a Proposed Rule Change To Extend Temporary Supplementary Material .17 (Temporary Relief To Allow Remote Inspections for Calendar Years 2020, 2021, 2022, and 2023) Under FINRA Rule 3110 (Supervision) To Include Calendar Year 2024",
+      "comments_close_on": null,
+      "agencies": [
+        "Securities and Exchange Commission"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-finra-2023-21785.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2023-10-03/html/2023-21785.htm",
+        "content_type": "text/html",
+        "bytes": 26326,
+        "sha256": "20b0cca80560b31c9d1e0fc11e6d6a9aa6508a6832a7132a4f6691fcc38d0046"
+      }
+    ]
+  },
+  "us-fr-finra-2023-25880": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-14T17:29:33+00:00",
+    "version": {
+      "type": "Notice",
+      "publication_date": "2023-11-24",
+      "effective_on": null,
+      "citation": "88 FR 82447",
+      "title": "Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Notice of Filing of Amendment No. 2 and Order Granting Accelerated Approval of a Proposed Rule Change, as Modified by Amendment Nos. 1 and 2, To Adopt Supplementary Material .19 (Residential Supervisory Location) Under FINRA Rule 3110 (Supervision)",
+      "comments_close_on": null,
+      "agencies": [
+        "Securities and Exchange Commission"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-finra-2023-25880.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2023-11-24/html/2023-25880.htm",
+        "content_type": "text/html",
+        "bytes": 157408,
+        "sha256": "8c440e7cea2e50e010f5e39540bf13cdf5f83206eb8696dea199564847b9c9af"
+      }
+    ]
+  },
+  "us-fr-finra-2023-25886": {
+    "status": "fetched",
+    "retrieved_at": "2026-12-14T17:29:33+00:00",
+    "version": {
+      "type": "Notice",
+      "publication_date": "2023-11-24",
+      "effective_on": null,
+      "citation": "88 FR 82464",
+      "title": "Self-Regulatory Organizations; Financial Industry Regulatory Authority, Inc.; Order Approving a Proposed Rule Change To Adopt Supplementary Material .18 (Remote Inspections Pilot Program) Under FINRA Rule 3110 (Supervision)",
+      "comments_close_on": null,
+      "agencies": [
+        "Securities and Exchange Commission"
+      ]
+    },
+    "files": [
+      {
+        "path": "regulations/us/us-fr-finra-2023-25886.htm",
+        "url": "https://www.govinfo.gov/content/pkg/FR-2023-11-24/html/2023-25886.htm",
+        "content_type": "text/html",
+        "bytes": 163504,
+        "sha256": "69992091298f3d3cd2860f19f83bf4731cde4a32ed758f4322b0e3b432721eb6"
+      }
+    ]
+  },
   "us-genius-act": {
     "status": "fetched",
     "retrieved_at": "2026-12-11T19:40:23+00:00",
@@ -3637,7 +3871,7 @@
   },
   "us-ucc-4a": {
     "status": "index-only",
-    "checked_at": "2026-12-11T19:40:28+00:00",
+    "checked_at": "2026-12-14T17:29:32+00:00",
     "reason": "link only: Copyright held by a private or self-regulatory body. Not copied into this public repository; link only."
   }
 }
