@@ -198,15 +198,24 @@ alone; control = no one else can. -/
 def hasControl (party : Nat) (canMoveAlone : List Nat) : Bool :=
   canMoveAlone.all (· == party)
 
-/-- `MandateVault`: only the agent key can move funds (the principal can
-only approve payees and revoke; see `Disola.Contract.funds_locked_after_revoke`).
-Whoever holds the agent key meets this control test for the vault's
-balance. If disola (or a solver) operates that key, the self-custody
-exclusion (§15.23) is unavailable on these facts and the custody subpart
-is in play. This applies the test by analogy: §15.21 binds OCC-regulated
-custodians, and whether the vault's native-token balance is a "covered
-asset" is a determination. -/
-theorem vault_agent_key_controls : hasControl 1 [1] = true ∧ hasControl 0 [1] = false := by decide
+/-- `MandateVault` (since 2026-12-14): two keys can move funds alone, the
+agent (`pay`, within the mandate) and the principal (`withdraw`, any amount,
+any time; see `Disola.Contract.principal_recovers_after_revoke`). Neither
+meets this control test, because the other can transfer without its
+consent. So an operator of the agent key (disola or a solver) does not have
+custody-style control on these facts.
+
+Before the fix the contract had no withdraw, only the agent key could move
+funds, and whoever held it met the test, which put the self-custody
+exclusion (§15.23) out of reach. The fix changes that result; this is a
+model reading, not legal advice. It applies the test by analogy: §15.21
+binds OCC-regulated custodians, and whether the vault's native-token
+balance is a "covered asset" is a determination. -/
+theorem vault_no_single_key_controls :
+    hasControl 1 [1, 0] = false ∧ hasControl 0 [1, 0] = false := by decide
+
+/-- The pre-fix contract, for the record: agent key alone could move funds. -/
+theorem prefix_vault_agent_key_controlled : hasControl 1 [1] = true ∧ hasControl 0 [1] = false := by decide
 
 /-! ## §15.30: approval timing -/
 

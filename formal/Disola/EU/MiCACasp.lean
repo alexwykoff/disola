@@ -51,8 +51,9 @@ def src_143_3 : Source :=
 def providesCustody (safekeeps controlsAccess : Bool) (onBehalfOfClients : Determination Bool) : Bool :=
   (safekeeps || controlsAccess) && onBehalfOfClients.value
 
-/-- An operator that holds the agent key of a `MandateVault` (the only key
-that can move the funds) controls the means of access. Whether that is
+/-- An operator that holds the agent key of a `MandateVault` (a key that can
+move the funds alone, within the mandate; the principal's `withdraw` is the
+other) controls a means of access. Whether that is
 "on behalf of clients" decides whether it is MiCA custody; it does not
 matter that the operator never holds the assets in its own wallet. -/
 theorem controlling_key_is_enough :

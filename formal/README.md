@@ -77,18 +77,24 @@ that is not formalized has a stated reason there.
 | `Cross/Thresholds` | HK, CH, EU identification; US/UK retention | 10-year retention needed because of OFAC |
 | `EU/DORAMajor` | Delegated Reg 2024/1772 Arts 8-9 | malicious unauthorised access to a critical service is major on its own; otherwise two thresholds; one is never enough; boundaries strict |
 | `EU/MiCARecords` | Delegated Reg 2025/1140 Arts 2, 4 | append-only corrections keep prior content (same log design as 17a-4); agreement records 5 years, at most 7 |
-| `US/OCCStablecoin` | 12 CFR part 15 (OCC final rule, 91 FR 67000, effective 2027-01-18) | interest/yield ban binds issuers only, in the statute's words; no 2-business-day clock for a holder who is not onboarded; self-custody exclusion lost by key control; $5M de novo floor; reserve withdrawals that pass the (a)(4) guard keep the 1:1 floor; T-bills over 93 days ineligible |
+| `US/OCCStablecoin` | 12 CFR part 15 (OCC final rule, 91 FR 67000, effective 2027-01-18) | interest/yield ban binds issuers only, in the statute's words; no 2-business-day clock for a holder who is not onboarded; self-custody exclusion lost by exclusive key control (the pre-fix vault met it; the fixed vault, with a principal withdraw, does not); $5M de novo floor; reserve withdrawals that pass the (a)(4) guard keep the 1:1 floor; T-bills over 93 days ineligible |
 | `EU/MiCACasp` | MiCA Arts 3(1)(17), 54, 70(3), 75(8), 143(3) | controlling the means of access is custody; liability capped at value at loss; no transitional cover left |
 | `EU/PSD2Execution` | PSD2 Arts 69(2), 70(1)(e), 72, 83(1), 88 | the payer never bears the burden of proof; a log entry alone proves nothing; wrong IBAN supplied by the agent removes Art 89 liability |
 | `JP/EPI` | PSA Art 2(10), 62-3 | buying a stablecoin as agent (代理) for users needs registration even without custody |
-| `Contract/MandateVault` | `contracts/MandateVault.sol` | tumbling window; disagrees with the SQL rule |
+| `Contract/MandateVault` | `contracts/MandateVault.sol` | sliding-window period limit proved for every reachable state and matches the SQL rule; principal can recover funds after revoke (both fixed 2026-12-14; the earlier contract failed both) |
 
 ## Findings worth acting on
 
 Each depends on the interpretation and assumptions in its module.
 
-1. **MandateVault's period limit is a tumbling window**, not "rolling" as its
-   comment says, and disagrees with the Supabase sliding window.
+1. **Fixed 2026-12-14: MandateVault's period limit was a tumbling window**, not
+   "rolling" as its comment said, so an agent could pay twice the limit in two
+   seconds across a period boundary, and it disagreed with the Supabase
+   sliding window. The contract now uses a sliding window;
+   `run_respects_period_limit` proves that from a fresh vault, for any calls
+   by anyone, no window of `periodSeconds` holds more than `periodLimit`, and
+   the payment log passes the SQL rule. The already-deployed testnet vaults
+   still run the old code.
 2. **Reg E puts an agent's overspend on the consumer** until the bank is told;
    an on-chain revoke is not that notice. Only if Reg E applies at all.
 3. **The EU leans the same way by a different route.** C-409/22 says a mandate
@@ -154,11 +160,16 @@ Each depends on the interpretation and assumptions in its module.
     not "unauthorized" (1005.2(m)), so the consumer's dispute right under
     1005.11 depends on the bank deciding it was an "incorrect" transfer, which
     the regulation does not define for this case.
-22. **MandateVault locks funds forever on revocation.** The contract has no
-    withdraw and no un-revoke; after `revoke()` no sequence of calls moves
-    value out (`funds_locked_after_revoke`). It also means only the agent key
-    can move funds, which meets the OCC rule's custody "control" test
-    (§15.21(b)(2)(ii)) for whoever holds that key.
+22. **Fixed 2026-12-14: MandateVault locked funds forever on revocation.** The
+    contract had no withdraw; after `revoke()` no sequence of calls moved
+    value out. It now has a principal `withdraw` (any time, any amount):
+    `principal_recovers_after_revoke`, and after revocation only the
+    principal's withdraw moves value (`after_revoke_only_principal_moves_value`).
+    Side effect on the OCC custody "control" test (§15.21(b)(2)(ii)): before,
+    only the agent key could move funds, so its holder met the test; now the
+    principal can move them without the agent's consent, so on the model's
+    reading no single key meets it (`vault_no_single_key_controls`). The
+    already-deployed testnet vaults still run the old code.
 23. **Stablecoin payments never trigger a CTR; SARs do.** "Currency" is coin
     and paper money; the MSB SAR threshold is $2,000 *aggregated* and
     inclusive, so splitting into small legs does not avoid it.
