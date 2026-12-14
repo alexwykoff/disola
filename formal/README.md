@@ -50,6 +50,7 @@ that is not formalized has a stated reason there.
 |---|---|---|
 | `US/RegE` | 12 CFR 1005.2(m), 1005.6(b) | agent given access never makes an "unauthorized" transfer until the bank is told; no fixed cap after the 60-day statement rule |
 | `US/RegEErrors` | 12 CFR 1005.11 | an agent overspend is an "error" only if the bank decides it is "incorrect"; no provisional credit, no 45-day extension |
+| `US/UCC4A` | 6 Del. C. §§ 4A-103, 108, 201-207, 211, 305, 505 | who bears an unauthorized or misdirected wire: recorded mandate limits, agent-key leaks, relays, cancellation |
 | `US/RegERecurring` | 12 CFR 1005.10, 1005.30-35 | recurring authorization needs the consumer's own authentication; variable amounts need 10 days' notice unless a range was chosen; remittance safe harbor needs ≤ 500 in both years; instant delivery empties the 30-minute cancellation right |
 | `US/TravelRule` | 31 CFR 1010.410(f), .430(d) | $3,000 inclusive threshold |
 | `US/Genius` | GENIUS Act §§2(22), 3(b), 4(a), 4(c)-(d), 20 | effective 2027-01-18 given the corpus; offer ban from 2028-07-18; $10B thresholds partition cleanly; interest ban binds issuers only |
@@ -197,6 +198,28 @@ Each depends on the interpretation and assumptions in its module.
 30. **A UK small EMI cannot offer payment initiation or account information**
     (EMRs reg 13(4A)), so an agent product built on PIS needs full
     authorisation or a separate registration, whatever its size.
+31. **UCC 4A: a mandate the bank has in a record moves the loss; one kept
+    inside the agent does not.** Under 4A-202(b) a bank can make an
+    unauthorized business wire "effective as the order of the customer" only
+    if it also complied with any restriction the customer gave it "evidenced by
+    a record". So spending caps and payee lists lodged with the bank shift an
+    out-of-mandate loss to the bank; the same limits enforced only by an agent
+    or a smart contract the bank never saw do nothing under 4A. Two limits:
+    if the order is authorized under agency law (202(a), e.g. apparent
+    authority) the customer pays anyway; and 4A does not apply to transfers
+    governed by the EFTA (4A-108), i.e. most consumer transfers.
+32. **UCC 4A: a leaked agent key is the customer's loss, fault or not.**
+    4A-203(a)(2) lets the customer escape only by proving the order was not
+    caused by a person entrusted with payment duties or by someone who got
+    breach information "from a source controlled by the customer ...
+    regardless of ... whether the customer was at fault", and "Information
+    includes any access device, computer software". An IP allow-list alone is
+    not a security procedure (4A-201, 2022 amendment). A relay between
+    customer and bank is the sender's agent, and the terms it transmitted
+    bind the sender (4A-206). After the bank accepts an order, revoking the
+    mandate does not cancel it without the bank's consent (4A-211(c)).
+    A conditional intent ("pay if ...") is not a 4A payment order at all
+    (4A-103(a)(1)(i)).
 
 
 ## What is left out, and why
